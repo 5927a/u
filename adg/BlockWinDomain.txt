@@ -1,0 +1,12 @@
+! BlockWinDomain.list (from surge)
+! Format: AdGuard Home
+! Rules: 8
+! Skipped: 2
+|update.googleapis.com^
+|softwareupdate.vmware.com^
+|update.pan.baidu.com^
+|dtapp-pub.dingtalk.com^
+||photoshop.com^
+||huandian.com^
+||ieway.cn^
+||shellrs.com^

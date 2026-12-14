@@ -1,6 +1,7 @@
 ! adg (from adguardhome)
 ! Format: AdGuard Home
-! Rules: 200912
+! Rules: 200933
+||archivedetpartitionvi.shop^
 ||app.mirozen.com^
 ||mowell.tech^
 ||unfoldedtrade.com^
@@ -11827,6 +11828,8 @@
 ||adv.r7.com^
 ||tagman.britishairways.com^
 ||incoming.telemetry.mozilla.org^
+||stats.wolftv.st^
+||stats.ghostflix.st^
 ||cafe24hosting.weblog.cafe24.com^
 ||prod.events.mwm-publishing-platform.mwmwebapis.com^
 ||umami.reelix.ac^
@@ -140307,6 +140310,7 @@
 ||bmefkyuauinps.space^
 ||bmfczkmrtnfzr.site^
 ||bmfipimziwucr.online^
+||bmguqiyjecejc.online^
 ||bmgzspzuahkgq.online^
 ||bmhopeblziriy.online^
 ||bmilhgcbajqgj.online^
@@ -140894,6 +140898,7 @@
 ||brukejuang.com^
 ||brulotbesootbattiks.qpon^
 ||brummerbider.com^
+||brunestreeksvinals.cfd^
 ||brunetteeffaceduring.com^
 ||brunnmesuofgq.online^
 ||bruntstabulae.com^
@@ -145399,6 +145404,7 @@
 ||doucheraisiny.com^
 ||doumeqtimrllx.online^
 ||doupiontikes.com^
+||douqkbykarmed.website^
 ||dousfhlyp.com^
 ||douxpatrix.click^
 ||dovecyton.com^
@@ -148078,6 +148084,7 @@
 ||farlquire.qpon^
 ||farmoutuvulas.qpon^
 ||faroffdilling.com^
+||farrierbookdom.com^
 ||farriercategoryidentifier.com^
 ||farsegoalie.cyou^
 ||fascespro.com^
@@ -150156,6 +150163,7 @@
 ||giddyrabiddaylight.com^
 ||giddyreport.com^
 ||gideonlnr.cyou^
+||gidotariesleprous.cfd^
 ||giedcastled.com^
 ||giemcusetaqqe.space^
 ||gifpxobkcwkpk.online^
@@ -151197,6 +151205,7 @@
 ||gyassacrunk.cyou^
 ||gybmppuezjtqe.space^
 ||gycqxkwnheidq.space^
+||gydwdxgyhthvt.website^
 ||gyfgwpqnkitsd.website^
 ||gygestopics.cyou^
 ||gyh4u2mzcvmij3yg.cfd^
@@ -154845,6 +154854,7 @@
 ||jnljmuyjaiohr.online^
 ||jnmncpoktqope.online^
 ||jnmqhpecyjrnf.online^
+||jnogqlwsgvmer.website^
 ||jnoxpedpszqfok.com^
 ||jnppwfozovsqd.online^
 ||jnqahbreekala.space^
@@ -156284,6 +156294,7 @@
 ||krkkjtdyhxtpx.space^
 ||krkqqmpvemkui.website^
 ||krkstrk.com^
+||krlfhtfpxlxpc.website^
 ||krlolheb.com^
 ||krmnk.com^
 ||krnflekesqqcw.website^
@@ -157547,6 +157558,7 @@
 ||lnkyuvtkam.com^
 ||lnmaolzmttfxx.site^
 ||lnobniicznwrk.website^
+||lnowscwbdxnkf.site^
 ||lnpgwvwlouwrd.online^
 ||lnprnyyqsstlh.space^
 ||lnqcfsnncjubr.space^
@@ -160439,6 +160451,7 @@
 ||nfvlaoizfiucd.site^
 ||nfvpgpsgyeprb.online^
 ||nfvsfizywhkvp.site^
+||nfwcafipucwnj.space^
 ||nfzlqrbklkecs.space^
 ||nfzpebljbplut.site^
 ||nfzxcsyycurrk.site^
@@ -166360,6 +166373,7 @@
 ||ransommaliciousveneering.com^
 ||ransomnotify.com^
 ||ransomssixtine.com^
+||ranykcibpkyil.website^
 ||ranzvozcywrcl.site^
 ||raoneoyubabas.space^
 ||raosmeac.net^
@@ -167263,6 +167277,7 @@
 ||rihbxnftttvlp.website^
 ||rihhfqeqwimni.website^
 ||rihurxgrxghfh.online^
+||rikiyvsetpsfr.space^
 ||riksmalcoddler.cfd^
 ||rillekizil.cfd^
 ||rillingrhumb.cyou^
@@ -167837,6 +167852,7 @@
 ||rtxrtb.com^
 ||rtxwkgaoguqix.site^
 ||rtxyikufim.com^
+||rtydardxwaszx.online^
 ||rtynctfs.com^
 ||rtyufo.com^
 ||rtyznd.com^
@@ -174290,6 +174306,7 @@
 ||uuxwydleeeqdg.online^
 ||uuyfkmaacszat.space^
 ||uuzkcflc.com^
+||uuzmmyleultbx.online^
 ||uuzzelntjacau.online^
 ||uv2rnirzt1u3yrptv9ngpb.cfd^
 ||uvbiyrhzsqcoq.space^
@@ -177268,6 +177285,7 @@
 ||xdlbfzopnshaa.site^
 ||xdltzbmlplnui.site^
 ||xdmanage.com^
+||xdmlkxparzdvh.online^
 ||xdmwyecqmbykn.website^
 ||xdnclxsxoozqv.online^
 ||xdneygldlewtb.space^
@@ -178131,6 +178149,7 @@
 ||ycaihhkovkgwt.website^
 ||ycawzjpzbzgvl.online^
 ||ycbagorxalxuy.space^
+||ycbnjcncdtkwq.space^
 ||yccplpnabsqttm.com^
 ||yccsuvitctcyc.site^
 ||ycdhgqvracdci.space^
@@ -178404,6 +178423,7 @@
 ||yjxrfwqjkxreb.online^
 ||yjyjyzprctiln.site^
 ||yjzuchutwulus.online^
+||ykagyvrcxjdkc.space^
 ||ykaphydsqfbkv.site^
 ||ykcnjritoluxy.store^
 ||ykcysiemqlyyb.online^
@@ -182909,6 +182929,7 @@
 ||hash.trafficmanager.net^
 ||dzpk40da28.com^
 ||40c0tbqi5f.com^
+||06t61ogyqt.com^
 ||xxrcueex1.com^
 ||e5er9tfyh.com^
 ||represent27.com^

@@ -1,0 +1,13 @@
+# BlockWinDomain.list (from surge)
+# Format: Surge RULE-SET
+# Rules: 10
+DOMAIN,update.googleapis.com
+DOMAIN,softwareupdate.vmware.com
+DOMAIN,update.pan.baidu.com
+DOMAIN,dtapp-pub.dingtalk.com
+DOMAIN-SUFFIX,photoshop.com
+DOMAIN-SUFFIX,huandian.com
+DOMAIN-SUFFIX,ieway.cn
+DOMAIN-SUFFIX,shellrs.com
+DOMAIN-KEYWORD,viewdepth
+DOMAIN-KEYWORD,ecopaste

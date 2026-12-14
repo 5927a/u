@@ -1,0 +1,259 @@
+payload:
+  # 禁止
+  # ======================
+  # 截图 / OCR / 录屏
+  # ======================
+  - PROCESS-NAME,PixPin.exe
+  - PROCESS-NAME,PixPinAuxiliary.exe
+  - PROCESS-NAME,snipaste.exe
+  - PROCESS-NAME,EcoPaste.exe
+  - PROCESS-NAME,ocr.exe
+  - PROCESS-NAME,EVCapture.exe
+  - PROCESS-NAME,ScreenshotHD.exe
+  - PROCESS-NAME,RecorderOnes.exe
+
+
+  # ======================
+  # 完美播放器
+  # ======================
+  - PROCESS-NAME,PureSet.exe
+  - PROCESS-NAME,uninst.exe
+  - PROCESS-NAME,IcarosConfig.exe
+  - PROCESS-NAME,madHcCtrl.exe
+  - PROCESS-NAME,madLevelsTweaker.exe
+  - PROCESS-NAME,madTPG.exe
+  - PROCESS-NAME,DesktopHook.exe
+  - PROCESS-NAME,DTDrop64.exe
+  - PROCESS-NAME,mpc-be64.exe
+  - PROCESS-NAME,mpc-hc64.exe
+  - PROCESS-NAME,PotPlayerMini64.exe
+  - PROCESS-NAME,main.exe
+  - PROCESS-NAME,main64.exe
+  - PROCESS-NAME,main64.exe
+
+  # ======================
+  # 搜狗输入法
+  # ======================
+  - PROCESS-NAME,crashrpt.exe
+  - PROCESS-NAME,Install64.exe
+  - PROCESS-NAME,PinyinUp.exe
+  - PROCESS-NAME,screencapture.exe
+  - PROCESS-NAME,SGBizLauncher.exe
+  - PROCESS-NAME,SGDownload.exe
+  - PROCESS-NAME,sgfeedbackhelper.exe
+  - PROCESS-NAME,SGIGuideHelper.exe
+  - PROCESS-NAME,SGKaomoji.exe
+  - PROCESS-NAME,SGMyInput.exe
+  - PROCESS-NAME,SGSmartAssistant.exe
+  - PROCESS-NAME,SGTool.exe
+  - PROCESS-NAME,SGWangzai.exe
+  - PROCESS-NAME,SGWebRender.exe
+  - PROCESS-NAME,SGWizard.exe
+  - PROCESS-NAME,SogouCloud.exe
+  - PROCESS-NAME,SogouImeRepair.exe
+  - PROCESS-NAME,SogouToolkits.exe
+  - PROCESS-NAME,userNetSchedule.exe
+  - PROCESS-NAME,SogouComMgr.exe
+  - PROCESS-NAME,biz_helper.exe
+  - PROCESS-NAME,biz_notify.exe
+  - PROCESS-NAME,biz_render.exe
+  - PROCESS-NAME,ginkgo.exe
+  - PROCESS-NAME,kdumprep.exe
+  - PROCESS-NAME,pdfsdk.exe
+  - PROCESS-NAME,menuexinstaller.exe
+  - PROCESS-NAME,SogouPlayLauncher.exe
+  - PROCESS-NAME,launcher_server.exe
+  - PROCESS-NAME,SOGOUSmartAssistant.exe
+  - PROCESS-NAME,isgpet.exe
+  - PROCESS-NAME,SGPicFaceTool.exe
+  - PROCESS-NAME,SogouFlash.exe
+  - PROCESS-NAME,SogouExe.exe
+  - PROCESS-NAME,SogouSvc.exe
+
+
+  # ======================
+  # WPS / Office
+  # ======================
+  - PROCESS-NAME,et.exe
+  - PROCESS-NAME,install_webmdshow.exe
+  - PROCESS-NAME,kcrashdumper.exe
+  - PROCESS-NAME,kcrashdumper64.exe
+  - PROCESS-NAME,ksolaunch.exe
+  - PROCESS-NAME,ksomisc.exe
+  - PROCESS-NAME,KSOXMLED.exe
+  - PROCESS-NAME,opencodecs_0.85.17777.exe
+  - PROCESS-NAME,pintaskbar.exe
+  - PROCESS-NAME,promecefpluginhost.exe
+  - PROCESS-NAME,restartexplorer.exe
+  - PROCESS-NAME,transerr.exe
+  - PROCESS-NAME,wpp.exe
+  - PROCESS-NAME,wps.exe
+  - PROCESS-NAME,wpscenter.exe
+  - PROCESS-NAME,wpsclouddisk.exe
+  - PROCESS-NAME,wpscloudlaunch.exe
+  - PROCESS-NAME,wpscloudsvr.exe
+  - PROCESS-NAME,wpsdoccenter.exe
+  - PROCESS-NAME,wpsoffice.exe
+  - PROCESS-NAME,WPSOfficePIA.exe
+  - PROCESS-NAME,wpspdf.exe
+  - PROCESS-NAME,Everything.exe
+  - PROCESS-NAME,dokanctl.exe
+  - PROCESS-NAME,install.exe
+  - PROCESS-NAME,oem.exe
+  - PROCESS-NAME,EqnEdit.exe
+  - PROCESS-NAME,uninst.exe
+  - PROCESS-NAME,oem_static.exe
+  - PROCESS-NAME,install.exe
+  - PROCESS-NAME,oem.exe
+  - PROCESS-NAME,updateself.exe
+  - PROCESS-NAME,updsynctool.exe
+  - PROCESS-NAME,wpsupdate.exe
+
+
+  # ======================
+  # Adobe
+  # ======================
+  - PROCESS-NAME,Adobe Crash Processor.exe
+  - PROCESS-NAME,convert.exe
+  - PROCESS-NAME,CRWindowsClientService.exe
+  - PROCESS-NAME,flitetranscoder.exe
+  - PROCESS-NAME,node.exe
+  - PROCESS-NAME,Photoshop.exe
+  - PROCESS-NAME,PhotoshopPrefsManager.exe
+  - PROCESS-NAME,pngquant.exe
+  - PROCESS-NAME,sniffer.exe
+  - PROCESS-NAME,Droplet Template.exe
+  - PROCESS-NAME,CEPHtmlEngine.exe
+  - PROCESS-NAME,amecommand.exe
+  - PROCESS-NAME,dynamiclinkmanager.exe
+  - PROCESS-NAME,dynamiclinkmediaserver.exe
+  - PROCESS-NAME,ImporterREDServer.exe
+
+  # ======================
+  # 2345
+  # ======================
+  - PROCESS-NAME,2345Login.exe
+  - PROCESS-NAME,2345PdfEditor.exe
+  - PROCESS-NAME,2345PdfReader.exe
+  - PROCESS-NAME,2345Pic.exe
+  - PROCESS-NAME,2345PicCapture.exe
+  - PROCESS-NAME,2345PicDumper.exe
+  - PROCESS-NAME,2345PicEdit.exe
+  - PROCESS-NAME,2345PicFeedback.exe
+  - PROCESS-NAME,2345PicHelper.exe
+  - PROCESS-NAME,2345PicHome.exe
+  - PROCESS-NAME,2345PicPrinter.exe
+  - PROCESS-NAME,2345PicViewer.exe
+  - PROCESS-NAME,2345Uninst.exe
+
+
+  # ======================
+  # 剪映 / 字节
+  # ======================
+  - PROCESS-NAME,JianyingPro.exe
+  - PROCESS-NAME,JianyingProTray.exe
+  - PROCESS-NAME,JianyingProService.exe
+  - PROCESS-NAME,JianyingPro-DiffUpgrade.exe
+  - PROCESS-NAME,ETLHelper.exe
+  - PROCESS-NAME,feedbacktool.exe
+  - PROCESS-NAME,ffmpeg.exe
+  - PROCESS-NAME,hpatchz.exe
+  - PROCESS-NAME,courgette64.exe
+  - PROCESS-NAME,VECrashHandler.exe
+  - PROCESS-NAME,VEFileVerify.exe
+  - PROCESS-NAME,VEHelper.exe
+
+
+  # ======================
+  # 播放器
+  # ======================
+  - PROCESS-NAME,PotPlayerMini64.exe
+  - PROCESS-NAME,opencodecs_0.85.17777.exe
+
+
+  # ======================
+  # 开发工具
+  # ======================
+  - PROCESS-NAME,node.exe
+  - PROCESS-NAME,subl.exe
+  - PROCESS-NAME,sublime_text.exe
+  - PROCESS-NAME,notepad++.exe
+
+
+  # ======================
+  # 文件工具
+  # ======================
+  - PROCESS-NAME,Everything.exe
+  - PROCESS-NAME,WizTree.exe
+  - PROCESS-NAME,WizTree64.exe
+  - PROCESS-NAME,zip.exe
+  - PROCESS-NAME,unzip.exe
+
+
+  # ======================
+  # NVIDIA / 钉钉
+  # ======================
+  - PROCESS-NAME,NVIDIA app.exe
+  - PROCESS-NAME,DingTalkUpdater.exe
+  - PROCESS-NAME,DingTalkCheck.exe
+
+
+  # ======================
+  # 系统 / Windows
+  # ======================
+  - PROCESS-NAME,ApplicationFrameHost.exe
+  - PROCESS-NAME,AggregatorHost.exe
+  - PROCESS-NAME,AgentService.exe
+  - PROCESS-NAME,agentactivationruntimestarter.exe
+  - PROCESS-NAME,CRWindowsClientService.exe
+
+
+  # ======================
+  # 更新 / 安装器
+  # ======================
+  - PROCESS-NAME,LiveUpdate.exe
+  - PROCESS-NAME,microsoftedgeupdate.exe
+  - PROCESS-NAME,update_installer.exe
+  - PROCESS-NAME,updateself.exe
+  - PROCESS-NAME,updsynctool.exe
+  - PROCESS-NAME,wpsupdate.exe
+  - PROCESS-NAME,app_shell_updater.exe
+
+
+  # ======================
+  # 崩溃 / 反馈 / 遥测
+  # ======================
+  - PROCESS-NAME,CrashSender.exe
+  - PROCESS-NAME,crashpad_handler.exe
+  - PROCESS-NAME,crash_handler.exe
+  - PROCESS-NAME,parfait_crash_handler.exe
+  - PROCESS-NAME,tt_crash_reporter.exe
+  - PROCESS-NAME,kcrashdumper.exe
+  - PROCESS-NAME,kcrashdumper64.exe
+  - PROCESS-NAME,nsregister.exe
+  - PROCESS-NAME,sgfeedbackhelper.exe
+
+  # ======================
+  # 滴答清单
+  # ======================
+  - PROCESS-NAME,TickTick.exe
+  - PROCESS-NAME,unins000.exe
+  
+  # ======================
+  # 其他
+  # ======================
+  - PROCESS-NAME,TrafficMonitor.exe
+  - PROCESS-NAME,QQEX.exe
+  - PROCESS-NAME,Xtransport.exe
+  - PROCESS-NAME,DesktopHook.exe
+  - PROCESS-NAME,DesktopHook64.exe
+  - PROCESS-NAME,DTDrop64.exe
+  - PROCESS-NAME,KillPot64.exe
+  - PROCESS-NAME,dokanctl.exe
+
+  # ======================
+  # app访问
+  # ======================
+  - AND,((PROCESS-NAME,DingTalk.exe),(DOMAIN-SUFFIX,google.com)),REJECT
+  - AND,((PROCESS-NAME,WXWorkWeb.exe),(DOMAIN-SUFFIX,google.com)),REJECT
+  - AND,((PROCESS-NAME,WXWork.exe),(DOMAIN-SUFFIX,google.com)),REJECT

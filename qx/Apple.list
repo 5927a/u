@@ -1,0 +1,29 @@
+# Apple.list (from surge)
+# Format: QuantumultX
+# Rules: 26
+host,account.apple.com,proxy
+host,appleid.apple.com,proxy
+host,idmsa.apple.com,proxy
+host,gsa.apple.com,proxy
+host-suffix,appleid.cdn-apple.com,proxy
+host-suffix,clientflow.apple.com,proxy
+host-suffix,apps.apple.com,proxy
+host-suffix,itunes.apple.com,proxy
+host,xp.apple.com,proxy
+host-suffix,mzstatic.com,proxy
+host-suffix,apple.news,proxy
+host-suffix,news-edge.apple.com,proxy
+host-suffix,news-events.apple.com,proxy
+host-suffix,tv.apple.com,proxy
+host-suffix,music.apple.com,proxy
+host-suffix,podcasts.apple.com,proxy
+host-suffix,books.apple.com,proxy
+host-suffix,siri.apple.com,proxy
+host-suffix,guzzoni.apple.com,proxy
+host-suffix,smoot.apple.com,proxy
+host,apple-native-relay.apple.com,proxy
+host-suffix,mask.icloud.com,proxy
+host-suffix,mask-api.icloud.com,proxy
+host-suffix,mask.apple-dns.net,proxy
+host-suffix,smp-device-content.apple.com,proxy
+host-suffix,idv.cdn-apple.com,proxy

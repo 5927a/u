@@ -1,6 +1,7 @@
 # adg (from adguardhome)
 # Format: QuantumultX
-# Rules: 200912
+# Rules: 200933
+host-suffix,archivedetpartitionvi.shop,proxy
 host-suffix,app.mirozen.com,proxy
 host-suffix,mowell.tech,proxy
 host-suffix,unfoldedtrade.com,proxy
@@ -11827,6 +11828,8 @@ host-suffix,adclient-uol.lp.uol.com.br,proxy
 host-suffix,adv.r7.com,proxy
 host-suffix,tagman.britishairways.com,proxy
 host-suffix,incoming.telemetry.mozilla.org,proxy
+host-suffix,stats.wolftv.st,proxy
+host-suffix,stats.ghostflix.st,proxy
 host-suffix,cafe24hosting.weblog.cafe24.com,proxy
 host-suffix,prod.events.mwm-publishing-platform.mwmwebapis.com,proxy
 host-suffix,umami.reelix.ac,proxy
@@ -140307,6 +140310,7 @@ host-suffix,bmdlexeunvdbt.site,proxy
 host-suffix,bmefkyuauinps.space,proxy
 host-suffix,bmfczkmrtnfzr.site,proxy
 host-suffix,bmfipimziwucr.online,proxy
+host-suffix,bmguqiyjecejc.online,proxy
 host-suffix,bmgzspzuahkgq.online,proxy
 host-suffix,bmhopeblziriy.online,proxy
 host-suffix,bmilhgcbajqgj.online,proxy
@@ -140894,6 +140898,7 @@ host-suffix,brujabaretmisterm.cyou,proxy
 host-suffix,brukejuang.com,proxy
 host-suffix,brulotbesootbattiks.qpon,proxy
 host-suffix,brummerbider.com,proxy
+host-suffix,brunestreeksvinals.cfd,proxy
 host-suffix,brunetteeffaceduring.com,proxy
 host-suffix,brunnmesuofgq.online,proxy
 host-suffix,bruntstabulae.com,proxy
@@ -145399,6 +145404,7 @@ host-suffix,doubtermanchetpageant.cyou,proxy
 host-suffix,doucheraisiny.com,proxy
 host-suffix,doumeqtimrllx.online,proxy
 host-suffix,doupiontikes.com,proxy
+host-suffix,douqkbykarmed.website,proxy
 host-suffix,dousfhlyp.com,proxy
 host-suffix,douxpatrix.click,proxy
 host-suffix,dovecyton.com,proxy
@@ -148078,6 +148084,7 @@ host-suffix,farjzgvholkpr.online,proxy
 host-suffix,farlquire.qpon,proxy
 host-suffix,farmoutuvulas.qpon,proxy
 host-suffix,faroffdilling.com,proxy
+host-suffix,farrierbookdom.com,proxy
 host-suffix,farriercategoryidentifier.com,proxy
 host-suffix,farsegoalie.cyou,proxy
 host-suffix,fascespro.com,proxy
@@ -150156,6 +150163,7 @@ host-suffix,giddyplastic.pro,proxy
 host-suffix,giddyrabiddaylight.com,proxy
 host-suffix,giddyreport.com,proxy
 host-suffix,gideonlnr.cyou,proxy
+host-suffix,gidotariesleprous.cfd,proxy
 host-suffix,giedcastled.com,proxy
 host-suffix,giemcusetaqqe.space,proxy
 host-suffix,gifpxobkcwkpk.online,proxy
@@ -151197,6 +151205,7 @@ host-suffix,gxzkljfo.com,proxy
 host-suffix,gyassacrunk.cyou,proxy
 host-suffix,gybmppuezjtqe.space,proxy
 host-suffix,gycqxkwnheidq.space,proxy
+host-suffix,gydwdxgyhthvt.website,proxy
 host-suffix,gyfgwpqnkitsd.website,proxy
 host-suffix,gygestopics.cyou,proxy
 host-suffix,gyh4u2mzcvmij3yg.cfd,proxy
@@ -154845,6 +154854,7 @@ host-suffix,jnjkkvkfwnlrd.site,proxy
 host-suffix,jnljmuyjaiohr.online,proxy
 host-suffix,jnmncpoktqope.online,proxy
 host-suffix,jnmqhpecyjrnf.online,proxy
+host-suffix,jnogqlwsgvmer.website,proxy
 host-suffix,jnoxpedpszqfok.com,proxy
 host-suffix,jnppwfozovsqd.online,proxy
 host-suffix,jnqahbreekala.space,proxy
@@ -156284,6 +156294,7 @@ host-suffix,krjyiwbdhujke.space,proxy
 host-suffix,krkkjtdyhxtpx.space,proxy
 host-suffix,krkqqmpvemkui.website,proxy
 host-suffix,krkstrk.com,proxy
+host-suffix,krlfhtfpxlxpc.website,proxy
 host-suffix,krlolheb.com,proxy
 host-suffix,krmnk.com,proxy
 host-suffix,krnflekesqqcw.website,proxy
@@ -157547,6 +157558,7 @@ host-suffix,lnkuotrldxswm.website,proxy
 host-suffix,lnkyuvtkam.com,proxy
 host-suffix,lnmaolzmttfxx.site,proxy
 host-suffix,lnobniicznwrk.website,proxy
+host-suffix,lnowscwbdxnkf.site,proxy
 host-suffix,lnpgwvwlouwrd.online,proxy
 host-suffix,lnprnyyqsstlh.space,proxy
 host-suffix,lnqcfsnncjubr.space,proxy
@@ -160439,6 +160451,7 @@ host-suffix,nfvhaykwspcus.website,proxy
 host-suffix,nfvlaoizfiucd.site,proxy
 host-suffix,nfvpgpsgyeprb.online,proxy
 host-suffix,nfvsfizywhkvp.site,proxy
+host-suffix,nfwcafipucwnj.space,proxy
 host-suffix,nfzlqrbklkecs.space,proxy
 host-suffix,nfzpebljbplut.site,proxy
 host-suffix,nfzxcsyycurrk.site,proxy
@@ -166360,6 +166373,7 @@ host-suffix,rannelquohog.com,proxy
 host-suffix,ransommaliciousveneering.com,proxy
 host-suffix,ransomnotify.com,proxy
 host-suffix,ransomssixtine.com,proxy
+host-suffix,ranykcibpkyil.website,proxy
 host-suffix,ranzvozcywrcl.site,proxy
 host-suffix,raoneoyubabas.space,proxy
 host-suffix,raosmeac.net,proxy
@@ -167263,6 +167277,7 @@ host-suffix,rigorbummer.cyou,proxy
 host-suffix,rihbxnftttvlp.website,proxy
 host-suffix,rihhfqeqwimni.website,proxy
 host-suffix,rihurxgrxghfh.online,proxy
+host-suffix,rikiyvsetpsfr.space,proxy
 host-suffix,riksmalcoddler.cfd,proxy
 host-suffix,rillekizil.cfd,proxy
 host-suffix,rillingrhumb.cyou,proxy
@@ -167837,6 +167852,7 @@ host-suffix,rtxfeed.com,proxy
 host-suffix,rtxrtb.com,proxy
 host-suffix,rtxwkgaoguqix.site,proxy
 host-suffix,rtxyikufim.com,proxy
+host-suffix,rtydardxwaszx.online,proxy
 host-suffix,rtynctfs.com,proxy
 host-suffix,rtyufo.com,proxy
 host-suffix,rtyznd.com,proxy
@@ -174290,6 +174306,7 @@ host-suffix,uuwymmmufdurj.space,proxy
 host-suffix,uuxwydleeeqdg.online,proxy
 host-suffix,uuyfkmaacszat.space,proxy
 host-suffix,uuzkcflc.com,proxy
+host-suffix,uuzmmyleultbx.online,proxy
 host-suffix,uuzzelntjacau.online,proxy
 host-suffix,uv2rnirzt1u3yrptv9ngpb.cfd,proxy
 host-suffix,uvbiyrhzsqcoq.space,proxy
@@ -177268,6 +177285,7 @@ host-suffix,xdjrubbfsyrzq.site,proxy
 host-suffix,xdlbfzopnshaa.site,proxy
 host-suffix,xdltzbmlplnui.site,proxy
 host-suffix,xdmanage.com,proxy
+host-suffix,xdmlkxparzdvh.online,proxy
 host-suffix,xdmwyecqmbykn.website,proxy
 host-suffix,xdnclxsxoozqv.online,proxy
 host-suffix,xdneygldlewtb.space,proxy
@@ -178131,6 +178149,7 @@ host-suffix,ycabzuutwyjqh.online,proxy
 host-suffix,ycaihhkovkgwt.website,proxy
 host-suffix,ycawzjpzbzgvl.online,proxy
 host-suffix,ycbagorxalxuy.space,proxy
+host-suffix,ycbnjcncdtkwq.space,proxy
 host-suffix,yccplpnabsqttm.com,proxy
 host-suffix,yccsuvitctcyc.site,proxy
 host-suffix,ycdhgqvracdci.space,proxy
@@ -178404,6 +178423,7 @@ host-suffix,yjwajohilqxia.online,proxy
 host-suffix,yjxrfwqjkxreb.online,proxy
 host-suffix,yjyjyzprctiln.site,proxy
 host-suffix,yjzuchutwulus.online,proxy
+host-suffix,ykagyvrcxjdkc.space,proxy
 host-suffix,ykaphydsqfbkv.site,proxy
 host-suffix,ykcnjritoluxy.store,proxy
 host-suffix,ykcysiemqlyyb.online,proxy
@@ -182909,6 +182929,7 @@ host-suffix,cnzz.trafficmanager.net,proxy
 host-suffix,hash.trafficmanager.net,proxy
 host-suffix,dzpk40da28.com,proxy
 host-suffix,40c0tbqi5f.com,proxy
+host-suffix,06t61ogyqt.com,proxy
 host-suffix,xxrcueex1.com,proxy
 host-suffix,e5er9tfyh.com,proxy
 host-suffix,represent27.com,proxy

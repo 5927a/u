@@ -1,0 +1,13 @@
+# BlockWinDomain.list (from surge)
+# Format: QuantumultX
+# Rules: 10
+host,update.googleapis.com,proxy
+host,softwareupdate.vmware.com,proxy
+host,update.pan.baidu.com,proxy
+host,dtapp-pub.dingtalk.com,proxy
+host-suffix,photoshop.com,proxy
+host-suffix,huandian.com,proxy
+host-suffix,ieway.cn,proxy
+host-suffix,shellrs.com,proxy
+host-keyword,viewdepth,proxy
+host-keyword,ecopaste,proxy

@@ -1,0 +1,3 @@
+! Lan.list (from surge)
+! Format: AdGuard Home
+! Rules: 0

@@ -1,0 +1,14 @@
+# BlockIOS.list (from surge)
+# Format: Surge RULE-SET
+# Rules: 11
+DOMAIN,mesu.apple.com
+DOMAIN,gdmf.apple.com
+DOMAIN,gdmf-ados.apple.com
+DOMAIN,gsra.apple.com
+DOMAIN,appldnld.apple.com
+DOMAIN,gg.apple.com
+DOMAIN,updates.cdn-apple.com
+DOMAIN,updates-http.cdn-apple.com
+DOMAIN,xp.apple.com
+DOMAIN,component-ota-cn.allawntech.com
+DOMAIN,h5fs.coloros.com

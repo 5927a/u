@@ -1,0 +1,29 @@
+! Apple.list (from surge)
+! Format: AdGuard Home
+! Rules: 26
+|account.apple.com^
+|appleid.apple.com^
+|idmsa.apple.com^
+|gsa.apple.com^
+||appleid.cdn-apple.com^
+||clientflow.apple.com^
+||apps.apple.com^
+||itunes.apple.com^
+|xp.apple.com^
+||mzstatic.com^
+||apple.news^
+||news-edge.apple.com^
+||news-events.apple.com^
+||tv.apple.com^
+||music.apple.com^
+||podcasts.apple.com^
+||books.apple.com^
+||siri.apple.com^
+||guzzoni.apple.com^
+||smoot.apple.com^
+|apple-native-relay.apple.com^
+||mask.icloud.com^
+||mask-api.icloud.com^
+||mask.apple-dns.net^
+||smp-device-content.apple.com^
+||idv.cdn-apple.com^

@@ -1,0 +1,14 @@
+# BlockIOS.list (from surge)
+# Format: QuantumultX
+# Rules: 11
+host,mesu.apple.com,proxy
+host,gdmf.apple.com,proxy
+host,gdmf-ados.apple.com,proxy
+host,gsra.apple.com,proxy
+host,appldnld.apple.com,proxy
+host,gg.apple.com,proxy
+host,updates.cdn-apple.com,proxy
+host,updates-http.cdn-apple.com,proxy
+host,xp.apple.com,proxy
+host,component-ota-cn.allawntech.com,proxy
+host,h5fs.coloros.com,proxy

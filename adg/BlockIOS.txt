@@ -1,0 +1,14 @@
+! BlockIOS.list (from surge)
+! Format: AdGuard Home
+! Rules: 11
+|mesu.apple.com^
+|gdmf.apple.com^
+|gdmf-ados.apple.com^
+|gsra.apple.com^
+|appldnld.apple.com^
+|gg.apple.com^
+|updates.cdn-apple.com^
+|updates-http.cdn-apple.com^
+|xp.apple.com^
+|component-ota-cn.allawntech.com^
+|h5fs.coloros.com^

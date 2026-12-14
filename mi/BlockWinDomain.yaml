@@ -1,0 +1,14 @@
+# BlockWinDomain.list (from surge)
+# Format: Mihomo classical/yaml
+# Rules: 10
+payload:
+  - 'DOMAIN,update.googleapis.com'
+  - 'DOMAIN,softwareupdate.vmware.com'
+  - 'DOMAIN,update.pan.baidu.com'
+  - 'DOMAIN,dtapp-pub.dingtalk.com'
+  - '+.photoshop.com'
+  - '+.huandian.com'
+  - '+.ieway.cn'
+  - '+.shellrs.com'
+  - 'DOMAIN-KEYWORD,viewdepth'
+  - 'DOMAIN-KEYWORD,ecopaste'

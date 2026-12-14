@@ -1,0 +1,199 @@
+# 高德地图
+DOMAIN,free-aos-cdn-image.amap.com
+DOMAIN-SUFFIX,v.smtcdns.com
+
+# 钉钉、优酷、小红书、阿里追踪、京东快手
+DOMAIN,adashx.ut.dingtalk.com
+DOMAIN,h-adashx.ut.dingtalk.com
+DOMAIN,userlink.alicdn.com
+DOMAIN,idklog.ingeek.com
+
+# 运营商
+DOMAIN-SUFFIX,cmpassport.com
+DOMAIN-SUFFIX,wostore.cn
+DOMAIN-SUFFIX,jspatch.com
+
+# 东方财富广告
+DOMAIN-SUFFIX,g1.dfcfw.com
+
+# 输入法相关
+DOMAIN-SUFFIX,account.sogou.com
+DOMAIN-SUFFIX,cloud.pinyin.sogou.com
+DOMAIN-SUFFIX,config.pinyin.sogou.com
+DOMAIN-SUFFIX,data.ie.sogou.com
+DOMAIN-SUFFIX,get.sogou.com
+DOMAIN-SUFFIX,ie.sogou.com
+DOMAIN-SUFFIX,ime.sogou.com
+DOMAIN-SUFFIX,macime.sogou.com
+DOMAIN-SUFFIX,pinyin.sogou.com
+DOMAIN-SUFFIX,proxy.sogou.com
+DOMAIN-SUFFIX,push.sogou.com
+DOMAIN-SUFFIX,security.ie.sogou.com
+DOMAIN-SUFFIX,shouji.sogou.com
+DOMAIN-SUFFIX,tb.sogou.com
+DOMAIN-SUFFIX,vinci.ie.sogou.com
+DOMAIN-SUFFIX,wap.sogou.com
+DOMAIN-SUFFIX,sogou.com
+DOMAIN-SUFFIX,dr-ime.baidu.com
+DOMAIN-SUFFIX,mime.baidu.com
+DOMAIN-SUFFIX,olime.baidu.com
+DOMAIN-SUFFIX,pcinput.baidu.com
+DOMAIN-SUFFIX,tips.ime.baidu.com
+DOMAIN-SUFFIX,typing.bae.baidu.com
+DOMAIN-SUFFIX,updateime.baidu.com
+
+# 掌阅 / iReader 阅读类
+DOMAIN-SUFFIX,ireader.com
+DOMAIN-SUFFIX,ireader.com.cn
+DOMAIN-SUFFIX,ireader.live
+DOMAIN-SUFFIX,ireader.mobi
+DOMAIN-SUFFIX,ireaderm.com
+DOMAIN-SUFFIX,ireaderm.net
+DOMAIN-SUFFIX,iremaker.com
+DOMAIN-SUFFIX,mgcube.cn
+DOMAIN-SUFFIX,palmebook.com
+DOMAIN-SUFFIX,palmeread.cn
+DOMAIN-SUFFIX,palmeread.com
+DOMAIN-SUFFIX,palmestore.cn
+DOMAIN-SUFFIX,palmestore.com
+DOMAIN-SUFFIX,transmonkey.cn
+DOMAIN-SUFFIX,transmonkey.com
+DOMAIN-SUFFIX,transmonkey.net
+DOMAIN-SUFFIX,z3.cn
+DOMAIN-SUFFIX,zhangyue.com
+DOMAIN-SUFFIX,zhangyue.net
+DOMAIN-SUFFIX,zhangyue01.com
+DOMAIN-SUFFIX,zhangyue02.com
+DOMAIN-SUFFIX,zhangyue03.com
+DOMAIN-SUFFIX,zhi3.com.cn
+DOMAIN-SUFFIX,zhi3.net
+DOMAIN-SUFFIX,zuoshujiang.com
+DOMAIN-SUFFIX,biquapi.xyz
+DOMAIN-SUFFIX,corp3g.cn
+
+# QQ与Google
+DOMAIN-SUFFIX,safebrowsing.googleapis.com
+DOMAIN-SUFFIX,safebrowsing.googleapis-cn.com
+DOMAIN-SUFFIX,urlsec.qq.com
+DOMAIN-SUFFIX,r.release.qq.com
+
+# 万年历
+DOMAIN,msgn.51wnl-cq.com
+DOMAIN,adn.51wnl-cq.com
+DOMAIN,abconfig.51wnl-cq.com
+DOMAIN,apic.51wnl-cq.com
+DOMAIN,r.51wnl-cq.com
+DOMAIN,c.51wnl-cq.com
+DOMAIN,mantis.bayescom.com
+DOMAIN,dspad.51wnl-cq.com
+DOMAIN,long.fei.somamobi.com
+DOMAIN,stats.litemob.net
+DOMAIN-SUFFIX,partner.sm.cn
+DOMAIN-SUFFIX,oartner.uc.cn
+DOMAIN-SUFFIX,partner.uc.cn
+DOMAIN-SUFFIX,iytcdn.com
+
+# 高德地图开屏
+DOMAIN,awaken.amap.com
+
+# 其他杂项
+DOMAIN-SUFFIX,collect.ux.21cn.com
+DOMAIN-SUFFIX,fengkongcloud.com
+DOMAIN-SUFFIX,tnc3-alisc1.zijieapi.com
+DOMAIN-SUFFIX,jddebug.com
+DOMAIN-SUFFIX,google.cn
+DOMAIN-SUFFIX,fanyi.baidu.com
+DOMAIN-SUFFIX,fanyi-api.baidu.com
+DOMAIN-SUFFIX,fanyi.youdao.com
+DOMAIN-SUFFIX,xterminal.cn
+DOMAIN-SUFFIX,bitenn.com
+DOMAIN-SUFFIX,pv.sohu.com
+
+# 【字节】字节跳动 / 穿山甲
+DOMAIN,lf-ad-ies.bytecdn.cn
+DOMAIN,s3a.pstatp.com
+DOMAIN,tosv.boe.byted.org
+DOMAIN,tosv.byted.org
+DOMAIN,da.bridgeturbo.com
+DOMAIN,adx-os.bridgeturbo.com
+
+# 【腾讯】统计 / 腾讯视频配置
+DOMAIN,info4.video.qq.com
+DOMAIN,info6.video.qq.com
+
+# 【百度】
+DOMAIN,fc-video.cdn.bcebos.com
+DOMAIN,fcvbjbcebos.baidu.com
+
+# 【联盟】广告联盟
+DOMAIN,sdk.tianmu.mobi
+DOMAIN,adx.adtaipo.com
+DOMAIN,adxapi.readgps.com
+DOMAIN,t.fanglinad.com
+DOMAIN,nfy.slyxmobi.com
+DOMAIN,api.mobrtb.com
+DOMAIN,ssp.maplehaze.cn
+DOMAIN,cdn.cmgadx.com
+DOMAIN,adsoss.zhinengxiyifang.cn
+DOMAIN,bdsp-x.jd.com
+
+# 【海外】海外广告网络
+DOMAIN,gfp.veta.naver.com
+
+# 【DNS】HTTPDNS
+DOMAIN,httpdns.yunxindns.com
+DOMAIN,httpdns.calorietech.com
+DOMAIN,lofter.httpdns.c.163.com
+DOMAIN,music.httpdns.c.163.com
+
+# 【抖音】长连接
+# 抖音消息/直播异常时，注释掉本段
+DOMAIN,frontier-aweme-hl.snssdk.com
+DOMAIN,frontier-aweme.snssdk.com
+DOMAIN,frontier-quic-test.bytedance.com
+
+# 【小红书】｜
+DOMAIN,t-ads.xiaohongshu.com
+
+# 【知乎】
+DOMAIN,appcloud.zhihu.com
+DOMAIN,mqtt.zhihu.com
+
+#═════════════════════#
+DOMAIN,apm.gotokeep.com
+DOMAIN,kad.gotokeep.com
+
+#═════════════════════#
+DOMAIN,et.ykccn.com
+
+#═════════════════════#
+DOMAIN,adstatic.peopleapp.com
+DOMAIN,ad.myfriday.cn
+DOMAIN,ad.lofter.com
+DOMAIN,ad.mcloud.139.com
+DOMAIN,ad.xiaotucc.com
+DOMAIN,ad.ysepay.com
+DOMAIN,ads.ysepay.com
+DOMAIN,axxd.xmseeyouyima.com
+DOMAIN,ssp.soulapp.cn
+DOMAIN,live-ads.huya.com
+DOMAIN,jad-api.jin10.com
+DOMAIN,adm.10jqka.com.cn
+DOMAIN,ssp.dzh.com.cn
+DOMAIN,ads.iconntech.com
+
+#═════════════════════#
+DOMAIN-SUFFIX,i18n-pglstatp.com
+DOMAIN-SUFFIX,l.qq.com
+DOMAIN-SUFFIX,adukwai.com
+
+#═════════════════════#
+DOMAIN-SUFFIX,trace.video.qq.com
+
+#高德
+AND,((URL-REGEX,"^http:\/\/.+\/amdc\/mobileDispatch"),(USER-AGENT,"AMapiPhone*"))
+
+#═════════════════════#
+#DOMAIN-KEYWORD,-ad-sign.byteimg.com
+#DOMAIN-KEYWORD,-ad.byteoversea.com
+#DOMAIN-KEYWORD,asiad.byteactivity
