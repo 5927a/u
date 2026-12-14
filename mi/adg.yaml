@@ -446,6 +446,7 @@ payload:
   - '+.demonicclanstarch.com'
   - '+.one-new-message.com'
   - '+.qwooxrmixmzi.com'
+  - '+.direct-specific.com'
   - '+.irregularglancedyielded.com'
   - '+.stanzytkyx.com'
   - '+.controversychilly.com'
@@ -8222,6 +8223,7 @@ payload:
   - '+.a.hentaiocean.com'
   - '+.adradar.io'
   - '+.ads.starzd.pro'
+  - '+.advertising.civitai'
   - '+.iwad.cachefly.net'
   - '+.ad-server.linkvertise.com'
   - '+.cdn.advertiser.linkvertise.com'
@@ -8240,6 +8242,7 @@ payload:
   - '+.cdn.empower.net'
   - '+.micro.rubiconproject.com'
   - '+.promo.evvnt.com'
+  - '+.id-msp.newsbreak.com'
   - '+.msp.newsbreak.com'
   - '+.29773.v.fwmrm.net'
   - '+.813c5.v.fwmrm.net'
@@ -8591,6 +8594,8 @@ payload:
   - '+.serie-vostfr.com'
   - '+.tulip18.com'
   - '+.wtm.monitoringservice.co'
+  - '+.freecontent.date'
+  - '+.freecontent.stream'
   - '+.mine.torrent.pw'
   - '+.ads2native.com'
   - '+.hdvmyo.com'
@@ -8667,6 +8672,7 @@ payload:
   - '+.b10.justacdn.net'
   - '+.wkzw.me'
   - '+.dhkqqe.top'
+  - '+.fjuga.top'
   - '+.avspda.xyz'
   - '+.666hh999gg.com'
   - '+.776.jstatic.xyz'
@@ -8977,6 +8983,7 @@ payload:
   - '+.proppellerads.ru'
   - '+.usesentry.com'
   - '+.fzgrpqktmq.com'
+  - '+.vst.videolink'
   - '+.ippscriptbear.com'
   - '+.builthuosefor.com'
   - '+.gomtdata.com'
@@ -9035,6 +9042,7 @@ payload:
   - '+.a.ava.com.ua'
   - '+.add.in.ua'
   - '+.adpro.com.ua'
+  - '+.banner.kiev.ua'
   - '+.context.hotline.ua'
   - '+.context.meta.ua'
   - '+.holder.com.ua'
@@ -9224,6 +9232,7 @@ payload:
   - '+.adrun.ru'
   - '+.pwwghcyzsn.info'
   - '+.gswtol.com'
+  - '+.yxhstwzjbu.info'
   - '+.traffer.biz'
   - '+.tophitbit.com'
   - '+.bs-dante.ru'
@@ -9517,6 +9526,7 @@ payload:
   - '+.adwolf.ru'
   - '+.adylalahb.ru'
   - '+.aerontre.com'
+  - '+.afdads.com'
   - '+.affiliate.astraweb.com'
   - '+.affiliates.a2hosting.com'
   - '+.agitazio.com'
@@ -9528,8 +9538,10 @@ payload:
   - '+.alfainternet.su'
   - '+.alfatarget.ru'
   - '+.allbn.net'
+  - '+.allmt.com'
   - '+.allowac.com'
   - '+.alltizer.ru'
+  - '+.almosto.com'
   - '+.alpari.ru'
   - '+.amazingcl.ru'
   - '+.amzbr.com'
@@ -9567,6 +9579,7 @@ payload:
   - '+.ban.mirorgazma.ru'
   - '+.banamertur.com'
   - '+.banerator.net'
+  - '+.banner-in.net'
   - '+.banner.lbs.km.ru'
   - '+.bannerbook.ru'
   - '+.bannernetwork.net'
@@ -9635,6 +9648,7 @@ payload:
   - '+.clickhere.ru'
   - '+.clickov.com'
   - '+.clickscapture.com'
+  - '+.clickvip.ru'
   - '+.cmix.org'
   - '+.cobrand.ria.com'
   - '+.codeonclick.com'
@@ -9678,12 +9692,14 @@ payload:
   - '+.delightcash.com'
   - '+.delta.mediafort.ru'
   - '+.digital-forest.info'
+  - '+.dl.qcash.ws'
   - '+.domertb.com'
   - '+.doortrade.ru'
   - '+.download.mediaplay.ru'
   - '+.drivenetwork.online'
   - '+.drivenetwork.ru'
   - '+.e-partner.ru'
+  - '+.eberalofe.pro'
   - '+.econrus.ru'
   - '+.edirect.efind.ru'
   - '+.effad.ru'
@@ -9694,6 +9710,7 @@ payload:
   - '+.ergs4.com'
   - '+.eroksen.ru'
   - '+.estiques.com'
+  - '+.et-code.ru'
   - '+.etarg.ru'
   - '+.ettalhap.com'
   - '+.eu.market-place.su'
@@ -9720,6 +9737,7 @@ payload:
   - '+.galaxymeet.ru'
   - '+.gameteaser.ru'
   - '+.gatewey.net'
+  - '+.gbs.gamingmedia.ru'
   - '+.gdeslon.ru'
   - '+.get-ads.ru'
   - '+.get35.com'
@@ -9733,6 +9751,7 @@ payload:
   - '+.giotyo.com'
   - '+.globalstars.ru'
   - '+.globalteaser.com'
+  - '+.globalteaser.ru'
   - '+.globaltizer.ru'
   - '+.gnezdo.ru'
   - '+.go.jetswap.com'
@@ -9773,6 +9792,7 @@ payload:
   - '+.imarker.ru'
   - '+.img1458.r.worldssl.net'
   - '+.img1461.r.worldssl.net'
+  - '+.imgg.dt00.net'
   - '+.imho.ru'
   - '+.imrk.net'
   - '+.inetlog.ru'
@@ -9797,6 +9817,7 @@ payload:
   - '+.ivoxua.socratos.net'
   - '+.jofbu.com'
   - '+.joycasino.com'
+  - '+.js.goods.redtram.com'
   - '+.jvs.price.ru'
   - '+.kadam.net'
   - '+.kalooga.com'
@@ -9849,6 +9870,7 @@ payload:
   - '+.livesurf.ru'
   - '+.loadmoney.ru'
   - '+.login.tracking101.com'
+  - '+.loneday.com'
   - '+.lookszone.ru'
   - '+.lordofads.com'
   - '+.lovn.ru'
@@ -9900,6 +9922,7 @@ payload:
   - '+.mipagerank.com'
   - '+.mixadvert.com'
   - '+.mixtraff.com'
+  - '+.mjavagames.ru'
   - '+.mmcispartners.com'
   - '+.mobiads.ru'
   - '+.mobioffers.ru'
@@ -9907,10 +9930,13 @@ payload:
   - '+.modelatos.com'
   - '+.moe.video'
   - '+.moevideo.biz'
+  - '+.moneymaiker.ru'
+  - '+.moneysyst.biz'
   - '+.moogle.ru'
   - '+.moviead55.ru'
   - '+.mp-https.info'
   - '+.mpay69.biz'
+  - '+.mptri.net'
   - '+.mrbasic.com'
   - '+.multonly.ru'
   - '+.mxcount.com'
@@ -9945,6 +9971,7 @@ payload:
   - '+.nwmum.com'
   - '+.nyyed.com'
   - '+.obigre.ru'
+  - '+.obislame.ru'
   - '+.oconner.biz'
   - '+.oconner.link'
   - '+.office.ad1.ru'
@@ -9990,6 +10017,7 @@ payload:
   - '+.pir.zspb.ru'
   - '+.placeoff.ru'
   - '+.planetapozitiva.ru'
+  - '+.platinumcode.net'
   - '+.pluginsjquery.com'
   - '+.pokrutim.ru'
   - '+.popinads.com'
@@ -10002,7 +10030,11 @@ payload:
   - '+.promo.md'
   - '+.promo.partner.alawar.ru'
   - '+.promo.rzonline.ru'
+  - '+.promoblocks.ru'
   - '+.promoheads.com'
+  - '+.psma01.com'
+  - '+.psma02.com'
+  - '+.psma03.com'
   - '+.psmardr.com'
   - '+.putana.cz'
   - '+.pwnz.org'
@@ -10032,6 +10064,7 @@ payload:
   - '+.realtraf.net'
   - '+.reasulty.com'
   - '+.rebevengwas.com'
+  - '+.rebill.me'
   - '+.redclick.ru'
   - '+.redexchange.net'
   - '+.redflu.ru'
@@ -10067,6 +10100,7 @@ payload:
   - '+.rtb-media.ru'
   - '+.rtb.com.ru'
   - '+.rtbweb.com'
+  - '+.ruscams.com'
   - '+.rushkolnik.ru'
   - '+.rustrackers.ru'
   - '+.rutarget.ru'
@@ -10103,8 +10137,10 @@ payload:
   - '+.skypromotion.ru'
   - '+.slickjump.net'
   - '+.slopeac.com'
+  - '+.smart.allocine.fr'
   - '+.smigid.ru'
   - '+.smilered.com'
+  - '+.sn00.net'
   - '+.socadvnet.com'
   - '+.sochetat.net'
   - '+.sopital.com'
@@ -10120,12 +10156,14 @@ payload:
   - '+.static.clickscloud.net'
   - '+.static.terrhq.ru'
   - '+.stripvidz.com'
+  - '+.superpcexpert.ru'
   - '+.superstyle.ru'
   - '+.supertop.ru'
   - '+.supertura.com'
   - '+.surfe.pro'
   - '+.surfearner.com'
   - '+.svk-native.ru'
+  - '+.talkfusion.com'
   - '+.talysu.info'
   - '+.targetix.net'
   - '+.td-everest.biz'
@@ -10145,7 +10183,9 @@ payload:
   - '+.textun.ru'
   - '+.tg.mybb.ru'
   - '+.th700.com'
+  - '+.timedirect.ru'
   - '+.titanpoker.com'
+  - '+.tiz.neosmi.ru'
   - '+.tizer.passion.ru'
   - '+.tizer.ukraine-ru.net'
   - '+.tizer24.ru'
@@ -10158,6 +10198,7 @@ payload:
   - '+.tle.ru'
   - '+.tm-core.net'
   - '+.tmozs.com'
+  - '+.tmserver-2.net'
   - '+.tmstrack.com'
   - '+.tnd.ecefibwja.xyz'
   - '+.todaymix.ru'
@@ -10257,6 +10298,7 @@ payload:
   - '+.vtdoska.ru'
   - '+.vtrtl.de'
   - '+.wapstart.ru'
+  - '+.web-rotation.net'
   - '+.webmedia.co.il'
   - '+.webturn.ru'
   - '+.webunder.ru'
@@ -10297,6 +10339,7 @@ payload:
   - '+.xsell.6waves.com'
   - '+.ybpxv.com'
   - '+.ynwia.com'
+  - '+.yottos.com'
   - '+.yourlustmedia.com'
   - '+.yugaley.info'
   - '+.zamok911.com'
@@ -10943,6 +10986,8 @@ payload:
   - '+.lf-static.tiktokpangle-cdn-us.com'
   - '+.crossadsapi.ecomobileapp.com'
   - '+.service-ad-image-ga.prd.pluto.tv'
+  - '+.pavoshare.com'
+  - '+.global-staticplat.cdn.bcebos.com'
   - '+.datk.bridgeoos.com'
   - '+.ads.appbundledownload.com'
   - '+.san.myadssupport.com'
@@ -11068,6 +11113,7 @@ payload:
   - '+.thecatmachine.com'
   - '+.blueduckredapple.com'
   - '+.mobilefuse.com'
+  - '+.api-ad-callback.mobiuspace.net'
   - '+.gdl.i9dhjx.ru'
   - '+.mobidriven.com'
   - '+.liftoff-creatives.io'
@@ -11224,6 +11270,7 @@ payload:
   - '+.look.kfiopkln.com'
   - '+.adplex.co.kr'
   - '+.tveta.naver.net'
+  - '+.deliveryengine.adswizz.com'
   - '+.sitemaji.com'
   - '+.adsapi.manhuaren.com'
   - '+.euadsapi.manhuaren.com'
@@ -11261,7 +11308,6 @@ payload:
   - '+.sumatoad.com'
   - '+.gdn.bigfishgames.com'
   - '+.ad.daum.net'
-  - '+.et-code.ru'
   - '+.api.ad-locus.com'
   - '+.023hysj.com'
   - '+.lxqcgj.com'
@@ -11288,6 +11334,7 @@ payload:
   - '+.adslot.uc.cn'
   - '+.disqusads.com'
   - '+.adtheorent.com'
+  - '+.api.cloudmobi.net'
   - '+.cdns.lodeo.io'
   - '+.ingamesads.gameloft.com'
   - '+.mxvp-ad-config-prod-1.zenmxapps.com'
@@ -11305,6 +11352,7 @@ payload:
   - '+.apptornado.com'
   - '+.api.pingstart.com'
   - '+.ad.cauly.co.kr'
+  - '+.config.appjolt.com'
   - '+.adflake.com'
   - '+.ads.aitype.net'
   - '+.ad-creatives-public.commondatastorage.googleapis.com'
@@ -11642,6 +11690,7 @@ payload:
   - '+.ads.livetvcdn.net'
   - '+.adshow.sc2tv.ru'
   - '+.afbanner.kinobomber3.online'
+  - '+.an.yandex'
   - '+.an.yandex.ru'
   - '+.b.1istochnik.ru'
   - '+.b.povarenok.ru'
@@ -11897,6 +11946,7 @@ payload:
   - '+.analytics.canibringto.com'
   - '+.analytics.cesaralvescorretor.com.br'
   - '+.analytics.chefnudge.com'
+  - '+.analytics.chophim'
   - '+.analytics.clivemeindl.com'
   - '+.analytics.codealpha.io'
   - '+.analytics.coolsite.cc'
@@ -13235,8 +13285,10 @@ payload:
   - '+.op.fintables.com'
   - '+.stats.spidersense.xyz'
   - '+.umami.vidcore.net'
+  - '+.analytics.dulo'
   - '+.umami.vidfast.vc'
   - '+.umami.vidup.to'
+  - '+.cnt.iceporn'
   - '+.bigdata.downza.com'
   - '+.zenstats.yzhy19.cn'
   - '+.data.vzhh.de'
@@ -14221,6 +14273,7 @@ payload:
   - '+.tracking.broadpeak.io'
   - '+.a.wing.st'
   - '+.metrics.elcomercio.es'
+  - '+.sw.vidmoly'
   - '+.ad-manager.matsukiyococokara-online.com'
   - '+.stat.s.ee'
   - '+.tracker.mida-app.io'
@@ -14256,6 +14309,7 @@ payload:
   - '+.bzr.openai.com'
   - '+.rlog.baifentan.com'
   - '+.analytics.laxamentum.tech'
+  - '+.e.missav'
   - '+.u.omgjav.com'
   - '+.n.nstbrowser.io'
   - '+.stats.stellar.rip'
@@ -14316,6 +14370,7 @@ payload:
   - '+.api.analytics.dobrosvyaz.com'
   - '+.stats-cdn.polyspeak.ai'
   - '+.dap.hindustantimes.com'
+  - '+.faro.civitai'
   - '+.analyticsehnwe.servicebus.windows.net'
   - '+.flow-control.profitroom.net'
   - '+.e2.sy-d.io'
@@ -14451,6 +14506,7 @@ payload:
   - '+.samsung-beacons.xumo.com'
   - '+.stats.zincdrive.com'
   - '+.nid.the-sun.com'
+  - '+.log.api-maps.yandex'
   - '+.okr.sbdv.ru'
   - '+.api.eye.sbdv.ru'
   - '+.clickbeat.sberdevices.ru'
@@ -14475,6 +14531,7 @@ payload:
   - '+.spm.gmarket.co.kr'
   - '+.atsssl.gmarket.co.kr'
   - '+.utsssl.gmarket.co.kr'
+  - '+.ats.gmarket.co.kr'
   - '+.weblog.eseoul.go.kr'
   - '+.qa-track.ssg.com'
   - '+.track.ssg.com'
@@ -14520,6 +14577,7 @@ payload:
   - '+.counter.reddigital.ru'
   - '+.pixel.udpauto.ru'
   - '+.tag.perx.ru'
+  - '+.datadog-log.clovergames.io'
   - '+.counter.powr.io'
   - '+.events1.avantisvideo.com'
   - '+.prebid.tapatalk.com'
@@ -14573,6 +14631,7 @@ payload:
   - '+.trafficmanager.anyclip.com'
   - '+.r.anime-go.cc'
   - '+.doppler.hulu.com'
+  - '+.me9ddf.moebelix'
   - '+.hw-t.hypers.com.cn'
   - '+.prd-collect-llm.xverse.cn'
   - '+.securemetrics.apple.com'
@@ -14694,6 +14753,7 @@ payload:
   - '+.iot.skywayplatform.com'
   - '+.rcu.skywayplatform.com'
   - '+.tad.tygem.com'
+  - '+.touch.yesim'
   - '+.uac.heraldcorp.com'
   - '+.applytics.my1337jog.run'
   - '+.applytics.os4work.com'
@@ -14755,6 +14815,7 @@ payload:
   - '+.usage.trackjs.com'
   - '+.rainbow-prod-jdlog.ldoverseas.com'
   - '+.posthog.lingvanex.com'
+  - '+.analytics.vgtimes'
   - '+.bee.tc.easebar.com'
   - '+.site-see.slgnt.eu'
   - '+.site-azp.slgnt.eu'
@@ -14934,6 +14995,7 @@ payload:
   - '+.sgtm.stihl.ru'
   - '+.sgtm.tripping.com'
   - '+.sgtm.walbrook.ac.uk'
+  - '+.sgtm.wimdu'
   - '+.sst.altenpflege-online.net'
   - '+.sst.mkb-brandstof.nl'
   - '+.data.festool.pl'
@@ -15171,6 +15233,7 @@ payload:
   - '+.event-dot-procolor-backend.appspot.com'
   - '+.prod.event.mwm-asset-manager.mwmwebapis.com'
   - '+.api.amplitudeexperiment.com'
+  - '+.analytics.ahrefs'
   - '+.montelena.gmarket.co.kr'
   - '+.stats.hitwebcloud.de'
   - '+.amplitude.bandlab.com'
@@ -15264,6 +15327,7 @@ payload:
   - '+.sgtm.atg.se'
   - '+.sgtm.blume2000.de'
   - '+.sgtm.csas.cz'
+  - '+.sgtm.fairmont'
   - '+.sgtm.kaspersky.de'
   - '+.sgtm.macrolibrarsi.it'
   - '+.sgtm.mapei.com'
@@ -15367,6 +15431,8 @@ payload:
   - '+.doppler-beacon.cbsivideo.com'
   - '+.lake.studydrive.net'
   - '+.ce.x-opt.io'
+  - '+.backstory.ebay'
+  - '+.edgetrksvc.ebay'
   - '+.analytics.global.sky.com'
   - '+.analytics.cosmonova.net'
   - '+.pn.ybp.yahoo.com'
@@ -15413,6 +15479,7 @@ payload:
   - '+.newsstat.dallasnews.com'
   - '+.e.channelexco.com'
   - '+.analytics.languagetoolplus.com'
+  - '+.ubt.tracking.shopee'
   - '+.log.classting.com'
   - '+.tracker.gamemonkey.org'
   - '+.tracker-v4.gamedock.io'
@@ -15439,6 +15506,7 @@ payload:
   - '+.metrics.freemake.com'
   - '+.analytics.freemake.com'
   - '+.matomo.similarweb.io'
+  - '+.taplytics-umami.grubhub.com'
   - '+.s.wayfair.com'
   - '+.imk.neweggimages.com'
   - '+.grgnsht.nzxt.com'
@@ -15620,6 +15688,7 @@ payload:
   - '+.tracking.tving.com'
   - '+.c.statcounter.com'
   - '+.a.mts.ru'
+  - '+.analytics.streamfab'
   - '+.m.1gr.cz'
   - '+.a.1gr.cz'
   - '+.pvnwap.zol.com.cn'
@@ -15659,6 +15728,7 @@ payload:
   - '+.openrate.aweber.com'
   - '+.tracker.iplocation.net'
   - '+.e20d8e38992b.o3n.io'
+  - '+.adservice.google'
   - '+.weblog.kma.go.kr'
   - '+.track.exame.com'
   - '+.t.syosetu.org'
@@ -15785,6 +15855,7 @@ payload:
   - '+.cdn-redirector.glopal.com'
   - '+.storelog.kode.co.kr'
   - '+.ampltd2.medal.tv'
+  - '+.stats.debatdirect.tweedekamer.nl'
   - '+.analytics.dugun.com'
   - '+.report2.iciba.com'
   - '+.report.iciba.com'
@@ -15805,6 +15876,7 @@ payload:
   - '+.rec.banggood.com'
   - '+.metrics.icloud.com'
   - '+.units.knotch.it'
+  - '+.sgtm.fashionunited'
   - '+.mercury.coupang.com'
   - '+.client-telemetry.roblox.com'
   - '+.tracing.roblox.com'
@@ -15842,6 +15914,7 @@ payload:
   - '+.stat.airdroid.com'
   - '+.tracker.ranker.com'
   - '+.c.salon24.pl'
+  - '+.pixel.archive'
   - '+.cl.t3n.de'
   - '+.d1n00d49gkbray.cloudfront.net'
   - '+.in.unext.jp'
@@ -15857,6 +15930,8 @@ payload:
   - '+.mixpanel-proxy.ted.com'
   - '+.zc.adswizz.com'
   - '+.collect.nature.com'
+  - '+.analytics-api.dvdfab'
+  - '+.servo-report.dvdfab'
   - '+.anonym.data.funkedigital.de'
   - '+.analytics.makeitmeme.com'
   - '+.harvester.cms.markiza.sk'
@@ -15883,6 +15958,7 @@ payload:
   - '+.real-feedback.toros.daum.net'
   - '+.pingback.giphy.com'
   - '+.utsssl.auction.co.kr'
+  - '+.uts.auction.co.kr'
   - '+.montelena-rcv.auction.co.kr'
   - '+.analytics.zoomit.ir'
   - '+.prd-collector-platform.ex.co'
@@ -15898,6 +15974,8 @@ payload:
   - '+.sgtm.simoahava.com'
   - '+.lists.ccmbg.com'
   - '+.track-srv.vietnamnet.vn'
+  - '+.stw.zone-telechargement'
+  - '+.stats.zone-telechargement'
   - '+.stats.tirexo.blue'
   - '+.tracking.univtec.com'
   - '+.counter.sberbank.ru'
@@ -16212,8 +16290,10 @@ payload:
   - '+.broker.datazoom.io'
   - '+.bt.mediaimpact.de'
   - '+.buf.lemonde.fr'
+  - '+.button.blogs.yandex'
   - '+.bwb101.goo.ne.jp'
   - '+.bzclk.baidu.com'
+  - '+.c.bigmir.net'
   - '+.c.hit.ua'
   - '+.c.ipaddress.com'
   - '+.c.msn.com'
@@ -16254,12 +16334,19 @@ payload:
   - '+.cmstrendslog.indiatimes.com'
   - '+.cmstrendslog.timesnow.tv'
   - '+.cnt.alawar.com'
+  - '+.cnt.hd21'
   - '+.cnt.logoslovo.ru'
   - '+.cnt.nicemix.com'
   - '+.cnt.nov.ru'
+  - '+.cnt.nuvid'
+  - '+.cnt.proporn'
   - '+.cnt.rambler.ru'
   - '+.cnt.ramlife.ru'
+  - '+.cnt.tubeon'
+  - '+.cnt.vivatube'
+  - '+.cnt.winporn'
   - '+.cnt.xhamster.com'
+  - '+.cnt.yeptube'
   - '+.codes.royalad.pl'
   - '+.collect.igodigital.com'
   - '+.collect.usefathom.com'
@@ -16271,6 +16358,7 @@ payload:
   - '+.collector.bunchbox.co'
   - '+.collector.cdp.cnn.com'
   - '+.collector.githubapp.com'
+  - '+.collector.hamsterix'
   - '+.collector.ksax.com'
   - '+.collector.kstptv5.com'
   - '+.collector.leaddyno.com'
@@ -16515,6 +16603,7 @@ payload:
   - '+.gscounters.gigya.com'
   - '+.gtm.beiersdorf.com'
   - '+.gtm.udemy.com'
+  - '+.gtmdev.jabra'
   - '+.guq9.vente-unique.it'
   - '+.harvester.hbpl.co.uk'
   - '+.harvester.hnonline.sk'
@@ -16543,6 +16632,7 @@ payload:
   - '+.ibeat.indiatimes.com'
   - '+.ichnaea-web.netflix.com'
   - '+.ichnaea.netflix.com'
+  - '+.img.opentracker.net'
   - '+.imp.go.sohu.com'
   - '+.improving.wuzhuiso.com'
   - '+.in.cuebiq.com'
@@ -17181,6 +17271,7 @@ payload:
   - '+.track.buybox.click'
   - '+.track.catalogs.com'
   - '+.track.cbs.com'
+  - '+.track.datescan.info'
   - '+.track.dictionary.com'
   - '+.track.easeus.com'
   - '+.track.effiliation.com'
@@ -17337,6 +17428,7 @@ payload:
   - '+.vortex.hulu.com'
   - '+.vry9.destinia.com'
   - '+.w88.espn.com'
+  - '+.wa.gmx'
   - '+.wa.mail.com'
   - '+.wa.ui-portal.de'
   - '+.wa.web.de'
@@ -18018,6 +18110,7 @@ payload:
   - '+.analytics.wachanga.app'
   - '+.usage.digitalconcerthall.com'
   - '+.report.starshort.online'
+  - '+.clarity.ms'
   - '+.engagelab.cc'
   - '+.global-sis.engagelab.com'
   - '+.events-stream-svc.cordial.io'
@@ -18125,6 +18218,7 @@ payload:
   - '+.appcpi.net'
   - '+.event.aimailhome.io'
   - '+.mon.capcutapi.us'
+  - '+.mssdk.capcutapi.us'
   - '+.mon16-normal-us-ttp.capcutapi.us'
   - '+.log16-normal-us-ttp.capcutapi.us'
   - '+.jdlog.uu.cc'
@@ -18247,6 +18341,7 @@ payload:
   - '+.stbid.ru'
   - '+.stat.nsc-lab.io'
   - '+.cnlogs.umengcloud.com'
+  - '+.logservice.dbankcloud.cn'
   - '+.logs.nebulahoroscope.com'
   - '+.braveglobal.tv'
   - '+.collect.ureca-lab.com'
@@ -18305,6 +18400,7 @@ payload:
   - '+.analytics.kidoz.net'
   - '+.track.tenjin.com'
   - '+.tracking.ws.eurosport.com'
+  - '+.analysis.polarisoffice.com'
   - '+.fraudmetrix.cn'
   - '+.analysys.cn'
   - '+.logs.supersonic.com'
@@ -18605,6 +18701,8 @@ payload:
   - '+.umengjmacs.m.taobao.com'
   - '+.umengacs.m.taobao.com'
   - '+.analytics-api.liveapp.com'
+  - '+.log-collector.shopee'
+  - '+.seller-log-collector.shopee'
   - '+.telemetry.voxeet.com'
   - '+.conversions.appsflyer.com'
   - '+.collect.serious.li'
@@ -18737,7 +18835,6 @@ payload:
   - '+.beacon.shazam.com'
   - '+.beha.ksmobile.com'
   - '+.bidder.mdspinc.com'
-  - '+.c.bigmir.net'
   - '+.cedexis-radar.net'
   - '+.clientmetrics-augmentum.kik.com'
   - '+.clientmetrics.kik.com'
@@ -20357,7 +20454,6 @@ payload:
   - '+.channel-analysis-js.gmw.cn'
   - '+.kaiseki-website.com'
   - '+.site-kaiseki-tool.com'
-  - '+.clarity.ms'
   - '+.plugins.soclminer.com.br'
   - '+.adrizer.com'
   - '+.contentsfeed.com'
@@ -20520,6 +20616,8 @@ payload:
   - '+.track.customer.io'
   - '+.lcs.loginfra.com'
   - '+.aukana.jp'
+  - '+.stat.tiara'
+  - '+.track.tiara'
   - '+.telemetry.api.wmcdp.io'
   - '+.logs.psm.wmcdp.io'
   - '+.doubleverify.com'
@@ -20579,6 +20677,7 @@ payload:
   - '+.tracker.durasite.net'
   - '+.growthrx.in'
   - '+.clickcease.com'
+  - '+.logs.juspay.in'
   - '+.http-intake.logs.datadoghq.com'
   - '+.browser-intake-datadoghq.eu'
   - '+.zprk.io'
@@ -20739,6 +20838,7 @@ payload:
   - '+.deep.bi'
   - '+.lists-tracking.komando.com'
   - '+.logs.roku.com'
+  - '+.tms-st.cdn.ngenix.net'
   - '+.track.aplaut.io'
   - '+.stat.tildacdn.com'
   - '+.cervell.io'
@@ -20752,6 +20852,7 @@ payload:
   - '+.ladsp.com'
   - '+.i.compendium.com'
   - '+.conductrics.com'
+  - '+.zorosrv.com'
   - '+.api.cazamba.com'
   - '+.maliva-mcs.byteoversea.com'
   - '+.sgali-mcs.byteoversea.com'
@@ -21549,6 +21650,7 @@ payload:
   - '+.hit2map.com'
   - '+.hitbox.com'
   - '+.hitcount.dk'
+  - '+.hitcounter.ru'
   - '+.hitcounterstats.com'
   - '+.hitgelsin.com'
   - '+.hitmaster.de'
@@ -22129,6 +22231,7 @@ payload:
   - '+.scarabresearch.com'
   - '+.sciencerevenue.com'
   - '+.scounter.rambler.ru'
+  - '+.script.opentracker.net'
   - '+.scriptil.com'
   - '+.scripts21.com'
   - '+.scriptshead.com'
@@ -46323,6 +46426,7 @@ payload:
   - '+.tagcommander.laredoute.ru'
   - '+.tc.europcar.de'
   - '+.tcdata.fnac.com'
+  - '+.tccd.douglas'
   - '+.ast.autobild.de'
   - '+.ast.bild.de'
   - '+.ast.computerbild.de'
@@ -134920,7 +135024,6 @@ payload:
   - '+.digiads.co.id'
   - '+.etoads.net'
   - '+.forumiklan.com'
-  - '+.groupiklan.com'
   - '+.gummy-debt.com'
   - '+.gudangbanner.com'
   - '+.halal.ad'
@@ -134936,7 +135039,6 @@ payload:
   - '+.iklanhemat.com'
   - '+.iklanhoki.com'
   - '+.iklanoke.com'
-  - '+.iklantelevisi.com'
   - '+.iklantext.com'
   - '+.iklanumum.com'
   - '+.istanaimpian1.com'
@@ -134963,7 +135065,6 @@ payload:
   - '+.tinggalklik.com'
   - '+.topklik.com'
   - '+.topsurfer.com'
-  - '+.uadexchange.com'
   - '+.useads.com'
   - '+.webiklan.com'
   - '+.yesads.com'
@@ -134982,7 +135083,6 @@ payload:
   - '+.villainoussession.com'
   - '+.push.cnnindonesia.com'
   - '+.decafeligiblyhad.com'
-  - '+.rfesgftfefdesrfewsterwtfgewtfe.store'
   - '+.aurum.tirto.id'
   - '+.motionless-bus.com'
   - '+.archivehub.com.ng'
@@ -135022,6 +135122,7 @@ payload:
   - '+.battueskink.com'
   - '+.buffermotivatorsuffice.com'
   - '+.eccentricsterilizevastness.com'
+  - '+.rfesgftfefdesrfewsterwtfgewtfe.store'
   - '+.shopnoit.com'
   - '+.team-168.com'
   - '+.tokoviral.online'
@@ -135536,6 +135637,7 @@ payload:
   - '+.367p.com'
   - '+.3696a16444.com'
   - '+.36ynxfq51xpkmc.cfd'
+  - '+.37311d8f46.com'
   - '+.37371489bd.com'
   - '+.3768f88292.com'
   - '+.378ed00341.com'
@@ -135613,6 +135715,7 @@ payload:
   - '+.41yrolo837ewwb72un48.cfd'
   - '+.42299b10ef.com'
   - '+.42c978b2c6.com'
+  - '+.42clr5zr147fzk.rest'
   - '+.42ff946c7d.com'
   - '+.42h53btwzc28j4941vjz4622.rest'
   - '+.42jdbcb.de'
@@ -136311,6 +136414,7 @@ payload:
   - '+.abdncdbuocpvf.space'
   - '+.abedfufmbzbyp.space'
   - '+.abedhoneycastle.com'
+  - '+.abeikdndnpvzw.online'
   - '+.abelestheca.com'
   - '+.abelianmxd.cfd'
   - '+.abendaimed.com'
@@ -137132,7 +137236,6 @@ payload:
   - '+.afcontent.net'
   - '+.afcwphzvleh.com'
   - '+.afcyhf.com'
-  - '+.afdads.com'
   - '+.afdcghrbqxxdr.space'
   - '+.afddnrtqjixxq.space'
   - '+.afdhlmqknpjuv.website'
@@ -137278,6 +137381,7 @@ payload:
   - '+.agbcrilvyxnoeb.com'
   - '+.agbgzfclbclwc.online'
   - '+.agbmkhorbeeqf.space'
+  - '+.agccrsrygkkxq.website'
   - '+.agcdn.com'
   - '+.agcuhgtnsyfds.online'
   - '+.agdbaltzyo.com'
@@ -137703,6 +137807,7 @@ payload:
   - '+.alkhwvzuifbeu.website'
   - '+.alkjwptwpvwzd.site'
   - '+.alkpuzaghtfoc.website'
+  - '+.alkumanrrhoxp.website'
   - '+.alkydalmoign.com'
   - '+.alkylolzircon.com'
   - '+.allabc.com'
@@ -137754,6 +137859,7 @@ payload:
   - '+.alnkhrhndzofe.online'
   - '+.alnnagsc.in'
   - '+.alnuingarret.cyou'
+  - '+.alnwxhfxgysaik.com'
   - '+.aloftriottomato.com'
   - '+.alogiansear.com'
   - '+.alonedisallowrearview.com'
@@ -137838,6 +137944,7 @@ payload:
   - '+.ambientplatform.vn'
   - '+.ambitionbookingslick.com'
   - '+.ambitious-collar.pro'
+  - '+.ambitious-flight.pro'
   - '+.ambitiousmarket.pro'
   - '+.amblerpisky.cfd'
   - '+.ambres.xyz'
@@ -137941,6 +138048,7 @@ payload:
   - '+.amxeojrliaeia.space'
   - '+.amxrpujyldelq.space'
   - '+.amxrtb.com'
+  - '+.amxwgujsdqpmq.space'
   - '+.amxxream.in'
   - '+.amygbowtjjzah.online'
   - '+.amylumauster.rest'
@@ -138276,6 +138384,7 @@ payload:
   - '+.apvdr.com'
   - '+.apvspakdxysqn.site'
   - '+.apvwiaqjvw.com'
+  - '+.apxcacok.in'
   - '+.apxkemelin.cyou'
   - '+.apxlbzpsvdife.site'
   - '+.apxlv.com'
@@ -138471,6 +138580,7 @@ payload:
   - '+.artwareshambu.com'
   - '+.arubdaraqigxc.site'
   - '+.arubiueqdfrzm.space'
+  - '+.arumfugging.rest'
   - '+.arumhelps.com'
   - '+.aruntacircler.cfd'
   - '+.aruntacondo.com'
@@ -139156,6 +139266,7 @@ payload:
   - '+.azoritekebobsviscose.cfd'
   - '+.azotatebuboslean.cyou'
   - '+.azoximematapi.com'
+  - '+.azqlpqdqftmdyc.com'
   - '+.azqzdzdczrcxn.space'
   - '+.azrmpjyh.com'
   - '+.azrzuqoaghfn.com'
@@ -139513,6 +139624,7 @@ payload:
   - '+.bbmknnomcostx.site'
   - '+.bbncehzcukgux.space'
   - '+.bbnjohxcxmpej.online'
+  - '+.bbnomt3jm8rx9i.rest'
   - '+.bbnqwnpljcaqt.website'
   - '+.bbofqpmhexpli.site'
   - '+.bbpaakofsfydc.online'
@@ -139661,6 +139773,7 @@ payload:
   - '+.bedsitcovert.qpon'
   - '+.bedsockfebrile.cyou'
   - '+.beduckidaeanaudiles.cyou'
+  - '+.beduncestrakesbirths.cfd'
   - '+.beefinbagoong.qpon'
   - '+.beehivesmokeremotionally.com'
   - '+.beeishwrap.com'
@@ -139702,6 +139815,7 @@ payload:
   - '+.begopacas.com'
   - '+.begraindodder.cyou'
   - '+.begrimebridely.com'
+  - '+.beguessnardoo.rest'
   - '+.begunksplints.com'
   - '+.behavepassword.com'
   - '+.behearbkpt.com'
@@ -140028,7 +140142,9 @@ payload:
   - '+.bi2oc18ujgnhfffjm1c.cfd'
   - '+.biaboaethusatawkee.cyou'
   - '+.biancasunlit.com'
+  - '+.biaofopdakxok.space'
   - '+.biarhejukhyrf.space'
+  - '+.biasesniggershate.cyou'
   - '+.biaxalwoibe.com'
   - '+.biberonambler.qpon'
   - '+.bibrhubxbyyfq.site'
@@ -140388,6 +140504,7 @@ payload:
   - '+.bltyxiybbdema.online'
   - '+.blubberlog.com'
   - '+.bludgeentraps.com'
+  - '+.blue-lake.pro'
   - '+.blue-ribbonmacadamizeprovide.com'
   - '+.blue-technology.pro'
   - '+.blue99703.com'
@@ -140604,6 +140721,7 @@ payload:
   - '+.bondfondif.com'
   - '+.bonduccodline.com'
   - '+.bonducdetroit.com'
+  - '+.boneenbrasque.com'
   - '+.bonepa.com'
   - '+.bongacams11.com'
   - '+.bongacams7.com'
@@ -140660,6 +140778,7 @@ payload:
   - '+.bootyregisteredcleared.com'
   - '+.bopako.com'
   - '+.bopsaretes.com'
+  - '+.bopwraegbxkbo.website'
   - '+.bopyrusfinalehazers.qpon'
   - '+.boqzpzzvazeke.space'
   - '+.boranclangs.cfd'
@@ -140777,6 +140896,7 @@ payload:
   - '+.bpbriictmvhdk.site'
   - '+.bpchucmkmflez.online'
   - '+.bpcieckgpwjqp.site'
+  - '+.bpcwyzvhjfosy.website'
   - '+.bpdudejimdmdf.online'
   - '+.bpgritsnivsgk.space'
   - '+.bphekomorrvvx.site'
@@ -140797,6 +140917,7 @@ payload:
   - '+.bqaijuqtjwpbf.website'
   - '+.bqbwvfofginwp.online'
   - '+.bqenzxdijbdov.space'
+  - '+.bqerwdkiqxxdm.online'
   - '+.bqglwzsuxvfsr.space'
   - '+.bqguxfqlaerbi.site'
   - '+.bqifheyrsbgqa.site'
@@ -141188,6 +141309,7 @@ payload:
   - '+.budtawney.com'
   - '+.budtimekusso.cfd'
   - '+.budzuhvgyppka.site'
+  - '+.buenoluau.rest'
   - '+.buevafbtqeaaz.website'
   - '+.buffaloviolet.com'
   - '+.buffetaccommodating.com'
@@ -141210,6 +141332,7 @@ payload:
   - '+.buildnaq91.site'
   - '+.buildsstate.com'
   - '+.builtinintriguingchained.com'
+  - '+.buipdqpvktahj.site'
   - '+.bujcnegdeblpz.space'
   - '+.bujjjyrrhddua.site'
   - '+.bukusukses.com'
@@ -141435,6 +141558,7 @@ payload:
   - '+.bxozlgmmqvvvb.site'
   - '+.bxrcbgbdtpfoz.site'
   - '+.bxrlptloondxl.space'
+  - '+.bxsamqzllnjvx.website'
   - '+.bxtsmtolgicqe.website'
   - '+.bxtubfjlscnxw.space'
   - '+.bxtxxmqhrhtge.site'
@@ -142734,6 +142858,7 @@ payload:
   - '+.clerumzanana.rest'
   - '+.clerusotiose.click'
   - '+.cletkgeeyjqsu.space'
+  - '+.clever-black.pro'
   - '+.cleverbasin.com'
   - '+.cleverdonut.biz'
   - '+.clevernt.com'
@@ -143197,6 +143322,7 @@ payload:
   - '+.comptlychopped.cfd'
   - '+.computecarites.qpon'
   - '+.comradegoodsfloor.com'
+  - '+.conablevictussceptry.cfd'
   - '+.conanttopspin.com'
   - '+.conative.network'
   - '+.concealtraveller.com'
@@ -143458,6 +143584,7 @@ payload:
   - '+.cottagewidowy.qpon'
   - '+.cottedepiglot.com'
   - '+.cotttortor.cyou'
+  - '+.cotvmawjmntnu.site'
   - '+.cotxriwmudsth.website'
   - '+.cotypesmalabar.cfd'
   - '+.cotypuetvyooy.site'
@@ -143535,6 +143662,7 @@ payload:
   - '+.coyolparkassleekit.cfd'
   - '+.coyoteshell.com'
   - '+.coysbrandi.com'
+  - '+.cozestoasteeossicle.cyou'
   - '+.coziesmaltman.com'
   - '+.cozieswarned.com'
   - '+.coziljdwxincr.site'
@@ -143610,6 +143738,7 @@ payload:
   - '+.cqxfhwmednxod.online'
   - '+.cqxxbsxdrukdd.site'
   - '+.cqyifcjecyqhu.website'
+  - '+.cqz2lftreho259mo3fttmtippy41xv4hzv.rest'
   - '+.cqzddfxybkwcw.online'
   - '+.cqzrlquec45klq.cfd'
   - '+.cr-brands.net'
@@ -143723,6 +143852,7 @@ payload:
   - '+.crimsonrhyme.com'
   - '+.crimsonserene.com'
   - '+.crimumbowosith.qpon'
+  - '+.crinelalundum.click'
   - '+.cringezonearistocracy.com'
   - '+.crippletouret.com'
   - '+.crisisinanehalted.com'
@@ -144355,6 +144485,7 @@ payload:
   - '+.dahhegnmbrdgv.site'
   - '+.dahomansloesrooming.cfd'
   - '+.dahomeyrooed.cfd'
+  - '+.dahoonssublate.cyou'
   - '+.dahracppb.com'
   - '+.daidledtwibill.cfd'
   - '+.dailunskinfatting.cfd'
@@ -144362,6 +144493,7 @@ payload:
   - '+.dailyc24.com'
   - '+.dainchausantfleck.qpon'
   - '+.daintilyrare.com'
+  - '+.daintpluffyscholia.cyou'
   - '+.daintynotice.com'
   - '+.daisycrose.cfd'
   - '+.daivendtzsbws.space'
@@ -144407,6 +144539,7 @@ payload:
   - '+.danubehounded.com'
   - '+.danzonbeacher.com'
   - '+.daobaalzioctx.online'
+  - '+.daokydmvoypdo.website'
   - '+.daoxwweomcsvt.site'
   - '+.daphnews.com'
   - '+.dappedsimnel.cfd'
@@ -144685,6 +144818,7 @@ payload:
   - '+.debutknee.com'
   - '+.debutpoignantsudden.com'
   - '+.decansuspire.cfd'
+  - '+.decarchobiism.cfd'
   - '+.decatepooch.rest'
   - '+.decayedhogton.com'
   - '+.deccaeycnc.com'
@@ -145064,6 +145198,7 @@ payload:
   - '+.dgoynwlmoxgsx.space'
   - '+.dgrtccqbovu.com'
   - '+.dgtsowpvnhodi.site'
+  - '+.dgualkmdqybme.site'
   - '+.dguveltqwkzyg.online'
   - '+.dguvjpegbqawv.online'
   - '+.dgvhzcxksncni.website'
@@ -145249,7 +145384,6 @@ payload:
   - '+.dircomism.click'
   - '+.dirdumaigre.com'
   - '+.direcompulsion.com'
-  - '+.direct-specific.com'
   - '+.directaclick.com'
   - '+.directdexchange.com'
   - '+.directionotterrecharger.com'
@@ -145511,6 +145645,7 @@ payload:
   - '+.dlojjmuuesfrj.space'
   - '+.dlonte.xyz'
   - '+.dlowktdzuxjcp.space'
+  - '+.dlphashzfgqho.online'
   - '+.dlqetfcxdfzxr.online'
   - '+.dltawrvjtzizg.site'
   - '+.dluamgkgwpeks.site'
@@ -145601,10 +145736,12 @@ payload:
   - '+.doakzcovnlibh.space'
   - '+.dobbomqaokbpw.site'
   - '+.dobbyporn.com'
+  - '+.dobidoist.com'
   - '+.dobrhoovkxoru.website'
   - '+.dobsonabduces.click'
   - '+.dobytowsy.com'
   - '+.dobzrojnergly.space'
+  - '+.docinddbqgawl.site'
   - '+.dockskitlope.cfd'
   - '+.docpicvggkfcp.site'
   - '+.docsnsowpvltz.site'
@@ -145788,6 +145925,7 @@ payload:
   - '+.dpiyodunvixyk.online'
   - '+.dpizyarnfpcxw.site'
   - '+.dpkscisydbyzp.space'
+  - '+.dpmdfaeqdrmsd.online'
   - '+.dpmnzkkkpgxzv.space'
   - '+.dpmoemsgcxqkz.space'
   - '+.dpmsrv.com'
@@ -145804,6 +145942,7 @@ payload:
   - '+.dpylesvzwtxpl.site'
   - '+.dqbskbox.com'
   - '+.dqcciibtvbsqq.online'
+  - '+.dqcikjhmmppxj.website'
   - '+.dqciuftqqizon.website'
   - '+.dqcnhcmiaosjv.online'
   - '+.dqdifcoeiohsu.online'
@@ -146437,6 +146576,7 @@ payload:
   - '+.duflij.com'
   - '+.dugygysn.com'
   - '+.dugzikkif.in'
+  - '+.duhjtdchwimyc.website'
   - '+.duhkxehelalch.store'
   - '+.duhxgrfaziemg.site'
   - '+.dujmhxypzptan.space'
@@ -146614,6 +146754,7 @@ payload:
   - '+.dyzmo.com'
   - '+.dyztytjvtqcsx.online'
   - '+.dz4ad.com'
+  - '+.dzbxzjxlmqdom.website'
   - '+.dzdyehthvvklf.online'
   - '+.dzgblqdbbjehb.website'
   - '+.dzgenrsxwnebu.website'
@@ -146637,6 +146778,7 @@ payload:
   - '+.dztvugxbghvdo.space'
   - '+.dzvnirqek.com'
   - '+.dzyuqtbjjtfpg.site'
+  - '+.dzyybvrysqoot.space'
   - '+.e048c7714c.com'
   - '+.e0800cb704.com'
   - '+.e091049a84.com'
@@ -146657,6 +146799,7 @@ payload:
   - '+.e448bf91d1.com'
   - '+.e4d190f9dd.com'
   - '+.e4d4c71c5c.com'
+  - '+.e4v6hhmfjix5obzm.cfd'
   - '+.e50386fc45.com'
   - '+.e56f75c63c.com'
   - '+.e5726f832b.com'
@@ -146744,6 +146887,7 @@ payload:
   - '+.easelsakhlame.com'
   - '+.easelunawarefunds.com'
   - '+.easilygreateststuff.com'
+  - '+.easilyindice.rest'
   - '+.easselyerth.cfd'
   - '+.eastrk-dn.com'
   - '+.eastrk-lg.com'
@@ -146837,6 +146981,7 @@ payload:
   - '+.ecjhgxpqqpuzu.website'
   - '+.ecjrzisfqedcu.space'
   - '+.eckesutzwko.com'
+  - '+.eckleinpeebeen.cfd'
   - '+.ecknbonfiftad.website'
   - '+.eclegmamettle.qpon'
   - '+.eclkmpsa.com'
@@ -147016,6 +147161,7 @@ payload:
   - '+.efthjcbyvbhci.space'
   - '+.efuidisvwunmp.site'
   - '+.efvcxevyy9lqbf.cfd'
+  - '+.efwwrenuoxteq.space'
   - '+.efxqyibekupxf.space'
   - '+.efyjmxdbrwths.online'
   - '+.efyqbufbkbdsw.site'
@@ -147176,6 +147322,7 @@ payload:
   - '+.ejtdyzgjoypbz.online'
   - '+.ejuacikpcxjyk.online'
   - '+.ejubffgqqurwz.space'
+  - '+.ejuyajhlppbone.com'
   - '+.ejvuppeygvigv.website'
   - '+.ejwrttytszbph.space'
   - '+.ejwuggreielhn.site'
@@ -147273,6 +147420,7 @@ payload:
   - '+.elementarysinger.com'
   - '+.elementsacorncolossal.com'
   - '+.elemoltwigful.com'
+  - '+.elepaiochaum.click'
   - '+.elerscxhgclau.site'
   - '+.elerxbfwrkwnb.site'
   - '+.elevationhypnotize.com'
@@ -147365,6 +147513,7 @@ payload:
   - '+.embraidcolloprhoda.cyou'
   - '+.embraveanderun.com'
   - '+.embroiderynaturalistsfighter.com'
+  - '+.embrowdmarasca.com'
   - '+.embruegeobios.qpon'
   - '+.embusqugaumish.com'
   - '+.embwmpt.com'
@@ -147397,6 +147546,7 @@ payload:
   - '+.emlcrypmmupcd.site'
   - '+.emlifok.info'
   - '+.emmenickettrin.qpon'
+  - '+.emmetspuds.cyou'
   - '+.emmyeveque.com'
   - '+.emnwivlrmorwm.website'
   - '+.emoteremex.click'
@@ -147417,6 +147567,7 @@ payload:
   - '+.emprisebuccatecappy.cyou'
   - '+.empty-player.com'
   - '+.emptypattern.pro'
+  - '+.emptyshoonabd.cyou'
   - '+.emqfusvmjnlsk.space'
   - '+.emqsqruu.com'
   - '+.emrldtp.cc'
@@ -147818,6 +147969,7 @@ payload:
   - '+.ero-advertising.com'
   - '+.ero-cupid.com'
   - '+.eroahogayjnxf.website'
+  - '+.erodeopposer.cyou'
   - '+.erogenypiddler.click'
   - '+.eromkfzhemkeo.space'
   - '+.erotemegaurs.cyou'
@@ -148167,6 +148319,7 @@ payload:
   - '+.exdxgjgqdmfrw.online'
   - '+.exdynsrv.com'
   - '+.execbeggar.com'
+  - '+.executehooeys.com'
   - '+.executivehoroscope.com'
   - '+.exemplarfederallithe.com'
   - '+.exemplarpocketbookstore.com'
@@ -148415,6 +148568,7 @@ payload:
   - '+.facilityannounced.com'
   - '+.facingturtle.com'
   - '+.facticeectopic.com'
+  - '+.factionscored.cfd'
   - '+.factsheetgrievancekeg.com'
   - '+.faculaegluciddanae.qpon'
   - '+.facultativethus.com'
@@ -148451,6 +148605,7 @@ payload:
   - '+.fairfaxbillion.com'
   - '+.fairfaxpleasedmigrant.com'
   - '+.fairpatch.com'
+  - '+.fairpiano.com'
   - '+.faisanbiotype.cfd'
   - '+.faithfuldifficulty.com'
   - '+.faithfullyreadiness.com'
@@ -148871,6 +149026,7 @@ payload:
   - '+.fgnvnqsoqehlp.space'
   - '+.fgoqfrzcwdmrh.online'
   - '+.fgoqsacvuitcn.space'
+  - '+.fgpgwgrbsdprq.site'
   - '+.fgqixejcuhjnp.website'
   - '+.fgqymntnqmcby.website'
   - '+.fgrmrajrvbmxb.online'
@@ -148913,6 +149069,7 @@ payload:
   - '+.fhkdfjqxhuzzd.space'
   - '+.fhklzrjloz.com'
   - '+.fhmwkzkbigdhz.site'
+  - '+.fhnbbspbqhyfu.site'
   - '+.fhoegaomuumuz.online'
   - '+.fhoodmdcbyqxt.online'
   - '+.fhphtzpznhgen.website'
@@ -149150,6 +149307,7 @@ payload:
   - '+.fkhqplyxmaafw.space'
   - '+.fkhwblrosnlrc.space'
   - '+.fklfsnsaeijok.space'
+  - '+.fknpgxaifiazl.site'
   - '+.fknxvqwumtbul.space'
   - '+.fkohxtufsvffz.online'
   - '+.fkpfgfjmbtacq.space'
@@ -149642,6 +149800,7 @@ payload:
   - '+.fqlaljixidmdm.site'
   - '+.fqljqjpufoclc.online'
   - '+.fqnmegffvlejy.online'
+  - '+.fqnvwpmh.com'
   - '+.fqnyhgtgfenpf.site'
   - '+.fqoncscqpnypa.online'
   - '+.fqqwubotkwynt.site'
@@ -150473,6 +150632,7 @@ payload:
   - '+.geezduh.com'
   - '+.geezlazily.com'
   - '+.geezyet.com'
+  - '+.gefbsqiqogmur.online'
   - '+.gefdnapkoycth.online'
   - '+.gefvrjkgrtfhh.space'
   - '+.gegqyfewpclyb.site'
@@ -151103,6 +151263,7 @@ payload:
   - '+.gnxfrlfjfbvel.website'
   - '+.gnxnfkdgadbkf.online'
   - '+.gnxnzqkkxetca.online'
+  - '+.gnxxgkdwrasgt.space'
   - '+.gnxzfqmoyvvjt.website'
   - '+.gnzfwdxtqbewy.site'
   - '+.gnzwwetudmvrd.space'
@@ -151154,6 +151315,7 @@ payload:
   - '+.goemfnsyuhvgv.online'
   - '+.goesduck.com'
   - '+.gofdtdxdtzkav.site'
+  - '+.gogglyemeersolideo.cyou'
   - '+.goghdkznvolsv.com'
   - '+.gogtib.com'
   - '+.gohotygirl.com'
@@ -151275,6 +151437,7 @@ payload:
   - '+.gpegidmhiofd.in'
   - '+.gpfihqkvbcifz.space'
   - '+.gpfrmhkgcruue.online'
+  - '+.gphbgsxsflkmx.website'
   - '+.gphljspaprvsl.online'
   - '+.gphnmtjcyivjc.site'
   - '+.gpiebbxurugod.online'
@@ -151335,6 +151498,7 @@ payload:
   - '+.grabsmpropea.org'
   - '+.graceful-original.pro'
   - '+.gracefulbucket.com'
+  - '+.gracefulfield.com'
   - '+.gracefulmeadow.biz'
   - '+.gracefulmouse.com'
   - '+.gracefulpony.info'
@@ -151888,9 +152052,11 @@ payload:
   - '+.h2bw8mf933ikjzquoruig.cfd'
   - '+.h2cz11tq47wb4bq.rest'
   - '+.h4crrebc1mn9tlccmi96zjm.cfd'
+  - '+.h4mxqjpoph2q8fg.rest'
   - '+.h52ek3i.de'
   - '+.h5lwvwj.top'
   - '+.h5mq78cmrklcrw8otwzhcj8l9if5tw154nxc.cfd'
+  - '+.h6h9yzcu9ftohe16vcbxcpw.cfd'
   - '+.h74v6kerf.com'
   - '+.h76hvyk7zr531h9.rest'
   - '+.h7fz84h7m2wmign5.cfd'
@@ -152087,6 +152253,7 @@ payload:
   - '+.harrenmedianetwork.com'
   - '+.harridaphizog.com'
   - '+.harrietflosschimps.cfd'
+  - '+.harshenvirify.cfd'
   - '+.harshobjective.pro'
   - '+.harshplant.com'
   - '+.harshraise.com'
@@ -152700,6 +152867,7 @@ payload:
   - '+.hjtzzpfcljcem.site'
   - '+.hjuapkyglczhp.site'
   - '+.hjunjixcdjgua.space'
+  - '+.hjwioiajtspxy.online'
   - '+.hjwmppzycegil.space'
   - '+.hjxajf.com'
   - '+.hjyhqbgodfdzg.website'
@@ -152773,6 +152941,7 @@ payload:
   - '+.hlumreexivler.space'
   - '+.hlwbjfufqzlwc.site'
   - '+.hlzz3qt35ko683.rest'
+  - '+.hlzzjtdghrvak.online'
   - '+.hmadkixrebk.in'
   - '+.hmafbkrm.com'
   - '+.hmbcfccmdpcmg.space'
@@ -153126,6 +153295,7 @@ payload:
   - '+.hqmxgbzzoxsfp.website'
   - '+.hqpass.com'
   - '+.hqphyitp.com'
+  - '+.hqqkrho6nz7q6be2vh5u2.cfd'
   - '+.hqrbsikjky.com'
   - '+.hqsawmshhxcoe.site'
   - '+.hqscene.com'
@@ -153394,6 +153564,7 @@ payload:
   - '+.hvqxxesmroali.website'
   - '+.hvryrpkrtiusl.com'
   - '+.hvshjieaj.com'
+  - '+.hvsrmooghrmii.space'
   - '+.hvuuvjdlqdtwo.space'
   - '+.hvvaoxrjglkhd.online'
   - '+.hvvmslekmyomk.site'
@@ -153485,6 +153656,7 @@ payload:
   - '+.hyhsaqyiusioz.space'
   - '+.hyhtzqotnoloy.site'
   - '+.hyihyfouxfsjb.online'
+  - '+.hyiunuiqerkwo.site'
   - '+.hyklalsicqtvl.online'
   - '+.hyklujfryizpf.online'
   - '+.hykrgpxkuhgnm.site'
@@ -153777,9 +153949,11 @@ payload:
   - '+.ieliryzgkzlam.website'
   - '+.ielwcxwemidge.site'
   - '+.iemheyemlbayq.space'
+  - '+.iepkwlbnylkvk.online'
   - '+.ieqcxgmpwtlrn.site'
   - '+.ieqtogeunzhjz.site'
   - '+.ierfncaroqaxp.site'
+  - '+.ierujovtuqyom.website'
   - '+.ieucnfzhxeedn.website'
   - '+.ieutoghvltnyy.space'
   - '+.ievtzbqsunqwz.space'
@@ -154213,6 +154387,7 @@ payload:
   - '+.inbringazoxy.cyou'
   - '+.incampconchiedining.cyou'
   - '+.incarnatepicturesque.com'
+  - '+.incasesskying.com'
   - '+.incegceozdsrt.space'
   - '+.incentivemountdisprove.com'
   - '+.inceptdonn.cyou'
@@ -154325,6 +154500,7 @@ payload:
   - '+.ingramvulgars.qpon'
   - '+.ingratetalcose.com'
   - '+.ingratitudealienatedues.com'
+  - '+.ingreatfurrow.cfd'
   - '+.ingreatnpeel.qpon'
   - '+.ingrossabvolts.cyou'
   - '+.ingszlmcsuwyu.site'
@@ -154681,6 +154857,7 @@ payload:
   - '+.irjvziphiionm.space'
   - '+.irkdijxfcxgwg.site'
   - '+.irkmmphtfjapg.website'
+  - '+.irksdieri.cfd'
   - '+.irksomegrateindustrious.com'
   - '+.irksomereplica.com'
   - '+.irlmgdkzdxpeb.site'
@@ -155024,6 +155201,7 @@ payload:
   - '+.izirjftafazzm.website'
   - '+.izjbgrgowopaz.space'
   - '+.izjvndjendqdv.website'
+  - '+.izjvodkymrzkt.site'
   - '+.izkgpsqkkhnqr.online'
   - '+.izkqhibvcdssv.online'
   - '+.izkxnspcawiil.website'
@@ -155033,6 +155211,7 @@ payload:
   - '+.izngibxwtlvqg.site'
   - '+.izoqwhzqglzqs.online'
   - '+.izouraerpncwu.site'
+  - '+.izozvlzewnhhu.online'
   - '+.izrnvo.com'
   - '+.izsbohnbjerth.space'
   - '+.izsgyrfkxylpc.site'
@@ -155487,6 +155666,7 @@ payload:
   - '+.jigsawthirsty.com'
   - '+.jihaxrndufelb.online'
   - '+.jihpggmcxwapx.online'
+  - '+.jiimrbhkizcrm.online'
   - '+.jiixihyctjsni.site'
   - '+.jijolbmikj.in'
   - '+.jijrafocr.com'
@@ -155630,6 +155810,7 @@ payload:
   - '+.jlvaxxjzpqavi.online'
   - '+.jlvhwqtkmttgq.site'
   - '+.jlvzsbfadvfsd.site'
+  - '+.jlwtoqzyazwko.online'
   - '+.jlytgswydy.com'
   - '+.jlyxwjedjferf.online'
   - '+.jlzzwb9ix8vpxk3.cfd'
@@ -155814,6 +155995,7 @@ payload:
   - '+.jptptukicludh.space'
   - '+.jpuwjffpkbcjk.online'
   - '+.jpvijgojgkgyk.online'
+  - '+.jpvudgcumfgff.website'
   - '+.jpwasxhgyrzjy.online'
   - '+.jpwcijkiobukr.site'
   - '+.jpwhcyeqaikoz.site'
@@ -155948,6 +156130,7 @@ payload:
   - '+.jssyfwzrfgvir.space'
   - '+.jstkctjbhujhg.site'
   - '+.jsuffdjrzpwcw.site'
+  - '+.jsunipevbufef.site'
   - '+.jswgcctolbobd.space'
   - '+.jswnbjpjaswhn.site'
   - '+.jsxhottjzil.com'
@@ -156237,6 +156420,7 @@ payload:
   - '+.jyrkylmqqqpla.space'
   - '+.jyrsodzdvjhtv.space'
   - '+.jyusupfxadswy.site'
+  - '+.jyvefwspvwgpx.site'
   - '+.jywqcjoelqiza.space'
   - '+.jywudytmwihee.site'
   - '+.jyyuzztncaicf.online'
@@ -156598,6 +156782,7 @@ payload:
   - '+.kevancoerce.rest'
   - '+.kewjptxneqwyg.space'
   - '+.kewkxdqxz.com'
+  - '+.kexcmdsboekjl.website'
   - '+.kexhka.com'
   - '+.kexojito.com'
   - '+.kexoncqnunjhn.online'
@@ -157068,6 +157253,7 @@ payload:
   - '+.koi7l1i9i91n5mipw3ei.cfd'
   - '+.koiaripolymny.com'
   - '+.koifpdfagsxjk.website'
+  - '+.kojekowlvzmhg.online'
   - '+.kojimanarcous.cfd'
   - '+.kojirireckla.rest'
   - '+.kokamamimmest.cfd'
@@ -157332,6 +157518,7 @@ payload:
   - '+.kuesunheart.cfd'
   - '+.kuffobduumzwl.space'
   - '+.kuforyurbwboj.space'
+  - '+.kufrrdscym.com'
   - '+.kufvqdstaemar.site'
   - '+.kugeshuffle.com'
   - '+.kugqwiarq.in'
@@ -157514,6 +157701,7 @@ payload:
   - '+.kzcueqsoyrjhy.online'
   - '+.kzdlxsnbeeugv.space'
   - '+.kzecc6yuloy9gt.cfd'
+  - '+.kzexdeiythuru.space'
   - '+.kzfnsemcdxxsq.website'
   - '+.kzfoqrsqubdgi.site'
   - '+.kzfvmhkubmlyn.online'
@@ -157642,6 +157830,7 @@ payload:
   - '+.lame-map.com'
   - '+.lameconnotation.com'
   - '+.lamentmungy.com'
+  - '+.lameterabraum.click'
   - '+.lamettafiglikepepped.cyou'
   - '+.lamistapratal.cyou'
   - '+.lammasbananas.com'
@@ -157869,6 +158058,7 @@ payload:
   - '+.lcusfjajbouks.site'
   - '+.lcutmzhnetsum.website'
   - '+.lcutqnmoofuzi.website'
+  - '+.lcwskakfwsyra.space'
   - '+.lcwuumcuzbjhp.site'
   - '+.lczoidhsuvuyu.site'
   - '+.ldaqsvgwamnwi.com'
@@ -157945,6 +158135,7 @@ payload:
   - '+.lebfnknknixgc.website'
   - '+.lebiutacsvaat.website'
   - '+.lebmfvnquymym.online'
+  - '+.lebohbqarpnhh.online'
   - '+.lebqwggilusve.online'
   - '+.lechersreable.com'
   - '+.lechosaholked.cyou'
@@ -158025,9 +158216,11 @@ payload:
   - '+.lepxtxsbucqzl.space'
   - '+.leqrcirjuawwi.site'
   - '+.lererecocks.qpon'
+  - '+.lerppaughty.cyou'
   - '+.lesionsburlies.qpon'
   - '+.lesjhcskvsgjw.site'
   - '+.lesmgdfltsuig.com'
+  - '+.lessestsakel.click'
   - '+.letdownlyricallyquarry.com'
   - '+.lethalwhosis.com'
   - '+.lethargyplatingsatin.com'
@@ -158282,6 +158475,8 @@ payload:
   - '+.limnerschaya.com'
   - '+.limniteunvalid.com'
   - '+.limpingnet.com'
+  - '+.limpingurinant.click'
+  - '+.limpsluhinga.cyou'
   - '+.limsurlier.com'
   - '+.limulusbenshi.cyou'
   - '+.linacacreage.cyou'
@@ -158543,6 +158738,7 @@ payload:
   - '+.lnbjvhefrwuxh.website'
   - '+.lnbnitgjuysdk.online'
   - '+.lndiikqekcqar.space'
+  - '+.lndkfpknvusoh.website'
   - '+.lndmbdonhmgld.website'
   - '+.lndusvdcfllil.website'
   - '+.lne8wvx2nmc8muoeq.cfd'
@@ -158797,6 +158993,7 @@ payload:
   - '+.lpniqpvcdejmx.online'
   - '+.lpnotaeyoemsl.website'
   - '+.lpnrteqncklwt.website'
+  - '+.lpsbjtfetntvc.site'
   - '+.lptinpbpkmbfw.space'
   - '+.lptrak.com'
   - '+.lptrck.com'
@@ -158838,6 +159035,7 @@ payload:
   - '+.lrewqauvucyws.site'
   - '+.lrfikwde.com'
   - '+.lrhayaqsckgrw.site'
+  - '+.lrhgxfdxkjhvy.site'
   - '+.lrhkpzszyrhzl.site'
   - '+.lrieddklibrbq.space'
   - '+.lrjejzefyzbac.space'
@@ -158982,6 +159180,7 @@ payload:
   - '+.luqtazaqdcgyo.online'
   - '+.lurefulteskere.cfd'
   - '+.lurepmmslkjmg.online'
+  - '+.lurersiodid.cyou'
   - '+.luresustion.cfd'
   - '+.lurpktewvsubw.space'
   - '+.lusbvzzcnfbeo.site'
@@ -159188,6 +159387,7 @@ payload:
   - '+.m5imuxo841blm4oenkg1.cfd'
   - '+.m7vw1ucxrjm7wqvzoiw3n.rest'
   - '+.m8hjt4bhchx7lcf2wy4qtk.cfd'
+  - '+.m8kuxqtz1c31pr6w.rest'
   - '+.m8uhr7bjw2ibij4b8z88cbbyfqt7z74k49.cfd'
   - '+.m9p22pi97nu1kxel71.cfd'
   - '+.ma3ion.com'
@@ -159336,6 +159536,7 @@ payload:
   - '+.manateeacyloin.com'
   - '+.mandalamutt.cyou'
   - '+.mandatorypainter.com'
+  - '+.mandetwistyeller.cyou'
   - '+.mandirpeoplet.com'
   - '+.manehprizes.com'
   - '+.manehshluhovulist.cyou'
@@ -159546,6 +159747,7 @@ payload:
   - '+.mb8hl6rwl648xg5.rest'
   - '+.mbacufxdxoqso.site'
   - '+.mbbtjbdiuhgmo.space'
+  - '+.mbcjgywtfsazh.website'
   - '+.mbcm2.com'
   - '+.mbddip.com'
   - '+.mbdippex.com'
@@ -159645,6 +159847,7 @@ payload:
   - '+.mdroadmmbxrlj.space'
   - '+.mdsmxzoxqghyd.site'
   - '+.mdszdrpzlukcg.online'
+  - '+.mdtxlejxyazvg.online'
   - '+.mdudedikicn.com'
   - '+.mdvjxbtcsgkft.com'
   - '+.mdvywvdkbpcdv.site'
@@ -159763,6 +159966,7 @@ payload:
   - '+.mendelbearish.com'
   - '+.mendsionic.com'
   - '+.mendymucin.click'
+  - '+.meninxrespeak.cyou'
   - '+.mennlumqmgddz.site'
   - '+.mennuetcto.com'
   - '+.menorahshtg.cyou'
@@ -159885,6 +160089,7 @@ payload:
   - '+.mgcagbegcfwqa.website'
   - '+.mgcash.com'
   - '+.mgdjmp.com'
+  - '+.mgencqzsvlusl.site'
   - '+.mgepuwuwm.com'
   - '+.mgfovsauwpkkp.website'
   - '+.mghkpg.com'
@@ -160073,6 +160278,7 @@ payload:
   - '+.minuutoruxpdr.com'
   - '+.minyansbarble.cfd'
   - '+.mioymlvrhmlsk.online'
+  - '+.miqompwhaaxl.in'
   - '+.miraclethisaddicted.com'
   - '+.miragesdiazid.com'
   - '+.mirandaguhr.rest'
@@ -160300,6 +160506,7 @@ payload:
   - '+.mmopzfxoouggx.site'
   - '+.mmotraffic.com'
   - '+.mmovjlcfxddfd.online'
+  - '+.mmowzwvzqhnsq.site'
   - '+.mmpecnkesjkuq.site'
   - '+.mmqavrxflpqtd.space'
   - '+.mmqmskaixmdkl.space'
@@ -160629,6 +160836,7 @@ payload:
   - '+.mpnarmzgtlcbp.space'
   - '+.mpniplgzpqmlx.website'
   - '+.mpnrs.com'
+  - '+.mpnvbjylbefgf.space'
   - '+.mpocadpbnevwa.site'
   - '+.mpocmuaqwgzy.in'
   - '+.mpokviymzgjmm.online'
@@ -160670,6 +160878,7 @@ payload:
   - '+.mqnwlxinqnxeg.website'
   - '+.mqogbojmfxtpq.space'
   - '+.mqqhfyfavftyk.com'
+  - '+.mqqxxoxijdqym.space'
   - '+.mqrshsbvchks.com'
   - '+.mquncupftwblx.online'
   - '+.mqutibglqfjmq.website'
@@ -161055,6 +161264,7 @@ payload:
   - '+.mynahsbumpoff.cyou'
   - '+.mynahsterfez.shop'
   - '+.mynutraresearch.com'
+  - '+.myocytespas.cfd'
   - '+.myomayeshiva.cyou'
   - '+.myoslydhwqeuw.online'
   - '+.myosotecrucily.qpon'
@@ -161701,6 +161911,7 @@ payload:
   - '+.niktmeeqgvogw.online'
   - '+.nikybcptwchfx.online'
   - '+.nilsrsuovfqub.online'
+  - '+.nilwjugaqnhlu.space'
   - '+.nimblecontest.com'
   - '+.nimhuemark.com'
   - '+.nimrute.com'
@@ -161749,6 +161960,7 @@ payload:
   - '+.niwazaqmk.com'
   - '+.niwbfegywzijk.space'
   - '+.niwinn.com'
+  - '+.niwlljybsdhjp.online'
   - '+.niwooghu.com'
   - '+.niwrtodujaz.in'
   - '+.nixagnyzswhct.online'
@@ -161871,6 +162083,7 @@ payload:
   - '+.nmdsxbxarvpuh.online'
   - '+.nmdthrgpykmpo.website'
   - '+.nmebheeajgqz.com'
+  - '+.nmeraclifaj.in'
   - '+.nmfglawsleujk.space'
   - '+.nmgdxeuophsqo.website'
   - '+.nmgneqqnnbtac.site'
@@ -162156,6 +162369,7 @@ payload:
   - '+.npvos.com'
   - '+.npwyildqeanlo.online'
   - '+.npwzzebiufwws.site'
+  - '+.npxibavefooiz.site'
   - '+.nq95ihw6l9bwzuy.cfd'
   - '+.nqanzwfrenvjw.online'
   - '+.nqddcruxvklfa.site'
@@ -162281,6 +162495,7 @@ payload:
   - '+.ntmunhlaxbsrp.online'
   - '+.ntntmjorwgqed.site'
   - '+.ntobfyzxjkatt.space'
+  - '+.ntobimdmvpmik.site'
   - '+.ntoftheusysia.info'
   - '+.ntoftheusysianedt.info'
   - '+.ntprbypxmtouk.space'
@@ -162323,6 +162538,7 @@ payload:
   - '+.nudieintice.com'
   - '+.nudnicklasts.com'
   - '+.nudnicksoleret.cyou'
+  - '+.nuduminapt.rest'
   - '+.nug2lfj23b7vtv.rest'
   - '+.nuggetyloggia.qpon'
   - '+.nughaitsoudri.xyz'
@@ -162593,6 +162809,7 @@ payload:
   - '+.oaipqzragewef.com'
   - '+.oakchokerfumes.com'
   - '+.oaklingdit.cfd'
+  - '+.oamzozqvwnvke.website'
   - '+.oanfixbkeixoh.site'
   - '+.oaoldqdsxnr.com'
   - '+.oapcctzttigaw.website'
@@ -162936,6 +163153,7 @@ payload:
   - '+.ofltycalhhzvz.online'
   - '+.ofnbaixikdyqt.site'
   - '+.ofnpsvob.com'
+  - '+.ofnwtvzgfkcja.site'
   - '+.ofpagrfix.in'
   - '+.ofphxmkvkpdro.site'
   - '+.ofppahlkiz.com'
@@ -162944,6 +163162,7 @@ payload:
   - '+.ofrstjhhkbfsk.space'
   - '+.ofterdurwanencoder.cfd'
   - '+.oftheownouncillo.com'
+  - '+.oftlwkbgxibrg.online'
   - '+.oftmnsrnhkmtu.site'
   - '+.oftoggsfu.in'
   - '+.oftwxfnfhfjdy.site'
@@ -163061,6 +163280,7 @@ payload:
   - '+.ohxdkzbwzpvid.website'
   - '+.ohyppheeswnqu.online'
   - '+.ohyswagriuexx.space'
+  - '+.ohzvtkgopjkzu.space'
   - '+.ohzyicztqrv2h3h.rest'
   - '+.oicfkmbppdusr.website'
   - '+.oicjxcuwrbfra.space'
@@ -163214,6 +163434,7 @@ payload:
   - '+.oleopapayas.cfd'
   - '+.olesservant.click'
   - '+.olfalxrmjvnun.site'
+  - '+.olfkqyjyetlzu.space'
   - '+.olgusnxobcokr.online'
   - '+.olhcreogha.in'
   - '+.olhuaebuicnfr.site'
@@ -163221,6 +163442,7 @@ payload:
   - '+.olineman.pro'
   - '+.olivedinflats.space'
   - '+.olivedrawer.com'
+  - '+.oljgevlhefgwi.space'
   - '+.olliespicula.qpon'
   - '+.ollksunixlltx.space'
   - '+.ollockporotic.cfd'
@@ -163474,6 +163696,7 @@ payload:
   - '+.openercompetent.com'
   - '+.openingclutter.com'
   - '+.openingfridayconsulting.com'
+  - '+.openlyscuftviti.cyou'
   - '+.openmindedaching.com'
   - '+.openmindter.com'
   - '+.openrtb-banner.com'
@@ -163567,6 +163790,7 @@ payload:
   - '+.oqornfpbejosy.online'
   - '+.oqpelffjccmjf.space'
   - '+.oqphmccprsyie.site'
+  - '+.oqpozcppe.in'
   - '+.oqq4pjieyegm4yqiz376bf4o.cfd'
   - '+.oqqaagrfdsaxu.online'
   - '+.oqremiyjududy.online'
@@ -163584,6 +163808,7 @@ payload:
   - '+.oqxacsald.in'
   - '+.oqxkasobcn.in'
   - '+.oqxmxiwaeredc.website'
+  - '+.oqykvufdjekxu.site'
   - '+.oqzkvcqcfsegc.website'
   - '+.or6gu73b276xy8.rest'
   - '+.orachlosable.qpon'
@@ -163674,6 +163899,7 @@ payload:
   - '+.orthicshukria.com'
   - '+.ortivedrawl.com'
   - '+.ortivejigsawcleg.cyou'
+  - '+.ortxdagdralhm.site'
   - '+.orvamgdjbijvb.space'
   - '+.orvgpjjyagvfn.site'
   - '+.orvietnmqxcgm.online'
@@ -163847,6 +164073,7 @@ payload:
   - '+.ouraidream.com'
   - '+.ouraxgpmmjzvb.website'
   - '+.ourcqhoharjex.website'
+  - '+.ourdnpptyeedn.website'
   - '+.ourdreamersai1.com'
   - '+.ourdzgytgdntx.site'
   - '+.ourselvesincompetentlearned.com'
@@ -164330,6 +164557,7 @@ payload:
   - '+.panzersdardani.qpon'
   - '+.papaiopappose.click'
   - '+.papaljacked.com'
+  - '+.papathram.cfd'
   - '+.papatrol.xyz'
   - '+.papawrefits.com'
   - '+.papboatshelty.com'
@@ -164378,6 +164606,7 @@ payload:
   - '+.parlquacky.cfd'
   - '+.parmaktoddler.qpon'
   - '+.parpalhaunchy.cfd'
+  - '+.parpensizars.click'
   - '+.parpenuncles.com'
   - '+.parrelsquantatasten.cfd'
   - '+.parrotbriber.cfd'
@@ -164524,8 +164753,10 @@ payload:
   - '+.pbniiclmfmyot.site'
   - '+.pbnzgmotvibem.space'
   - '+.pboadsgyalldd.site'
+  - '+.pbogarwurwgxp.com'
   - '+.pbokotlibvpet.website'
   - '+.pbpbcriabaaay.website'
+  - '+.pbpocruazjvsu.online'
   - '+.pbqtdprvlotta.online'
   - '+.pbqxrrwoltzaj.website'
   - '+.pbsorpjxdwvta.website'
@@ -164550,6 +164781,7 @@ payload:
   - '+.pcdwm.com'
   - '+.pcexhftbidjqk.site'
   - '+.pcfeoayammroh.website'
+  - '+.pcfzivxyypdnp.online'
   - '+.pcgllxtqozpcf.online'
   - '+.pcitaaeimgifl.online'
   - '+.pcjdovrvkaija.online'
@@ -164665,6 +164897,7 @@ payload:
   - '+.pedanteropish.cfd'
   - '+.pedantssireesfleece.cyou'
   - '+.peddlarwayback.cfd'
+  - '+.pedeeechoer.cyou'
   - '+.pedigreeamiableferry.com'
   - '+.pedjnohpdrthi.site'
   - '+.pedlersinswell.cfd'
@@ -164687,6 +164920,7 @@ payload:
   - '+.peevukpzk.com'
   - '+.pefmpirruasuw.site'
   - '+.pefpslbpjycno.space'
+  - '+.peggershardy.cfd'
   - '+.pegiynlvlbihj.website'
   - '+.pegkkbkhuclko.website'
   - '+.pegkmyzwhogzp.site'
@@ -164968,6 +165202,7 @@ payload:
   - '+.phkazhp.com'
   - '+.phkrdmuihhiee.website'
   - '+.phlmloxf.com'
+  - '+.phlorolspatzlebusies.cyou'
   - '+.phmtcfsfjtcpm.space'
   - '+.phobpyorgiokc.space'
   - '+.phojpirkmivux.space'
@@ -165271,6 +165506,7 @@ payload:
   - '+.pkmpjqpkjvpyp.website'
   - '+.pkmyexkljzdfy.site'
   - '+.pknlagnbfzxoy.online'
+  - '+.pkqngaemnkzpy.space'
   - '+.pkquohzukaqvsu.com'
   - '+.pkssnleyjwaqk.website'
   - '+.pktugilvkvpjk.online'
@@ -165438,6 +165674,7 @@ payload:
   - '+.plugsunlousy.com'
   - '+.plujdydfegzxm.online'
   - '+.plumbertowards.com'
+  - '+.plumeteditalienrober.cyou'
   - '+.plumingsaeume.com'
   - '+.plump-drawing.pro'
   - '+.plumprush.com'
@@ -165751,6 +165988,7 @@ payload:
   - '+.postrelease.com'
   - '+.potawe.com'
   - '+.potdarmottoed.com'
+  - '+.potenceblebsyuans.cfd'
   - '+.potherbiassed.cyou'
   - '+.pothutepu.com'
   - '+.potionsfurther.com'
@@ -166141,6 +166379,7 @@ payload:
   - '+.propellerads.tech'
   - '+.propellerclick.com'
   - '+.propenesizz.cfd'
+  - '+.propersbacalao.rest'
   - '+.propertyofnews.com'
   - '+.propertyswordmuttering.com'
   - '+.propgoservice.com'
@@ -166251,7 +166490,6 @@ payload:
   - '+.psidrurally.qpon'
   - '+.psilemjexhttc.site'
   - '+.psjadixqzliqg.online'
-  - '+.psma02.com'
   - '+.psnxiljx.com'
   - '+.psovieagility.com'
   - '+.pspzqbzejhcme.site'
@@ -166766,6 +167004,7 @@ payload:
   - '+.qbdlwvyrzfxlf.online'
   - '+.qbdphmakgqhnl.site'
   - '+.qbdtjnxxkygrl.site'
+  - '+.qbgfunjzdlynw.space'
   - '+.qbiapxkofrlix.online'
   - '+.qbiavgzkhyqji.space'
   - '+.qbipmmfyscior.site'
@@ -167333,6 +167572,7 @@ payload:
   - '+.qtcdjwwotogic.com'
   - '+.qtgzrg.com'
   - '+.qthjgjouvpygy.site'
+  - '+.qthnrhjfukqrm.space'
   - '+.qtidcabun.in'
   - '+.qtiofrxmeuyuk.online'
   - '+.qtlhqrndkqzpj.space'
@@ -167604,6 +167844,7 @@ payload:
   - '+.qyalgyfsshg.com'
   - '+.qyatbxovmbznu.website'
   - '+.qybratedbxyac.online'
+  - '+.qycjqjwfjohpo.site'
   - '+.qyeavpkdevzzc.site'
   - '+.qyexjolwpv6wvgbet5wp.cfd'
   - '+.qyfkhibpaggzg.space'
@@ -167744,6 +167985,7 @@ payload:
   - '+.rahrcumhbyxrm.space'
   - '+.raiachytroibops.cfd'
   - '+.raibblzfnoctm.space'
+  - '+.raibfydbgqdwq.website'
   - '+.raidsstrolld.qpon'
   - '+.raillypraams.qpon'
   - '+.rainbowwhereaccording.com'
@@ -168266,6 +168508,7 @@ payload:
   - '+.relativelylast.com'
   - '+.relatumrorid.com'
   - '+.relaxafford.com'
+  - '+.relaxesbalsa.cyou'
   - '+.relaxtime24.biz'
   - '+.relearnopahs.com'
   - '+.releasedfinish.com'
@@ -168294,6 +168537,7 @@ payload:
   - '+.rellsagesamerence.com'
   - '+.rellyancandlerviands.cfd'
   - '+.relodgecanasta.cfd'
+  - '+.relotexuviae.cfd'
   - '+.reluctancegenetic.com'
   - '+.reluctantlyaluminiumput.com'
   - '+.relumesarchgod.com'
@@ -168594,11 +168838,13 @@ payload:
   - '+.rgefifgiyepcz.online'
   - '+.rgemgnxejsmrt.online'
   - '+.rgfawwiupzdho.site'
+  - '+.rgfyyhklqachv.site'
   - '+.rggctiphxzoco.space'
   - '+.rggeolibxevzn.website'
   - '+.rggzaqizlixgs.space'
   - '+.rgjpcezrdyhuq.website'
   - '+.rgjtdlaeggiqe.website'
+  - '+.rgjwje5cgmqlpff.cfd'
   - '+.rglaxjffofcme.online'
   - '+.rglqcmxaeldgx.site'
   - '+.rglzligjrivvg.online'
@@ -168691,6 +168937,7 @@ payload:
   - '+.richeshumpies.com'
   - '+.richinfo.co'
   - '+.richwebmedia.com'
+  - '+.rickersklate.com'
   - '+.rickeyswolvishcinched.cfd'
   - '+.ricnrpnijosnm.site'
   - '+.ricwislh.in'
@@ -169064,6 +169311,7 @@ payload:
   - '+.roostergrillee.com'
   - '+.rootageidorgan.com'
   - '+.rootcaptawed.com'
+  - '+.rootedcuke.cyou'
   - '+.roots.baby'
   - '+.rootzaffiliates.com'
   - '+.rooxsocdaolal.website'
@@ -169078,6 +169326,7 @@ payload:
   - '+.roqiedqabjkkd.online'
   - '+.roqmrdyxrcpra.space'
   - '+.roquetnooks.click'
+  - '+.roquistaglaos.rest'
   - '+.rordunpewz.com'
   - '+.roredi.com'
   - '+.roricarni.cyou'
@@ -169093,6 +169342,7 @@ payload:
   - '+.rosetpurins.com'
   - '+.rosilloipomoea.cyou'
   - '+.rosingmodemsnapps.cfd'
+  - '+.roslandackman.com'
   - '+.rosolilongies.click'
   - '+.rosssulidae.com'
   - '+.rostelshute.shop'
@@ -169409,10 +169659,12 @@ payload:
   - '+.rummagebowlingacheless.com'
   - '+.rummyaffiliates.com'
   - '+.rummyputout.click'
+  - '+.rumourrides.com'
   - '+.rumoursacorn.com'
   - '+.rumouruprising.com'
   - '+.rumplydiaster.rest'
   - '+.rumsroots.com'
+  - '+.rumsveiners.click'
   - '+.rumtgbtbgtixo.site'
   - '+.run-syndicate.com'
   - '+.runative.com'
@@ -169449,6 +169701,7 @@ payload:
   - '+.rusenov.com'
   - '+.rusinsawbill.com'
   - '+.rusoezjtmlqix.site'
+  - '+.rusponegambias.cyou'
   - '+.rusppiah.in'
   - '+.russellminorpresumptuous.com'
   - '+.russeltariana.rest'
@@ -170437,6 +170690,7 @@ payload:
   - '+.sfkxerdhuohwt.website'
   - '+.sflcvbxgpgayq.website'
   - '+.sflryh.com'
+  - '+.sfmpvdxoblzxp.site'
   - '+.sfnfbubdzlfdm.online'
   - '+.sfnqwdczblgnt.online'
   - '+.sfnslwvfjjder.space'
@@ -170508,6 +170762,7 @@ payload:
   - '+.shamipeuxppor.site'
   - '+.shamoysburlesksolacer.cyou'
   - '+.shamsspurns.cfd'
+  - '+.shanebrackenkummel.cyou'
   - '+.shanechkalik.qpon'
   - '+.shankedsakai.com'
   - '+.shankedunwindy.cyou'
@@ -170547,6 +170802,7 @@ payload:
   - '+.sheenlypentyl.com'
   - '+.sheerskrausenumbrana.cyou'
   - '+.sheetvibe.com'
+  - '+.sheldamytal.cfd'
   - '+.sheldparole.com'
   - '+.shellleaf.com'
   - '+.shellsrobes.com'
@@ -170917,6 +171173,7 @@ payload:
   - '+.skilletperonei.com'
   - '+.skillprogeny.com'
   - '+.skilyake.net'
+  - '+.skimereshunbromize.cfd'
   - '+.skimoslunacy.cfd'
   - '+.skinchginkclings.cyou'
   - '+.skinnedpanne.rest'
@@ -171983,6 +172240,7 @@ payload:
   - '+.stayerbranle.com'
   - '+.stayrarelycontract.com'
   - '+.staysafeonlinetoday.com'
+  - '+.stazorygrvoz.com'
   - '+.stbdktrfpkjsl.online'
   - '+.stdirection.com'
   - '+.stdlpoiylkijs.online'
@@ -172061,6 +172319,7 @@ payload:
   - '+.stjkcxsematcz.online'
   - '+.stjmnallynran.online'
   - '+.stklvezvixdld.space'
+  - '+.stmmctlybutcx.site'
   - '+.stnvcwfmhyoqg.online'
   - '+.stoachdarts.com'
   - '+.stoajotdjrzyr.site'
@@ -172176,6 +172435,7 @@ payload:
   - '+.strodeintended.com'
   - '+.strokewantons.com'
   - '+.strollthrillingmeltdown.com'
+  - '+.strongcork.com'
   - '+.strongcunninginterpretation.com'
   - '+.strongersidenotemalicious.com'
   - '+.strongholdnearby.com'
@@ -172325,6 +172585,7 @@ payload:
   - '+.sulafatmortals.com'
   - '+.sulfaboartzymome.cyou'
   - '+.sulfatesoluble.com'
+  - '+.sulfionbagdi.com'
   - '+.suljrkzq.com'
   - '+.sulkgrinseafood.com'
   - '+.sulkweapon.com'
@@ -172540,6 +172801,7 @@ payload:
   - '+.swbihztgbtqcs.space'
   - '+.swbkgsgpzwknx.site'
   - '+.swcnuiymstlmv.site'
+  - '+.swcrclegb.com'
   - '+.swdbcdsqexvxs.website'
   - '+.swdjiemumojat.space'
   - '+.swdqortugmmrj.online'
@@ -172786,6 +173048,7 @@ payload:
   - '+.tackersteaware.shop'
   - '+.tackfreed.com'
   - '+.tackifyexhorttinne.cfd'
+  - '+.tacklechinnam.cyou'
   - '+.tackledgabble.qpon'
   - '+.tackledmurut.cfd'
   - '+.tacklingunsightlyventricle.com'
@@ -172954,6 +173217,8 @@ payload:
   - '+.tavryuhcshdsr.website'
   - '+.tawnbacefcz.com'
   - '+.tawsedbishops.cfd'
+  - '+.tawxetolpu.com'
+  - '+.taxadkyrgfdns.site'
   - '+.taxaffections.com'
   - '+.taxdifferenceinvestor.com'
   - '+.taxissunroom.com'
@@ -172966,6 +173231,7 @@ payload:
   - '+.taylorbrining.com'
   - '+.tazlo.cloud'
   - '+.tbaiatgrlgsdf.space'
+  - '+.tbaqazwlwfoeb.space'
   - '+.tbckanlpijfxc.site'
   - '+.tbezwqeyyioqa.site'
   - '+.tbfnzwjrgirrg.space'
@@ -172983,6 +173249,7 @@ payload:
   - '+.tbpot.com'
   - '+.tbpykhosbxybb.online'
   - '+.tbslehgnmaets.space'
+  - '+.tbtgmqkpjvhzu.website'
   - '+.tburybrcvclih.online'
   - '+.tbuujyqojwgrz.site'
   - '+.tbvjqbdybmyiae.com'
@@ -173022,6 +173289,7 @@ payload:
   - '+.tcsoxnjvhrizn.website'
   - '+.tcsqcikxilqfq.site'
   - '+.tcsqvqblsbsbl.online'
+  - '+.tcstxkpvhvsjy.space'
   - '+.tctepwisejwvc.site'
   - '+.tcufahfu.com'
   - '+.tcugibodvow.in'
@@ -173079,6 +173347,7 @@ payload:
   - '+.technoratimedia.com'
   - '+.technoshadows.com'
   - '+.techreviewtech.com'
+  - '+.teckdispope.com'
   - '+.tectrixsnavvle.com'
   - '+.teczoonbdxxug.site'
   - '+.tedallthroughthe.org'
@@ -173285,6 +173554,7 @@ payload:
   - '+.tgodwwsydkht.com'
   - '+.tgqfwlsasjcno.site'
   - '+.tgqykrsjo.com'
+  - '+.tgrrcwatvfrte.online'
   - '+.tgtbtidsommym.site'
   - '+.tgtrjjlpjntes.space'
   - '+.tgudxroftsego.site'
@@ -173297,6 +173567,7 @@ payload:
   - '+.thagurlcyol.in'
   - '+.thairmsnegated.cyou'
   - '+.thairsqojopzz.online'
+  - '+.thaisplex.com'
   - '+.thakdsafoqczb.space'
   - '+.thalerssnyes.cyou'
   - '+.thankdilapidation.com'
@@ -173429,6 +173700,7 @@ payload:
   - '+.threatdetect.org'
   - '+.threatenedolympicsbecomes.com'
   - '+.threatenletters.com'
+  - '+.threatstwistlebashes.cyou'
   - '+.threnosdemeans.com'
   - '+.thresholdaccommodate.com'
   - '+.thresholdskill.com'
@@ -173597,6 +173869,7 @@ payload:
   - '+.tiredelection.com'
   - '+.tiredmeat.pro'
   - '+.tiresomesolemnly.com'
+  - '+.tirwitbayish.click'
   - '+.tissualbulanda.cyou'
   - '+.tisvizkxnlxvah.com'
   - '+.titanads1.com'
@@ -173762,6 +174035,7 @@ payload:
   - '+.tmhacgjcb.com'
   - '+.tmhwidens.com'
   - '+.tmidahaefogi.com'
+  - '+.tmjabhbllevks.website'
   - '+.tmjlhukzzbhut.online'
   - '+.tmjpgzjzkhnsz.online'
   - '+.tmjrmpkkgatjh.website'
@@ -173839,6 +174113,7 @@ payload:
   - '+.toftmenlenaean.cyou'
   - '+.togatecouthly.com'
   - '+.toggedsawalifanti.qpon'
+  - '+.togmevfvodxln.online'
   - '+.tognrhqgiyaja.online'
   - '+.togotosleepbutju.com'
   - '+.toguefallace.cfd'
@@ -173994,6 +174269,7 @@ payload:
   - '+.touristbaconwrath.com'
   - '+.tournamentnoble.com'
   - '+.tousersepionomissus.cyou'
+  - '+.tousesabbr.cyou'
   - '+.tousingazotous.qpon'
   - '+.touslescrolar.rest'
   - '+.touzleclasses.cyou'
@@ -174156,6 +174432,7 @@ payload:
   - '+.trainspoetry.com'
   - '+.traitorpretextherein.com'
   - '+.traitsarrearssultone.cyou'
+  - '+.traizhbcacgye.com'
   - '+.trajetmagnetschiller.cfd'
   - '+.trakaff.net'
   - '+.traktortds.com'
@@ -174330,6 +174607,7 @@ payload:
   - '+.tropeicdorymen.com'
   - '+.tropeicplied.com'
   - '+.trophondollies.com'
+  - '+.tropiacawker.com'
   - '+.troubled-mother.com'
   - '+.troubleduseful.com'
   - '+.troublesomemanifest.com'
@@ -174507,6 +174785,7 @@ payload:
   - '+.tuesdayhappen.com'
   - '+.tueyyhkbpwggv.space'
   - '+.tufaplacjqc.in'
+  - '+.tuffmillion.click'
   - '+.tuffoonaskant.com'
   - '+.tuffoonincaged.com'
   - '+.tufpdudrafwdh.site'
@@ -174659,6 +174938,7 @@ payload:
   - '+.tvzyqtgcqhvtr.space'
   - '+.twacdvsuuuasm.space'
   - '+.twangpenup.com'
+  - '+.twangscobiron.com'
   - '+.twasmerelyhers.com'
   - '+.twblfyfbesmtc.online'
   - '+.twbschithgosa.space'
@@ -174878,6 +175158,7 @@ payload:
   - '+.uaqiwadxmsniz.online'
   - '+.uaqlouxekvcly.online'
   - '+.uaqngxxyfmzen.online'
+  - '+.uaqwncrmgsyvw.online'
   - '+.uarlonjzgxvlb.site'
   - '+.uarpzajluulqp.online'
   - '+.uashiiaofghzv.space'
@@ -175100,6 +175381,7 @@ payload:
   - '+.uhdokoq5ocmk.com'
   - '+.uhdwoycyionrz.space'
   - '+.uhedsplo.com'
+  - '+.uhefnsxdalxqc.space'
   - '+.uhfdsplo.com'
   - '+.uhfydnwcpafcs.space'
   - '+.uhhhhvyezikfh.space'
@@ -175213,6 +175495,7 @@ payload:
   - '+.ukoiofbbknxnm.site'
   - '+.ukojrtbssuvae.space'
   - '+.ukoonrbkzvikf.site'
+  - '+.ukppvsiuefxfs.website'
   - '+.ukrjtyqqomrof.online'
   - '+.ukttprhczeozj.site'
   - '+.ukupwdygrdzfj.website'
@@ -175616,6 +175899,7 @@ payload:
   - '+.unsneckcornin.com'
   - '+.unsoilcast.qpon'
   - '+.unsoldirbis.cfd'
+  - '+.unsolvebind.cyou'
   - '+.unsoulxenyl.com'
   - '+.unspeedgreenly.cfd'
   - '+.unspeedsnuffer.com'
@@ -176143,6 +176427,7 @@ payload:
   - '+.uxbxhsetuyykf.space'
   - '+.uxcjzhltqcgxy.space'
   - '+.uxdwaeiceelyu.site'
+  - '+.uxekxnyxvsltm.site'
   - '+.uxerwhlrkkhsb.site'
   - '+.uxeuktpbypkxz.space'
   - '+.uxevhnhwanwgg.site'
@@ -176281,6 +176566,7 @@ payload:
   - '+.vak345.com'
   - '+.vakeelpescod.cfd'
   - '+.vakesskiaxvho.online'
+  - '+.vaklbqqlxovoo.website'
   - '+.valemedia.net'
   - '+.valeriascarts.com'
   - '+.valesalon.cfd'
@@ -176328,6 +176614,7 @@ payload:
   - '+.vaozbgrdbmnao.website'
   - '+.vapedia.com'
   - '+.vapesbro.com'
+  - '+.vapkrseyeerkk.online'
   - '+.vaplsncgeszec.site'
   - '+.vaporsallody.cyou'
   - '+.vapourdifferenceszealot.com'
@@ -176441,6 +176728,7 @@ payload:
   - '+.vcnecasmrzrne.space'
   - '+.vcnliauiisazb.online'
   - '+.vcommission.com'
+  - '+.vcpi21bg6kmj3ghgkkqf.cfd'
   - '+.vcplcahjboitn.website'
   - '+.vcppfypvjjowy.site'
   - '+.vcqzjs.com'
@@ -176866,11 +177154,13 @@ payload:
   - '+.visionrundles.cfd'
   - '+.visiteddrunkardcontaining.com'
   - '+.visitseyoty.com'
+  - '+.visitskang.cfd'
   - '+.visitstats.com'
   - '+.visitweb.com'
   - '+.visswongsky.com'
   - '+.vitalbreak.pro'
   - '+.vitalickitten.com'
+  - '+.vitragerebut.com'
   - '+.vitrealtropist.cfd'
   - '+.vitrialennui.cyou'
   - '+.vitrinaarya.click'
@@ -176956,6 +177246,7 @@ payload:
   - '+.vleqrwluxgslv.online'
   - '+.vlflbbqnagpac.store'
   - '+.vlgtgjpcgoiqa.online'
+  - '+.vlhgoivzrozho.site'
   - '+.vlhpssfra.com'
   - '+.vlijlhtfmxxcs.online'
   - '+.vlitag.com'
@@ -177078,6 +177369,7 @@ payload:
   - '+.vojezyzodgbez.website'
   - '+.vojrkbqkhgtme.online'
   - '+.voldarinis.com'
+  - '+.voltslanista.com'
   - '+.volumesundue.com'
   - '+.voluminous-mine.com'
   - '+.volumntime.com'
@@ -177250,6 +177542,7 @@ payload:
   - '+.vsxahkco.com'
   - '+.vsyvgvqylxxpk.site'
   - '+.vsyvkhtnuhqsr.space'
+  - '+.vszgkfnpitrwh.website'
   - '+.vsznyyhrbezhg.online'
   - '+.vszuuzhowtqtz.site'
   - '+.vszwvgcrpqvks.website'
@@ -177321,6 +177614,7 @@ payload:
   - '+.vummuraled.com'
   - '+.vuosclhphpmob.site'
   - '+.vuptarazma.in'
+  - '+.vuquwtplzpkoy.site'
   - '+.vurafsquzd.in'
   - '+.vurhabbkef.in'
   - '+.vutufqlkwoenw.site'
@@ -177330,6 +177624,7 @@ payload:
   - '+.vuwgityuhrcvf.online'
   - '+.vuwrjobyhwbjn.site'
   - '+.vuwvqbupjacru.site'
+  - '+.vuxapydtkvmap.space'
   - '+.vuyjemuxrfesj.online'
   - '+.vuzbtzhchzlfa.site'
   - '+.vuzfmaofzw.in'
@@ -177747,7 +178042,10 @@ payload:
   - '+.wbnidphydrpkz.site'
   - '+.wboptim.online'
   - '+.wboqkrlaxfxlsg.com'
+  - '+.wbozvzrxmckqb.site'
+  - '+.wbraclbnodfxz.website'
   - '+.wbrqykwbeazwn.space'
+  - '+.wbrydaxaadrtl.website'
   - '+.wbscyctyiiold.space'
   - '+.wbsleixbsbbrf.space'
   - '+.wbvgjhejkunhb.site'
@@ -177815,6 +178113,7 @@ payload:
   - '+.wdiylvapyzygy.website'
   - '+.wdjpyrldiqgwe.online'
   - '+.wdjtyigmvcgtx.space'
+  - '+.wdkbxmkwnakiv.site'
   - '+.wdlkmflaisegx.site'
   - '+.wdmcoaxirqpnq.space'
   - '+.wdmxcvomjemtv.website'
@@ -177986,6 +178285,7 @@ payload:
   - '+.weygdpqepldez.space'
   - '+.weytnksofbrsj.site'
   - '+.weznennuied.com'
+  - '+.weznrepels.com'
   - '+.wfajsrtijdvum.website'
   - '+.wfaqefypoiptk.space'
   - '+.wfbcfadgivxqd.space'
@@ -178053,6 +178353,7 @@ payload:
   - '+.whackedburdon.com'
   - '+.whackschoolboy.com'
   - '+.whaleads.com'
+  - '+.whaledwabsrevests.cfd'
   - '+.whalesautocar.qpon'
   - '+.whalpacceded.com'
   - '+.whalpbottu.cyou'
@@ -178186,6 +178487,7 @@ payload:
   - '+.whwjtiiafilpu.space'
   - '+.whwpeioudyjuu.space'
   - '+.whxoazhpcebxb.site'
+  - '+.whxzevdbtvvyw.online'
   - '+.whygumbik.in'
   - '+.whysosigmabro.cfd'
   - '+.whywolveshowl.com'
@@ -178425,6 +178727,7 @@ payload:
   - '+.wlalwoxhwfprp.site'
   - '+.wlbsrcojwcrzo.site'
   - '+.wlbtmipdhzmvq.site'
+  - '+.wlchsnmjencde.site'
   - '+.wldyhwenmkmcv.website'
   - '+.wlepcrngxyydo.website'
   - '+.wlfmddrbvkocw.site'
@@ -178989,6 +179292,7 @@ payload:
   - '+.wwfmjmjqucuri.website'
   - '+.wwija.com'
   - '+.wwiqkslmdcisz.site'
+  - '+.wwlicbnnjxhao.space'
   - '+.wwlottiwu.com'
   - '+.wwmvemdbbdsgm.site'
   - '+.wwnsbcmmcaeqe.website'
@@ -179682,6 +179986,7 @@ payload:
   - '+.xpneafdatgdgi.space'
   - '+.xpnkjhpxrgorq.website'
   - '+.xpollo.com'
+  - '+.xpowupdm.in'
   - '+.xppx1662.xyz'
   - '+.xpriwfyaccjvb.space'
   - '+.xptcmnqlaxsox.website'
@@ -180210,6 +180515,7 @@ payload:
   - '+.ychnaatlpvghv.site'
   - '+.ychzstwtofebq.space'
   - '+.ycjltymmrppvn.website'
+  - '+.yckdlkkejbcus.website'
   - '+.yckzwrlrapwbk.site'
   - '+.yclosetjlffru.online'
   - '+.ycmkdxtgkbigq.space'
@@ -180414,6 +180720,7 @@ payload:
   - '+.yhumgukqhfplw.site'
   - '+.yhwadexncyozg.website'
   - '+.yhxerssanpete.online'
+  - '+.yhxsdyvtxkapi.space'
   - '+.yhxwbkbznzcej.website'
   - '+.yhyonread.com'
   - '+.yhyumuoyahocw.website'
@@ -180638,6 +180945,7 @@ payload:
   - '+.yoads.net'
   - '+.yoahwdxspvxwq.online'
   - '+.yoakvfsevimfo.site'
+  - '+.yoarfbdhpagoc.online'
   - '+.yobokprnqwhds.site'
   - '+.yobrfvmtaqrxe.website'
   - '+.yobyshbpomomy.space'
@@ -180747,6 +181055,7 @@ payload:
   - '+.yptolkbcxepbh.online'
   - '+.yptpolepzupbx.site'
   - '+.yptrupbkfmlue.site'
+  - '+.ypuatunjazxgj.online'
   - '+.ypvxkgo8j3951h3cqb1c4.rest'
   - '+.ypwleucghfbka.site'
   - '+.ypxakykevcwg.com'
@@ -180833,6 +181142,7 @@ payload:
   - '+.yslaehntaiibf.online'
   - '+.yslbbbgsxahck.space'
   - '+.ysmdgkfncqxko.online'
+  - '+.ysmzgkqchwtkf.online'
   - '+.ysoarfptqslwc.website'
   - '+.yssfilludzugm.site'
   - '+.yswrwlzzbhqjs.site'
@@ -180922,6 +181232,7 @@ payload:
   - '+.yvercbjclvafn.site'
   - '+.yvfflvkxricfo.online'
   - '+.yvgclarthts.com'
+  - '+.yvhfkrjmekuye.site'
   - '+.yvipfjvniaonh.space'
   - '+.yviyxdynlmaxs.site'
   - '+.yvkjzpfqgbgxl.space'
@@ -180976,6 +181287,7 @@ payload:
   - '+.ywygrtyblmaxe.site'
   - '+.ywzyhljazdsrx.space'
   - '+.yx-ads6.com'
+  - '+.yxaspbdvgcvlu.website'
   - '+.yxbzyppfgrhze.site'
   - '+.yxcruyhkddqkn.site'
   - '+.yxeawgomuxnix.space'
@@ -181035,6 +181347,7 @@ payload:
   - '+.yyxnoegkqkavu.space'
   - '+.yyxpearkrincp.site'
   - '+.yyyyvulnhyiur.online'
+  - '+.yyzjzxtpuwzhm.online'
   - '+.yz6q857w7ylbeb.cfd'
   - '+.yzakbtwgnvbpg.site'
   - '+.yzamhsczcvjoc.com'
@@ -181144,6 +181457,7 @@ payload:
   - '+.zaxztkmnpfjwb.site'
   - '+.zayvqbcqlwmpe.site'
   - '+.zazcbjgbnlcei.site'
+  - '+.zbaukwruxrkyf.online'
   - '+.zbbuttbhoybvc.space'
   - '+.zbcnfjuttikis.online'
   - '+.zbevofrechbto.space'
@@ -181223,6 +181537,7 @@ payload:
   - '+.zdpbvsezywfvo.online'
   - '+.zdplvkqnqkabw.site'
   - '+.zdqynwnojttwt.space'
+  - '+.zduqzqlvp.com'
   - '+.zduskykoxzasu.site'
   - '+.zduwgpvfgvhqm.space'
   - '+.zduwvutxoai.com'
@@ -181238,6 +181553,7 @@ payload:
   - '+.zealous-deposit.pro'
   - '+.zealousoutfit.com'
   - '+.zealshaving.com'
+  - '+.zeayxhunchbsn.site'
   - '+.zebnehyvoxnzy.online'
   - '+.zebpqonnhezmt.store'
   - '+.zebracave.com'
@@ -181415,12 +181731,14 @@ payload:
   - '+.zicwghowpuhbj.website'
   - '+.zidafgogcspy.in'
   - '+.ziddichqrttva.online'
+  - '+.ziegercaquetcartes.cfd'
   - '+.ziekvasufucub.website'
   - '+.ziepafulsrjgk.website'
   - '+.zifhzpxothccj.site'
   - '+.zigankatiu.cyou'
   - '+.zigzag-hurt.com'
   - '+.ziipgrpkhbigq.space'
+  - '+.zijrcyjaraxz.in'
   - '+.zikpwr.com'
   - '+.zikqbfbgczdnl.online'
   - '+.ziksqmromrsqpr.com'
@@ -181486,6 +181804,7 @@ payload:
   - '+.zjqbxcdwwtvtt.site'
   - '+.zjqhikudyexpw.space'
   - '+.zjrhhdnfjwvhe.site'
+  - '+.zjrhszupbooop.site'
   - '+.zjskecnjpgdcm.online'
   - '+.zjspxohftdmow.site'
   - '+.zjsyscbvw.com'
@@ -181561,6 +181880,7 @@ payload:
   - '+.zlnzioxqvzfxp.store'
   - '+.zlqanhqrtjair.website'
   - '+.zlrwxkrwslawu.online'
+  - '+.zltffvowlssav.com'
   - '+.zlvxofbqcjavh.space'
   - '+.zlx.com.br'
   - '+.zlxygrhsimexp.online'
@@ -181628,6 +181948,7 @@ payload:
   - '+.znqvozidirqnh.site'
   - '+.znrakwmcjsvtm.online'
   - '+.znrdyzqiaeros.site'
+  - '+.znsrgqisnuamr.online'
   - '+.zntdyevefrxsr.website'
   - '+.znttgjhsfmjhd.space'
   - '+.znutlgbuoivtq.site'
@@ -184626,7 +184947,6 @@ payload:
   - '+.cashthat.com'
   - '+.cbmiocw.com'
   - '+.chatinator.com'
-  - '+.cherrytv.media'
   - '+.clickaine.com'
   - '+.cwchmb.com'
   - '+.cybernetentertainment.com'
@@ -184648,7 +184968,6 @@ payload:
   - '+.exclusivepussy.com'
   - '+.faceporn.com'
   - '+.facetz.net'
-  - '+.festaporno.com'
   - '+.filexan.com'
   - '+.flashadtools.com'
   - '+.fleshcash.com'
@@ -184659,7 +184978,6 @@ payload:
   - '+.fncash.com'
   - '+.fncnet1.com'
   - '+.freakads.com'
-  - '+.frestacero.com'
   - '+.frivol-ads.com'
   - '+.frtyh.com'
   - '+.frutrun.com'
@@ -184736,7 +185054,6 @@ payload:
   - '+.meineserver.com'
   - '+.meta4-group.com'
   - '+.methodcash.com'
-  - '+.mileporn.com'
   - '+.mmaaxx.com'
   - '+.mobalives.com'
   - '+.mobilerevenu.com'
@@ -184753,7 +185070,6 @@ payload:
   - '+.naiadexports.com'
   - '+.nastydollars.com'
   - '+.newads.bangbros.com'
-  - '+.newagerevenue.com'
   - '+.newnudecash.com'
   - '+.nexxxt.biz'
   - '+.ngbn.net'
@@ -184782,10 +185098,8 @@ payload:
   - '+.pornattitude.com'
   - '+.pornconversions.com'
   - '+.pornearn.com'
-  - '+.pornglee.com'
   - '+.porngray.com'
   - '+.pornkings.com'
-  - '+.pornleep.com'
   - '+.porntrack.com'
   - '+.pourmajeurs.com'
   - '+.ppc-direct.com'
@@ -184803,8 +185117,6 @@ payload:
   - '+.propbn.com'
   - '+.protect-x.com'
   - '+.prscripts.com'
-  - '+.psma01.com'
-  - '+.psma03.com'
   - '+.ptclassic.com'
   - '+.ptwebcams.com'
   - '+.pussy-pics.net'
@@ -184865,11 +185177,9 @@ payload:
   - '+.tantoporno.com'
   - '+.targetingnow.com'
   - '+.teasernet.ru'
-  - '+.test1productions.com'
   - '+.the-adult-company.com'
   - '+.thesocialsexnetwork.com'
   - '+.tmserver-1.com'
-  - '+.tmserver-2.net'
   - '+.tophosting101.com'
   - '+.topsexcams.club'
   - '+.tossoffads.com'
@@ -184971,17 +185281,11 @@ payload:
   - '+.affiliate.dtiserv.com'
   - '+.affiliates.thrixxx.com'
   - '+.amateurporn.net'
-  - '+.api.bluerunningshadow.com'
-  - '+.api.dancedogwhisper.com'
-  - '+.api.fastmoonclimbed.com'
-  - '+.apps.dfgtfv.com'
   - '+.as1.maturexxx.vip'
   - '+.as3.hotasiangirl.xyz'
   - '+.asg.bhabhiporn.pro'
-  - '+.asg.moviesex.org'
   - '+.asg.sdtraff.com'
   - '+.asg.xnxxxnxx.site'
-  - '+.asi.linksex.club'
   - '+.asp.sexmy.site'
   - '+.b.seksohub.com'
   - '+.babes-mansion.s3.amazonaws.com'
@@ -185001,7 +185305,6 @@ payload:
   - '+.bans.bride.ru'
   - '+.br.fling.com'
   - '+.c.seksohub.com'
-  - '+.c3s.bionestraff.pro'
   - '+.camonster.io'
   - '+.cams.enjoy.be'
   - '+.cash.femjoy.com'
@@ -185027,7 +185330,6 @@ payload:
   - '+.fansign.streamray.com'
   - '+.fbooksluts.com'
   - '+.feeds.videosz.com'
-  - '+.free.srcdn.xyz'
   - '+.geobanner.adultfriendfinder.com'
   - '+.geobanner.alt.com'
   - '+.geobanner.blacksexmatch.com'
@@ -185055,11 +185357,9 @@ payload:
   - '+.promos.meetlocals.com'
   - '+.ptcdn.mbicash.nl'
   - '+.rss.dtiserv.com'
-  - '+.s.dspbw7.com'
   - '+.sexy.fling.com'
   - '+.spearmint4334.gb.net'
   - '+.st.ipornia.com'
-  - '+.sub1.gebeall.info'
   - '+.sub2.abcbest.info'
   - '+.target.vivid.com'
   - '+.th.milftube.mobi'
@@ -185069,15 +185369,12 @@ payload:
   - '+.track.cam4tracking.com'
   - '+.track.xtrasize.nl'
   - '+.vfreecams.com'
-  - '+.wecvhi.ekftei2weudt.info'
   - '+.widget.faphouse.com'
   - '+.widgets.comcontent.net'
   - '+.widgets.guppy.live'
-  - '+.www.xz8.ru'
   - '+.a.crazyporn.xxx'
   - '+.a.fucker.com'
   - '+.ad.xxam.org'
-  - '+.adf.uhn.cx'
   - '+.adrotic.girlonthenet.com'
   - '+.affiliates.goodvibes.com'
   - '+.alaska.xhamster.com'
@@ -185118,7 +185415,6 @@ payload:
   - '+.port7.xhamster.desi'
   - '+.port7.xhamster2.com'
   - '+.port7.xhamster3.com'
-  - '+.powe.asian-xxx-videos.com'
   - '+.rambo.xhamster.com'
   - '+.rockpoint.xhaccess.com'
   - '+.rockpoint.xhamster.com'
@@ -185131,7 +185427,6 @@ payload:
   - '+.rtb-1.xcafe.com'
   - '+.rtb-3.xgroovy.com'
   - '+.sli.crazyporn.xxx'
-  - '+.support.streamjav.top'
   - '+.ts.globtube.com'
   - '+.ww.hoes.tube'
   - '+.x.xxxbp.tv'
@@ -185146,6 +185441,11 @@ payload:
   - '+.represent27.com'
   - '+.ft114i56v.com'
   - '+.rnzmwexic.com'
+  - '+.cfq892pkj.com'
+  - '+.p7kgoxrho.com'
+  - '+.ehkyqsuth.com'
+  - '+.3yj762zel0.com'
+  - '+.ii632z81q4.com'
   - '+.ycrzo5n1vj.com'
   - '+.restroom23.com'
   - '+.2q09zlupl7.com'
@@ -190115,6 +190415,7 @@ payload:
   - '+.img2.titan007.com'
   - '+.img3.126.net'
   - '+.inte.sogou.com'
+  - '+.itv.hexun.com'
   - '+.ivy.pconline.com.cn'
   - '+.iwanad.baidu.com'
   - '+.js.bju888.com'
@@ -190593,6 +190894,7 @@ payload:
   - '+.fp.nanrenwo.net'
   - '+.fpb.sohu.com'
   - '+.fpb1.apple886.com'
+  - '+.fpb1.chinacar'
   - '+.fpb1.jsq886.com'
   - '+.fpb1.kedabai.com'
   - '+.fpbone.ihowguide.com'
@@ -192467,6 +192769,7 @@ payload:
   - '+.glisteningsign.com'
   - '+.glitteringbrook.com'
   - '+.globalorders.net'
+  - '+.globeaqua.com'
   - '+.gloomyseason.com'
   - '+.gloriousbeef.com'
   - '+.glowingmeadow.com'
@@ -193610,6 +193913,7 @@ payload:
   - '+.siderain.com'
   - '+.sidetrades.com'
   - '+.sierrakermit.com'
+  - '+.sigmawizard.com'
   - '+.signalartists.com'
   - '+.signalszone.com'
   - '+.signaturepod.com'
@@ -193720,6 +194024,7 @@ payload:
   - '+.soundmachine.net'
   - '+.soundmuseums.com'
   - '+.soundstocking.com'
+  - '+.souptasting.com'
   - '+.sourcecodeapp.com'
   - '+.sourcecodeinfo.com'
   - '+.sourceoak.com'
@@ -193744,6 +194049,7 @@ payload:
   - '+.spicyframes.com'
   - '+.spiffymachine.com'
   - '+.spirebaboon.com'
+  - '+.spiredevelop.com'
   - '+.spitefulriver.com'
   - '+.splicebook.com'
   - '+.spliceclub.com'
@@ -193752,6 +194058,7 @@ payload:
   - '+.spookysleet.com'
   - '+.spookystitch.com'
   - '+.spoonballoon.com'
+  - '+.spoonfulzine.com'
   - '+.spoonsilk.com'
   - '+.sportsclubstat.com'
   - '+.sportsnearby.com'
@@ -194059,6 +194366,7 @@ payload:
   - '+.truculentrate.com'
   - '+.truebackpack.com'
   - '+.truejasmine.com'
+  - '+.truescuba.com'
   - '+.trueselfkeys.com'
   - '+.trustmodule.com'
   - '+.tumbleicicle.com'
@@ -195011,6 +195319,7 @@ payload:
   - '+.madrid.report.botm.transparentedge.io'
   - '+.marker.konograma.com'
   - '+.met.seriesapi.co'
+  - '+.mtm.qdqmedia.com'
   - '+.pub.servidoresge.com'
   - '+.rt.cdnmedia.tv'
   - '+.rum.haystack.es'
@@ -195204,6 +195513,7 @@ payload:
   - '+.b7tp47v2nb3x-a.akamaihd.net'
   - '+.banner.appsflyersdk.com'
   - '+.barium.cheezdev.com'
+  - '+.bc.geocities'
   - '+.beacon.affil.walmart.com'
   - '+.beacon.aimtell.com'
   - '+.beacon.cdnma.com'
@@ -195413,6 +195723,7 @@ payload:
   - '+.events-endpoint.pointandplace.com'
   - '+.events-ingestion-helpcenter.services.gorgias.help'
   - '+.events-ocu.zipify.com'
+  - '+.events-proxy.mintlify.com'
   - '+.events.air.tv'
   - '+.events.api.secureserver.net'
   - '+.events.audiate.me'
@@ -195769,6 +196080,7 @@ payload:
   - '+.stats.datahjaelp.net'
   - '+.stats.edicy.com'
   - '+.stats.esecured.net'
+  - '+.stats.ext.v35.us'
   - '+.stats.flixhq.live'
   - '+.stats.gifs.com'
   - '+.stats.inergizedigitalmedia.com'
@@ -195915,6 +196227,7 @@ payload:
   - '+.tracker.services.vaix.ai'
   - '+.tracker.smartframe.io'
   - '+.tracker.timesgroup.com'
+  - '+.tracker.twenga'
   - '+.tracker.wigzopush.com'
   - '+.trackerapi.truste.com'
   - '+.trackicollect.ibase.fr'
@@ -196058,10 +196371,12 @@ payload:
   - '+.d20kffh39acpue.cloudfront.net'
   - '+.d20vwa69zln1wj.cloudfront.net'
   - '+.d21y75miwcfqoq.cloudfront.net'
+  - '+.d241ujsiy3yht0.cloudfront.net'
   - '+.d24cze5sab2jwg.cloudfront.net'
   - '+.d24luoisenoi7j.cloudfront.net'
   - '+.d27623md02evp.cloudfront.net'
   - '+.d2cpw6kwpff7n5.cloudfront.net'
+  - '+.d2fj3s7h83rb61.cloudfront.net'
   - '+.d2fw3s7rfepszt.cloudfront.net'
   - '+.d2gbtcuv3w9qyv.cloudfront.net'
   - '+.d2i34c80a0ftze.cloudfront.net'
@@ -202970,6 +203285,7 @@ payload:
   - '+.stbt.coupons.com'
   - '+.stcollection.moneysupermarket.com'
   - '+.t.blinkist.com'
+  - '+.t.delfi'
   - '+.t.vimeo.com'
   - '+.tracer.perezhilton.com'
   - '+.track.codepen.io'
@@ -202977,6 +203293,7 @@ payload:
   - '+.track.ft.com'
   - '+.track.gawker.com'
   - '+.track.workablemetro.com'
+  - '+.track.zalando'
   - '+.track.zomato.com'
   - '+.tracker.cpapath.com'
   - '+.tracker.lolalytics.com'
@@ -202988,6 +203305,7 @@ payload:
   - '+.tracking.goodgamestudios.com'
   - '+.tracking.koego.com'
   - '+.tracking.moneyam.com'
+  - '+.tracking.olx'
   - '+.tracking.porndoelabs.com'
   - '+.tracking.pornhd.com'
   - '+.tracking.realtor.com'
@@ -203022,7 +203340,6 @@ payload:
   - '+.a4.overclockers.ua'
   - '+.novunu.football-plyus.net'
   # --- Unconverted / Passthrough Rules ---
-  - "||direct-specific.com"
   - "||ad-host-backup-*.aliyuncs.com^"
   - "||st-n.ads*-adnow.com^"
   - "||reachableads-av.*.amazonaws.com^"
@@ -203042,9 +203359,7 @@ payload:
   - "||*.exaapi.com^"
   - "||valentine.xhamster.*^"
   - "||rtb-*.anysex.com^"
-  - "||advertising.civitai."
   - "||*two-gun-volley.pages.dev^"
-  - "||id-msp.newsbreak.com"
   - "||advert*.livesportmedia.eu^"
   - "||buzzer.xhamster*"
   - "||prebid-*.rubiconproject.com^"
@@ -203053,55 +203368,30 @@ payload:
   - "||linksprf.com^$badfilter"
   - "||fixtures.onet.pl^$badfilter"
   - "||hostingcloud.*.wasm^"
-  - "||freecontent.date"
-  - "||freecontent.stream"
   - "||s*.skencituer.com^"
   - "||tw-726620180914.*.run.app^"
   - "||zbb.bbb.*.pics^"
-  - "||fjuga.top"
   - "||ad*.on.cc^"
   - "||broredir*s.site^"
-  - "||vst.videolink."
-  - "||banner.kiev.ua"
   - "||orbit*.lun.ua^"
-  - "||yxhstwzjbu.info"
   - "||q*-publick.club^"
   - "||v.tzbox*.xyz^"
   - "||cdn*.swaxis.com^"
   - "||admulti."
   - "||adserver1."
-  - "||afdads.com"
   - "||alishop*.ru^"
-  - "||allmt.com"
-  - "||almosto.com"
-  - "||banner-in.net"
   - "||bondzgi*."
-  - "||clickvip.ru"
-  - "||dl.qcash.ws"
-  - "||eberalofe.pro"
-  - "||et-code.ru"
   - "||flipflapflo."
-  - "||gbs.gamingmedia.ru"
-  - "||globalteaser.ru"
   - "||gonews*.net^"
   - "||goodadvert."
   - "||icq-window."
   - "||icqwindow."
-  - "||imgg.dt00.net"
   - "||iphone-caviar.ru*entranceId"
-  - "||js.goods.redtram.com"
   - "||letssex."
   - "||linkexchange."
-  - "||loneday.com"
   - "||mediacontext."
   - "||medialand."
   - "||minitds-*.info^"
-  - "||mjavagames.ru"
-  - "||moneymaiker.ru"
-  - "||moneysyst.biz"
-  - "||mptri.net"
-  - "||obislame.ru"
-  - "||platinumcode.net"
   - "||pop-parad."
   - "||pop-under."
   - "||poptraf."
@@ -203109,26 +203399,13 @@ payload:
   - "||popupclick."
   - "||popuptraf."
   - "||poshalim."
-  - "||promoblocks.ru"
-  - "||psma01.com"
-  - "||psma02.com"
-  - "||psma03.com"
   - "||rb*.design.ru^"
   - "||real*traf.ru^"
-  - "||rebill.me"
   - "||rotaban."
   - "||rotabanner."
   - "||rotator."
-  - "||ruscams.com"
   - "||rusrestbest."
-  - "||smart.allocine.fr"
-  - "||sn00.net"
   - "||subnewss*.net^"
-  - "||superpcexpert.ru"
-  - "||talkfusion.com"
-  - "||timedirect.ru"
-  - "||tiz.neosmi.ru"
-  - "||tmserver-2.net"
   - "||u*.takru.com^"
   - "||under-click."
   - "||underclick."
@@ -203136,9 +203413,7 @@ payload:
   - "||videoclick."
   - "||videoclik."
   - "||w*statistics.info^"
-  - "||web-rotation.net"
   - "||web-visor."
-  - "||yottos.com"
   - "||h3v9p8x2q1r7-agckaeh6g2ehcaes.*.azurewebsites.net^"
   - "||bar*.shinobi.jp^"
   - "||adv0*.msa.cdn.mediaset.net^"
@@ -203147,8 +203422,6 @@ payload:
   - "||ads*-normal*.zijieapi.com^"
   - "||ad*.zonaplus.tv^"
   - "||api16-access-ttp*.tiktokpangle-b.us^"
-  - "||pavoshare.com"
-  - "||global-staticplat.cdn.bcebos.com"
   - "||creative*.bidease.com^"
   - "||ads*-normal-*.zijieapi.com^"
   - "||ads*.textra.me^"
@@ -203169,18 +203442,14 @@ payload:
   - "||ad-*.appacc.dbankedge.cn^"
   - "||adx-*.dbankedge.cn^"
   - "||adx-*.op.dbankcloud.com.edgekey.net^"
-  - "||api-ad-callback.mobiuspace.net"
   - "||marketplace-*.hyprmx.com^"
   - "||events-*.op.hicloud.com^"
   - "||ms*.applvn.com^"
   - "||api*.bidmachine.io^"
   - "||banner.*.tccapis.com^"
-  - "||deliveryengine.adswizz.com"
   - "||api*.batmobi.net^"
   - "||api*.batmobil.net^"
-  - "||api.cloudmobi.net"
   - "||adserver.*.yahoodns.net^"
-  - "||config.appjolt.com"
   - "||ad*.nexage.com^"
   - "||iad-*.appboy.com^"
   - "||mediate-ios-*.hyprmx.com^"
@@ -203190,7 +203459,6 @@ payload:
   - "||oclasrv.com$important"
   - "||dw-informer-*.newsru.com^"
   - "||banner*.kinogo.by^"
-  - "||an.yandex."
   - "||bet.championat.com^$important"
   - "||adserver*.euroweeklynews.com^"
   - "||countly."
@@ -203200,40 +203468,27 @@ payload:
   - "||events.*.oci.oraclecloud.com^"
   - "||logging.*.oci.oraclecloud.com^"
   - "||telemetry.*.oci.oraclecloud.com^"
-  - "||analytics.chophim."
-  - "||analytics.dulo."
-  - "||cnt.iceporn."
-  - "||sw.vidmoly."
-  - "||e.missav."
   - "||tag-v*.kuzen.io^"
-  - "||faro.civitai."
   - "||mtag-*.wedevs.com^"
   - "||stats.mapple.*^"
   - "||mcs-normal-*.capcutapi.com^"
   - "||eflbundles.*.com.tr^"
-  - "||log.api-maps.yandex."
   - "||ja*.apppure.net^"
-  - "||ats.gmarket.co.kr"
-  - "||datadog-log.clovergames.io"
   - "||log-v*-boot.capcutapi.com^"
   - "||logs.collector.*.cloud.solarwinds.com^"
   - "||agatha-log-service-*.a.run.app^"
-  - "||me9ddf.moebelix."
   - "||spa-tracker*.spapi.io^"
   - "||htm*.hepsiburada.com^"
-  - "||touch.yesim."
   - "||data-track*.yingxiong.com^"
   - "||mon*.tiktokv.us^"
   - "||orderana*.spankbang.com^"
   - "||logstash-*.radio-canada.ca^"
-  - "||analytics.vgtimes."
   - "||beehiiv-adnetwork-production.s*.amazonaws.com^"
   - "||telemetry.*.pvp.net^"
   - "||analyzer*.fc2.com^"
   - "||hba*.hepsiburada.com^"
   - "||apiproxy-log-nlb-1f304af4d3ac01a4.elb.us-east-*.amazonaws.com^"
   - "||customerevents.us-east-*.internal.dradis.netflix.com^"
-  - "||sgtm.wimdu."
   - "||event.*.shoplive.cloud^"
   - "||client.rum.*.amazonaws.com^"
   - "||staging-*.ispot.tv^"
@@ -203249,60 +203504,34 @@ payload:
   - "||acr-*-prd.samsungcloud.tv^"
   - "||trck.*.prod-na.turntable.sonic.advertising.amazon.dev^"
   - "||cza*.crazygames.com^"
-  - "||analytics.ahrefs."
   - "||servo-report.keepstreams.*^"
-  - "||sgtm.fairmont."
   - "||apple-*.le.com^"
   - "||tracking-v*.a.run.app^"
-  - "||backstory.ebay."
-  - "||edgetrksvc.ebay."
-  - "||ubt.tracking.shopee."
-  - "||taplytics-umami.grubhub.com"
   - "||faro-collector-prod-*.grafana.net^"
   - "||*adapt-beacon.awsprodops.movetv.com^"
   - "||hn-ping*.hashnode.com^"
   - "||analytics-v*.eip.telegraph.co.uk^"
   - "||ana*.inews24.com^"
-  - "||analytics.streamfab."
   - "||mcs-*.tiktok.com^"
-  - "||adservice.google."
   - "||a*.smlog.co.kr^"
   - "||pixel*.production-public.tubi.io^"
   - "||ads-dmp-collect.*.karrotmarket.com^"
   - "||telemetry*.transcend.io^"
-  - "||stats.debatdirect.tweedekamer.nl"
-  - "||sgtm.fashionunited."
   - "||pixel-*.rubiconproject.com^"
-  - "||pixel.archive."
-  - "||analytics-api.dvdfab."
-  - "||servo-report.dvdfab."
   - "||collector.xhamster*."
   - "||sensorsdata*.read.duokan.com^"
   - "||analytics.*.sky.com^"
-  - "||uts.auction.co.kr"
   - "||ad*.ettoday.net^"
-  - "||stw.zone-telechargement."
-  - "||stats.zone-telechargement."
   - "||log*.vietnamplus.vn^"
   - "||adcounter*.uptolike.ru^"
   - "||analytics-rollout-*.amazonaws.com^"
   - "||analytics*.carambo.la^"
   - "||app-analytics-*.snapchat.com^"
   - "||bi-eventtracker-*.amazonaws.com^"
-  - "||button.blogs.yandex."
-  - "||c.bigmir.net"
   - "||c*hit.zerkalo.io^"
   - "||ce-global-track-*.amazonaws.com^"
   - "||clog*.yuanfudao.com^"
-  - "||cnt.hd21."
-  - "||cnt.nuvid."
-  - "||cnt.proporn."
-  - "||cnt.tubeon."
-  - "||cnt.vivatube."
-  - "||cnt.winporn."
-  - "||cnt.yeptube."
   - "||collect-elb-*.amazonaws.com^"
-  - "||collector.hamsterix."
   - "||counter*-yadro*-ru.unblocked.lol^"
   - "||cs*.mp3bars.com^"
   - "||datacollect*.abtasty.com^"
@@ -203315,7 +203544,6 @@ payload:
   - "||geoloc*.geostats.ovh^"
   - "||geoloc*.geovisite.ovh^"
   - "||gscounters.*.gigya.com^"
-  - "||gtmdev.jabra."
   - "||host*.carl-ras.dk^"
   - "||host*.ncoi.nl^"
   - "||host*.nti.nl^"
@@ -203323,7 +203551,6 @@ payload:
   - "||host*.rvshare.com^"
   - "||host*.rigbyandpeller.com^"
   - "||hstats*.hepsiburada.com^"
-  - "||img.opentracker.net"
   - "||iptracker-lb-*.amazonaws.com^"
   - "||lively-collect-elb-*.amazonaws.com^"
   - "||log*.aliyuncs.com^"
@@ -203335,9 +203562,7 @@ payload:
   - "||st-*.dynamicyield.com^"
   - "||stat*.1internet.tv^"
   - "||t*.zcvh.net^"
-  - "||track.datescan.info"
   - "||trk*.vidible.tv^"
-  - "||wa.gmx."
   - "||api-*.hismarttv.com^"
   - "||auth-*.hismarttv.com^"
   - "||tracking.*.miui.com^"
@@ -203350,7 +203575,6 @@ payload:
   - "||log-*.isnssdk.com^"
   - "||ping*.bidease.com^"
   - "||trace-*.free-reels.com^"
-  - "||clarity.ms^|"
   - "||report.*.gbqofs.io^"
   - "||gbxreport-*.wf.com^"
   - "||logreport-global-dual.cool*cloud.com^"
@@ -203363,7 +203587,6 @@ payload:
   - "||stats.*.ronghub.com^"
   - "||stats.*.rongnav.com^"
   - "||sdk.fra-*.braze.eu^"
-  - "||mssdk.capcutapi.us"
   - "||attr-logs.*.amazonaws.com^"
   - "||event.*.karrotmarket.com^"
   - "||mon*-misc.fqnovel.com^"
@@ -203373,7 +203596,6 @@ payload:
   - "||tnc16-*.hypic.com^"
   - "||discovery-ios-*.ertelecom.ru^"
   - "||ulog*.gifshow.com^"
-  - "||logservice.dbankcloud.cn"
   - "||use-trk*.bluevoox.com^"
   - "||t*.playdigo.live^"
   - "||tnc*.tiktokv.us^"
@@ -203387,7 +203609,6 @@ payload:
   - "||ulog*.kwaipros.com^"
   - "||snowplow-collector."
   - "||track.*.roku.com^"
-  - "||analysis.polarisoffice.com"
   - "||log*-normal-useast1a.lemon8-app.com^"
   - "||hw-sh-pcdn-*.biliapi.net^"
   - "||ali-bj-pcdn-*.biliapi.net^"
@@ -203410,8 +203631,6 @@ payload:
   - "||report.*.qq.com^"
   - "||tnc16-*.byteoversea.com^"
   - "||log*.byteoversea.com^"
-  - "||log-collector.shopee."
-  - "||seller-log-collector.shopee."
   - "||api*.amplitude.com^"
   - "||batchlogging*-eu.truecaller.com^"
   - "||batchlogging*-noneu.truecaller.com^"
@@ -203469,29 +203688,20 @@ payload:
   - "||eclog*-*.cafe24.com^"
   - "||rum*.cdnvideo.ru^"
   - "||rum*.a.trbcdn.net^"
-  - "||stat.tiara."
-  - "||track.tiara."
   - "||stats*.videonow.ru^"
-  - "||logs.juspay.in"
   - "||parkdomainreal*.site^"
   - "||i-*.ci360.sas.com^"
-  - "||tms-st.cdn.ngenix.net"
-  - "||zorosrv.com"
   - "||analytics*.clickdimensions.com^"
   - "||counter*.freecounter.ovh^"
   - "||metrics*.fitanalytics.com^"
-  - "||hitcounter.ru"
   - "||query*.petametrics.com^"
-  - "||script.opentracker.net"
   - "||sock*-goguardian.pusher.com^"
-  - "||tccd.douglas."
   - "||thegreatesthits."
   - "||ad*.bilgin.pro^"
   - "||ad*.tmgrup.com.tr^"
   - "||basvformu*.xyz^"
   - "||partner.superbahisaffiliates*.com^"
   - "@@/\\.(gif|jpe?g|png|webp)#(\\/?.+)?(\\/(ad)s?\\/|\\/ad-)/"
-  - "||daleelerah.info"
   - "||get-me-wow."
   - "||allsportsflix."
   - "||zhizhizhizhi.oss-*.aliyuncs.com^"
@@ -203500,7 +203710,6 @@ payload:
   - "||ax.*.ifeng.com^"
   - "||impservice*.yodao.com^"
   - "||impservice*.youdao.com^"
-  - "||itv.hexun.com"
   - "||ja*.gamersky.com^"
   - "||sam*.baby-kingdom.com^"
   - "||same*.stockstar.com^"
@@ -203528,7 +203737,6 @@ payload:
   - "||dm*.yxlady.com^"
   - "||dn*.ixinwei.com^"
   - "||fanpingbi*.gaokao.com^"
-  - "||fpb1.chinacar."
   - "||gcw*.2liang.cn^"
   - "||qpb*.sohu.com^"
   - "||res*.pinpai8.cn^"
@@ -203541,15 +203749,9 @@ payload:
   - "||aff*.kolektiva.net^"
   - "||stats2.*.fdnames.com^"
   - "||stats-*.p2pnow.ru^"
-  - "||mtm.qdqmedia.com"
-  - "||bc.geocities."
   - "||collector-*.luigisbox.com^"
-  - "||events-proxy.mintlify.com"
   - "||log-*.previewnetworks.com^"
   - "||mcdp-*.outbrain.com^"
-  - "||tracker.twenga."
-  - "||d241ujsiy3yht0.cloudfront.net"
-  - "||d2fj3s7h83rb61.cloudfront.net"
   - "||get*bannerads-6egeg2u34q-du.a.run.app^"
   - "||pangolin*.sgsnssdk.com^"
   - "||ad.*.doubleclick.net^"
@@ -203578,9 +203780,6 @@ payload:
   - "||mobileanalytics.*.amazonaws.com^"
   - "||logger-*.dailymotion.com^"
   - "||metric*.rediff.com^"
-  - "||t.delfi."
-  - "||track.zalando."
-  - "||tracking.olx."
   - "||dualstack.adbert-web-lbs-*.elb.amazonaws.com^"
   - "||s*.adduplex.com^"
   - "@@||tourism.visitorlando.com^|"
