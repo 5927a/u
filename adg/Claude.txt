@@ -1,4 +1,0 @@
-! Claude (from surge) (Format: AdGuard Home)
-||cdn.usefathom.com^
-||anthropic.com^
-||claude.ai^
