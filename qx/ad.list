@@ -981,6 +981,8 @@ host-suffix,hohosearch.com,proxy
 host-suffix,yessearches.com,proxy
 host-suffix,ashow.pcpop.com,proxy
 host-suffix,biggestplayer.cachefly.net,proxy
+host-suffix,bbelements.com,proxy
+host-suffix,doublepimp.com,proxy
 host-suffix,1100ad.com,proxy
 host-suffix,2performant.com,proxy
 host-suffix,adamoads.com,proxy
@@ -8491,6 +8493,9 @@ host-suffix,static.adconnect.vn,proxy
 host-suffix,kernh41.com,proxy
 host-suffix,affiliate.k4.tinhte.vn,proxy
 host-suffix,delivery.senvangvn.com,proxy
+host-suffix,n.2.1.js,proxy
+host-suffix,n.2.1.l60.js,proxy
+host-suffix,1.1.1.l80.js,proxy
 host-suffix,3.n.2.1.l50.js,proxy
 host-suffix,3.n.2.2.l30.js,proxy
 host-suffix,pool.supportxmr.com,proxy
@@ -8502,6 +8507,7 @@ host-suffix,tercabilis.info,proxy
 host-suffix,statdynamic.com,proxy
 host-suffix,cashbeet.com,proxy
 host-suffix,pampopholf.com,proxy
+host,vkcdnservice.appspot.com,proxy
 host-suffix,vkcdnservice.com,proxy
 host-suffix,mepirtedic.com,proxy
 host-suffix,silimbompom.com,proxy
@@ -8992,6 +8998,7 @@ host-suffix,readto.ru,proxy
 host-suffix,adwile.com,proxy
 host-suffix,lentainform.com,proxy
 host-suffix,newseek.org,proxy
+host-suffix,infox.sg,proxy
 host-suffix,sv-pr.ru,proxy
 host-suffix,uuidksinc.net,proxy
 host-suffix,ferdarius.com,proxy
@@ -9157,6 +9164,8 @@ host-suffix,gswtol.com,proxy
 host-suffix,yxhstwzjbu.info,proxy
 host-suffix,traffer.biz,proxy
 host-suffix,tophitbit.com,proxy
+host-suffix,potopy.ru,proxy
+host-suffix,vipko.ru,proxy
 host-suffix,bs-dante.ru,proxy
 host-suffix,nativerent.ru,proxy
 host-suffix,extrablocks.ru,proxy
@@ -9329,6 +9338,17 @@ host-suffix,xoor.ru,proxy
 host-suffix,5visions.com,proxy
 host-suffix,jkhad.com,proxy
 host-suffix,zyf03k.xyz,proxy
+host-suffix,adonweb.ru,proxy
+host-suffix,allalla.com,proxy
+host-suffix,cpa1.ru,proxy
+host-suffix,ecommtools.com,proxy
+host-suffix,gameleads.ru,proxy
+host-suffix,is.traff-numerical.info,proxy
+host-suffix,piccash.net,proxy
+host-suffix,sexplaycam.com,proxy
+host-suffix,tovarro.com,proxy
+host-suffix,tpm.pw,proxy
+host-suffix,webhop.net,proxy
 host-suffix,0816bvh.ru,proxy
 host-suffix,uektb.com,proxy
 host-suffix,0916video.ru,proxy
@@ -10772,6 +10792,7 @@ host-suffix,yodo1.com,proxy
 host-suffix,banner.bet365partners.com,proxy
 host-suffix,playwire.com,proxy
 host-suffix,fingerhi.net,proxy
+host-suffix,libaishuo.com,proxy
 host-suffix,palateonce.com,proxy
 host-suffix,ads-m.rustore.ru,proxy
 host-suffix,adhub.porcino-kinoko.workers.dev,proxy
@@ -14764,6 +14785,7 @@ host-suffix,analytics.emforce.co.kr,proxy
 host-suffix,proxima.midjourney.com,proxy
 host-suffix,lumberjack-metrics.razorpay.com,proxy
 host-suffix,statistics-collector-api.listglobally.com,proxy
+host,prd.api.bleacherreport.com,proxy
 host-suffix,events.shoplift.ai,proxy
 host-suffix,flxr.myplan-c.com,proxy
 host-suffix,seghg.hottopic.com,proxy
@@ -17159,6 +17181,7 @@ host-suffix,yoc.younited-credit.com,proxy
 host-suffix,za.zingnews.vn,proxy
 host-suffix,zion-telemetry.api.cnn.io,proxy
 host-suffix,zion.qbo.intuit.com,proxy
+host,charlestownwyllie.oaklawnnonantum.com,proxy
 host-suffix,123p.12thmanrising.com,proxy
 host-suffix,123p.1428elm.com,proxy
 host-suffix,123p.8points9seconds.com,proxy
@@ -22138,6 +22161,7 @@ host-suffix,brdtnet.com,proxy
 host-suffix,luminati.io,proxy
 host-suffix,visilabs.com,proxy
 host-suffix,visilabs.net,proxy
+host-suffix,ay.delivery,proxy
 host-suffix,mymap.icu,proxy
 host-suffix,crypto-o.click,proxy
 host-suffix,cryp-o.online,proxy
@@ -136150,7 +136174,6 @@ host-suffix,adodishonourcrutch.com,proxy
 host-suffix,adokutrtb.com,proxy
 host-suffix,adolcgailvycg.site,proxy
 host-suffix,adomic.com,proxy
-host-suffix,adonweb.ru,proxy
 host-suffix,adop.co,proxy
 host-suffix,adoperatorx.com,proxy
 host-suffix,adopexchange.com,proxy
@@ -138416,7 +138439,6 @@ host-suffix,axxhogvlydesy.site,proxy
 host-suffix,axxqqibnjdunk.space,proxy
 host-suffix,axxxrckuzfgml.site,proxy
 host-suffix,axybcknxpbnwg.site,proxy
-host-suffix,ay.delivery,proxy
 host-suffix,ay267.com,proxy
 host-suffix,ayads.co,proxy
 host-suffix,ayadsdyieahbn.space,proxy
@@ -145087,7 +145109,6 @@ host-suffix,double.net,proxy
 host-suffix,doubleacingawheel.cyou,proxy
 host-suffix,doubleadserve.com,proxy
 host-suffix,doublemax.net,proxy
-host-suffix,doublepimp.com,proxy
 host-suffix,doublepimpssl.com,proxy
 host-suffix,doubleview.online,proxy
 host-suffix,doublyracism.com,proxy
@@ -182043,7 +182064,6 @@ host-suffix,bannerignition.co.za,proxy
 host-suffix,bannersmall.com,proxy
 host-suffix,bannerweb.com,proxy
 host-suffix,bannieres-a-gogo.com,proxy
-host-suffix,bbelements.com,proxy
 host-suffix,bbuni.com,proxy
 host-suffix,beaconadnetwork.com,proxy
 host-suffix,bebi.com,proxy
@@ -184381,7 +184401,6 @@ host-suffix,sexad.net,proxy
 host-suffix,sexdatecash.com,proxy
 host-suffix,sexiba.com,proxy
 host-suffix,sexlist.com,proxy
-host-suffix,sexplaycam.com,proxy
 host-suffix,sexsearch.com,proxy
 host-suffix,sextadate.net,proxy
 host-suffix,sextracker.com,proxy
@@ -194104,7 +194123,6 @@ host-suffix,detmir-stats.ru,proxy
 host-suffix,directcrm.ru,proxy
 host-suffix,e-kuzbass.ru,proxy
 host-suffix,idntfy.ru,proxy
-host-suffix,infox.sg,proxy
 host-suffix,inrd.ru,proxy
 host-suffix,iryazan.ru,proxy
 host-suffix,leadhit.ru,proxy

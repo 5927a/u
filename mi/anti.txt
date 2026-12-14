@@ -1,3 +1,6 @@
+# anti (from surge)
+# Format: Mihomo domain/text
+# Rules: 103526
 +.0.myikas.com
 +.0.net.easyjet.com
 +.000491b06a.com

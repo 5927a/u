@@ -1009,6 +1009,8 @@
 ||putrr*.com^
 ||ashow.pcpop.com^
 ||biggestplayer.cachefly.net^
+||bbelements.com^
+||doublepimp.com^
 ||1100ad.com^
 ||2performant.com^
 ||adamoads.com^
@@ -8583,6 +8585,9 @@
 ||kernh41.com^
 ||affiliate.k4.tinhte.vn^
 ||delivery.senvangvn.com^
+||n.2.1.js^
+||n.2.1.l60.js^
+||1.1.1.l80.js^
 ||3.n.2.1.l50.js^
 ||3.n.2.2.l30.js^
 ||109.123.233.251^
@@ -8597,6 +8602,7 @@
 ||hostingcloud.*.wasm^
 ||cashbeet.com^
 ||pampopholf.com^
+|vkcdnservice.appspot.com^
 ||vkcdnservice.com^
 ||mepirtedic.com^
 ||silimbompom.com^
@@ -9102,6 +9108,7 @@
 ||adwile.com^
 ||lentainform.com^
 ||newseek.org^
+||infox.sg^
 ||sv-pr.ru^
 ||uuidksinc.net^
 ||ferdarius.com^
@@ -9270,6 +9277,8 @@
 ||yxhstwzjbu.info^
 ||traffer.biz^
 ||tophitbit.com^
+||potopy.ru^
+||vipko.ru^
 ||bs-dante.ru^
 ||nativerent.ru^
 ||extrablocks.ru^
@@ -9446,6 +9455,17 @@
 ||5visions.com^
 ||jkhad.com^
 ||zyf03k.xyz^
+||adonweb.ru^
+||allalla.com^
+||cpa1.ru^
+||ecommtools.com^
+||gameleads.ru^
+||is.traff-numerical.info^
+||piccash.net^
+||sexplaycam.com^
+||tovarro.com^
+||tpm.pw^
+||webhop.net^
 ||0816bvh.ru^
 ||uektb.com^
 ||0916video.ru^
@@ -10968,6 +10988,7 @@
 ||banner.bet365partners.com^
 ||playwire.com^
 ||fingerhi.net^
+||libaishuo.com^
 ||palateonce.com^
 ||ads-m.rustore.ru^
 ||appgw.inmobi.com^
@@ -15093,6 +15114,7 @@
 ||proxima.midjourney.com^
 ||lumberjack-metrics.razorpay.com^
 ||statistics-collector-api.listglobally.com^
+|prd.api.bleacherreport.com^
 ||events.shoplift.ai^
 ||flxr.myplan-c.com^
 ||seghg.hottopic.com^
@@ -17679,6 +17701,7 @@
 ||za.zingnews.vn^
 ||zion-telemetry.api.cnn.io^
 ||zion.qbo.intuit.com^
+|charlestownwyllie.oaklawnnonantum.com^
 ||123p.12thmanrising.com^
 ||123p.1428elm.com^
 ||123p.8points9seconds.com^
@@ -18166,7 +18189,11 @@
 ||inapps.appsflyersdk.com^
 ||skadsdk.appsflyersdk.com^
 ||attr.appsflyersdk.com^
+|dynamic-report-api.appsflyersdk.com^
 ||privacy-sandbox.appsflyersdk.com^
+||skadsdkless.appsflyersdk.com^
+|gcdsdk.appsflyersdk.com^
+|dlsdk.appsflyersdk.com^
 ||*cdn-settings.appsflyersdk.com^
 ||*launches.appsflyersdk.com^
 ||*conversions.appsflyersdk.com^
@@ -18180,6 +18207,7 @@
 ||banner.appsflyer.com^
 ||cdnappicons.appsflyer.com^
 ||dls2s.appsflyer.com^
+|dlsdk.appsflyer.com^
 ||events.appsflyer.com^
 ||fvalid.appsflyer.com^
 ||gcd-s2s.appsflyer.com^
@@ -23043,6 +23071,7 @@
 ||luminati.io^
 ||visilabs.com^
 ||visilabs.net^
+||ay.delivery^
 ||mymap.icu^
 ||crypto-o.click^
 ||cryp-o.online^
@@ -137293,7 +137322,6 @@
 ||adokutrtb.com^
 ||adolcgailvycg.site^
 ||adomic.com^
-||adonweb.ru^
 ||adop.co^
 ||adoperatorx.com^
 ||adopexchange.com^
@@ -139559,7 +139587,6 @@
 ||axxqqibnjdunk.space^
 ||axxxrckuzfgml.site^
 ||axybcknxpbnwg.site^
-||ay.delivery^
 ||ay267.com^
 ||ayads.co^
 ||ayadsdyieahbn.space^
@@ -146231,7 +146258,6 @@
 ||doubleacingawheel.cyou^
 ||doubleadserve.com^
 ||doublemax.net^
-||doublepimp.com^
 ||doublepimpssl.com^
 ||doubleview.online^
 ||doublyracism.com^
@@ -183188,7 +183214,6 @@
 ||bannersmall.com^
 ||bannerweb.com^
 ||bannieres-a-gogo.com^
-||bbelements.com^
 ||bbuni.com^
 ||beaconadnetwork.com^
 ||bebi.com^
@@ -185534,7 +185559,6 @@
 ||sexdatecash.com^
 ||sexiba.com^
 ||sexlist.com^
-||sexplaycam.com^
 ||sexsearch.com^
 ||sextadate.net^
 ||sextracker.com^
@@ -195331,7 +195355,6 @@
 ||directcrm.ru^
 ||e-kuzbass.ru^
 ||idntfy.ru^
-||infox.sg^
 ||inrd.ru^
 ||iryazan.ru^
 ||leadhit.ru^

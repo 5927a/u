@@ -1,3 +1,6 @@
+# apple (from surge)
+# Format: Mihomo domain/text
+# Rules: 1559
 +.100beatscheap.com
 +.12diasdepresentesdeitunes.com
 +.12diasderegalosdeitunes.cl

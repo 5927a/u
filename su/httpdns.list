@@ -1,4 +1,6 @@
-# httpdns (from surge) (Format: Surge RULE-SET)
+# httpdns (from surge)
+# Format: Surge RULE-SET
+# Rules: 36
 DOMAIN,httpdns.alicdn.com
 DOMAIN,httpdns-api.aliyuncs.com
 DOMAIN,httpdns-sc.aliyuncs.com

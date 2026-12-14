@@ -1,4 +1,6 @@
-# httpdns (from surge) (Format: Mihomo classical/yaml)
+# httpdns (from surge)
+# Format: Mihomo classical/yaml
+# Rules: 36
 payload:
   - 'DOMAIN,httpdns.alicdn.com'
   - 'DOMAIN,httpdns-api.aliyuncs.com'

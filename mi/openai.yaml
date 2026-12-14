@@ -1,4 +1,6 @@
-# openai (from surge) (Format: Mihomo classical/yaml)
+# openai (from surge)
+# Format: Mihomo classical/yaml
+# Rules: 32
 payload:
   - 'DOMAIN,browser-intake-datadoghq.com'
   - 'DOMAIN,chat.openai.com.cdn.cloudflare.net'

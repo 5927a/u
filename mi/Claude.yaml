@@ -1,4 +1,6 @@
-# Claude (from surge) (Format: Mihomo classical/yaml)
+# Claude (from surge)
+# Format: Mihomo classical/yaml
+# Rules: 3
 payload:
   - 'DOMAIN,cdn.usefathom.com'
   - '+.anthropic.com'

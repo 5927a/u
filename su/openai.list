@@ -1,4 +1,6 @@
-# openai (from surge) (Format: Surge RULE-SET)
+# openai (from surge)
+# Format: Surge RULE-SET
+# Rules: 32
 DOMAIN,browser-intake-datadoghq.com
 DOMAIN,chat.openai.com.cdn.cloudflare.net
 DOMAIN,openai-api.arkoselabs.com
