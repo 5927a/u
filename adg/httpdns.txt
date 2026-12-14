@@ -1,4 +1,6 @@
-! httpdns (from surge) (Format: AdGuard Home)
+! httpdns (from surge)
+! Format: AdGuard Home
+! Rules: 36
 |httpdns.alicdn.com^
 |httpdns-api.aliyuncs.com^
 |httpdns-sc.aliyuncs.com^

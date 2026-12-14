@@ -1,4 +1,6 @@
-! Claude (from surge) (Format: AdGuard Home)
+! Claude (from surge)
+! Format: AdGuard Home
+! Rules: 3
 |cdn.usefathom.com^
 ||anthropic.com^
 ||claude.ai^

@@ -1,4 +1,6 @@
-# httpdns (from surge) (Format: QuantumultX)
+# httpdns (from surge)
+# Format: QuantumultX
+# Rules: 36
 host,httpdns.alicdn.com,proxy
 host,httpdns-api.aliyuncs.com,proxy
 host,httpdns-sc.aliyuncs.com,proxy

@@ -1,4 +1,7 @@
-! openai (from surge) (Format: AdGuard Home)
+! openai (from surge)
+! Format: AdGuard Home
+! Rules: 31
+! Skipped: 1
 |browser-intake-datadoghq.com^
 |chat.openai.com.cdn.cloudflare.net^
 |openai-api.arkoselabs.com^
@@ -30,5 +33,3 @@
 ||sentry.io^
 ||stripe.com^
 ||turn.livekit.cloud^
-! --- Unconverted / Passthrough Rules ---
-! [PASSTHROUGH] DOMAIN-KEYWORD,openai

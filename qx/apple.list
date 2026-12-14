@@ -1,4 +1,6 @@
-# apple (from surge) (Format: QuantumultX)
+# apple (from surge)
+# Format: QuantumultX
+# Rules: 1559
 host-suffix,100beatscheap.com,proxy
 host-suffix,12diasdepresentesdeitunes.com,proxy
 host-suffix,12diasderegalosdeitunes.cl,proxy

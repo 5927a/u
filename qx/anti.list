@@ -1,4 +1,6 @@
-# anti (from surge) (Format: QuantumultX)
+# anti (from surge)
+# Format: QuantumultX
+# Rules: 103526
 host-suffix,000491b06a.com,proxy
 host-suffix,000dn.com,proxy
 host-suffix,0013.cc,proxy

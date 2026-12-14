@@ -1,4 +1,6 @@
-! anti (from surge) (Format: AdGuard Home)
+! anti (from surge)
+! Format: AdGuard Home
+! Rules: 103526
 ||000491b06a.com^
 ||000dn.com^
 ||0013.cc^

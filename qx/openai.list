@@ -1,4 +1,6 @@
-# openai (from surge) (Format: QuantumultX)
+# openai (from surge)
+# Format: QuantumultX
+# Rules: 32
 host,browser-intake-datadoghq.com,proxy
 host,chat.openai.com.cdn.cloudflare.net,proxy
 host,openai-api.arkoselabs.com,proxy

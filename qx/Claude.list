@@ -1,4 +1,6 @@
-# Claude (from surge) (Format: QuantumultX)
+# Claude (from surge)
+# Format: QuantumultX
+# Rules: 3
 host,cdn.usefathom.com,proxy
 host-suffix,anthropic.com,proxy
 host-suffix,claude.ai,proxy
