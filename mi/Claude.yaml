@@ -1,0 +1,5 @@
+# Claude (from surge) (Format: Mihomo classical/yaml)
+payload:
+  - 'DOMAIN,cdn.usefathom.com'
+  - '+.anthropic.com'
+  - '+.claude.ai'
