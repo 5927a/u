@@ -1,13 +1,12 @@
-# block ios update
+# NAME: Block_iOS_Update
+
 DOMAIN,mesu.apple.com
 DOMAIN,gdmf.apple.com
-DOMAIN,gdmf-ados.apple.com
-DOMAIN,gsra.apple.com
 DOMAIN,appldnld.apple.com
 DOMAIN,gg.apple.com
 DOMAIN,updates.cdn-apple.com
 DOMAIN,updates-http.cdn-apple.com
-DOMAIN,xp.apple.com
+
 # block oneplus update
 DOMAIN,component-ota-cn.allawntech.com
 DOMAIN,h5fs.coloros.com
