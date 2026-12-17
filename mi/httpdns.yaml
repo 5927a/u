@@ -31,7 +31,7 @@ payload:
   - 'DOMAIN,lofter.httpdns.c.163.com'
   - 'DOMAIN,httpdns.ocloud.oppomobile.com'
   - 'DOMAIN,httpdns.push.oppomobile.com'
-  - '+.httpdns.pro'
+  - 'DOMAIN-SUFFIX,httpdns.pro'
   - 'DOMAIN,httpdns.volcengineapi.com'
   - 'DOMAIN,dns.weibo.cn'
   - 'DOMAIN,aedns.weixin.qq.com'

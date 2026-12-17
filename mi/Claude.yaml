@@ -3,5 +3,5 @@
 # Rules: 3
 payload:
   - 'DOMAIN,cdn.usefathom.com'
-  - '+.anthropic.com'
-  - '+.claude.ai'
+  - 'DOMAIN-SUFFIX,anthropic.com'
+  - 'DOMAIN-SUFFIX,claude.ai'
