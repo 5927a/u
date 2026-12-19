@@ -1,6 +1,6 @@
 # BlockAd.list (from surge)
 # Format: QuantumultX
-# Rules: 127
+# Rules: 128
 host,free-aos-cdn-image.amap.com,proxy
 host-suffix,v.smtcdns.com,proxy
 host,adashx.ut.dingtalk.com,proxy
@@ -128,3 +128,4 @@ host-suffix,i18n-pglstatp.com,proxy
 host-suffix,l.qq.com,proxy
 host-suffix,adukwai.com,proxy
 host-suffix,trace.video.qq.com,proxy
+host-suffix,oneplayer.cn,proxy

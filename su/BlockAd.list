@@ -1,6 +1,6 @@
 # BlockAd.list (from surge)
 # Format: Surge DOMAIN-SET
-# Rules: 127
+# Rules: 128
 .adukwai.com
 .biquapi.xyz
 .bitenn.com
@@ -30,6 +30,7 @@
 .mime.baidu.com
 .oartner.uc.cn
 .olime.baidu.com
+.oneplayer.cn
 .palmebook.com
 .palmeread.cn
 .palmeread.com

@@ -197,3 +197,6 @@ AND,((URL-REGEX,"^http:\/\/.+\/amdc\/mobileDispatch"),(USER-AGENT,"AMapiPhone*")
 #DOMAIN-KEYWORD,-ad-sign.byteimg.com
 #DOMAIN-KEYWORD,-ad.byteoversea.com
 #DOMAIN-KEYWORD,asiad.byteactivity
+
+# oneplayer播放器
+DOMAIN-SUFFIX,oneplayer.cn

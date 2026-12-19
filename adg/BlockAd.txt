@@ -1,6 +1,6 @@
 ! BlockAd.list (from surge)
 ! Format: AdGuard Home
-! Rules: 127
+! Rules: 128
 |free-aos-cdn-image.amap.com^
 ||v.smtcdns.com^
 |adashx.ut.dingtalk.com^
@@ -128,3 +128,4 @@
 ||l.qq.com^
 ||adukwai.com^
 ||trace.video.qq.com^
+||oneplayer.cn^
